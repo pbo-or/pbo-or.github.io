@@ -29,6 +29,8 @@ td				{margin-left: auto; margin-right: auto; font-size: 10pt; border: 0px solid
 
 #TravelBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 8px; width: 700px; height: auto; }
 
+#TravelOptionsBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 8px; width: 700px; height: auto; }
+
 #MAXBox			{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 768px; height: auto; }
 
 #StateParksBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 768px; height: auto; }
@@ -75,7 +77,7 @@ td				{margin-left: auto; margin-right: auto; font-size: 10pt; border: 0px solid
 <div id="Content">
 <p class="site-header-txt"><a href="https://pbo-or.github.io/nw-travel1.shtml"><span class="area-header-txt">Northwest Travel Sites</span></a></p> 
 
-<p style="text-align: center">Last update: November 27, 2026</p>
+<p style="text-align: center">Last update: November 28, 2026</p>
 
 <p style="text-align: center"><img border="0" src="images-nw/map-nw-general.jpg" width="608" height="auto" style="border: 0px solid black; box-shadow: 8px 8px 12px #999"></p><br>
 
@@ -160,12 +162,12 @@ Control+Home will return you to the top of the page<br>
 	<a href="https://weatherspark.com/y/721/Aerage-Weather-in-Beaverton-Oregon-United-States-Year-Round" target="_blank" rel="noopener noreferrer">weatherspark.com/y/721/Average-Weather-in-Beaverton-Oregon-United-States-Year-Round</a>
 </div>
 
-<p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(TravelBox)">Travel Resources</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
+<p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(TravelBox)">Area Resources</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
 <div id="TravelBox" style="display: none">
-	Travel Oregon Visitor Guide:<a href="https://issuu.com/traveloregon2019/docs/2023tovg" target="_blank" rel="noopener noreferrer">issuu.com/traveloregon2019/docs/2023tovg</a><br>
+	Travel Oregon Visitor Guide: <a href="https://issuu.com/traveloregon2019/docs/2023tovg" target="_blank" rel="noopener noreferrer">issuu.com/traveloregon2019/docs/2023tovg</a><br>
 	Includes many of the locations mentioned below and lots more.<br><br>
 
-	Oregon Scenic Byways:<a href="https://issuu.com/traveloregon2019/docs/scenicbywaysguide_english" target="_blank" rel="noopener noreferrer">issuu.com/traveloregon2019</a><br>
+	Oregon Scenic Byways: <a href="https://issuu.com/traveloregon2019/docs/scenicbywaysguide_english" target="_blank" rel="noopener noreferrer">issuu.com/traveloregon2019</a><br>
 	Travel corridors and routes to see sites.<br><br>
 
 	A site that reaffirms many of my entries below:<br>
@@ -176,6 +178,31 @@ Control+Home will return you to the top of the page<br>
 
 	I thought this map with some exaggerated relief really helped define the topography in the Northwest:<br>
 	<a href="images-nw/map-relief.JPG" class="responsive-img" target="_blank" rel="noopener noreferrer">NW Relief Map</a><br>
+</div>
+
+<p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(TravelOptionsBox)">Travel Choices... more than one option</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
+<div id="TravelOptionsBox" style="display: none">
+	<b>For options of traveling around the area, there are various choices:</b><br>
+
+		<ul>
+			While here we look forward to hosting you with daily car trips to see desired sites. Classic options by others have included a coastal/beach loop, Mt Hood loop, local vineyards, other day trips. Day lengths can vary depending how much you want to fit into a day.<br><br>
+
+			Of course, you could take your own vehicle to view sites on your own, if preferred.<br>
+		</ul>
+		
+	<b>Travel to/from the area:</b>
+
+		<ul>
+			Classic road trip across the country<br><br>
+
+			Fly into/out of Portland International Airport/PDX (see below Travel box). Depending on traffic, the airport is only 25-45 minutes from our home (a relatively easy car trip to pick you up).<br><br>
+
+			Take AMTRAK rail from Chicago to Portland on the <a href="https://www.amtrak.com/empire-builder-train" target="_blank" rel="noopener noreferrer">Empire Builder</a>. The Portland Union Station is the train stop in Portland (<a href="https://www.google.com/maps/place/Portland+Union/@45.5234776,-122.7086865,13.21z/data=!3m1!5s0x1207f8761e0277df:0x5af721273c3b2b3c!4m6!3m5!1s0x5495a7555e2584d5:0xea4ce5e34dbfbcba!8m2!3d45.5289753!4d-122.6770226!16zL20vMDNfZl83?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a>). 10-15 minutes from our home. <a href="https://www.oregonlive.com/resizer/v2/ATW6AVNUXBGAJEB2ZDTDVDNDAI.JPG?auth=fa711fcc7fe839fffbf088114a7fb76cff167bd2fc56a7802cdbdba8625bb140&width=1280&smart=true" target="_blank" rel="noopener noreferrer">Union Station</a><br><br>
+
+			A site rich train alternative is by <a href="https://canadarailvacations.com/rail-via-rail?_gl=1*1cs4fqn*_up*MQ..*_gs*MQ..&gclid=EAIaIQobChMIt7fyzL-tmAMVjyCtBh3DrQiaEAAYASAFEgKH3PD_BwE" target="_blank" rel="noopener noreferrer">Canadian Rail</a> from Toronta to Vancouver. Then train connection down to Portland.<br><br>
+
+			You can do a combination of flying into PDX then after your visit, rent a car to continue your trip back toward your home.
+		</ul>
 </div>
 
 <p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(MAXBox)">What is the MAX?</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
