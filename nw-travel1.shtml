@@ -101,9 +101,9 @@ html				{scroll-behavior: smooth; }
 <a href="#SOregon">S. Oregon/N. California - Area F </a><br>
 <a href="#NWashington">Seattle/N. Washington - Area G</a><br><br>
 
-	To return to top of this page (and these Quick Navigation Links), click <br>
-	Control+Home or the <span style="color: #008000; font-weight: bold; "><b>green</b></span> <b>Top</b> box in the lower right corner<br>
-<i>I have read that in some browsers that these Quick Links may not work.</i></p><br>
+To return to top of this page (and these Quick Navigation Links), click <br>
+Control+Home or the <span style="color: #008000; font-weight: bold; "><b>green</b></span> <b>Top</b> box in the lower right corner<br><br>
+<!-- <i>I have read that in some browsers that these Quick Links may not work.</i></p><br> -->
 
 <p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(ABOUTBox)">About This Web Page</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
 <div id="ABOUTBox" style="display: none">
@@ -295,11 +295,11 @@ aka Portland International Rose Test Garden</p>
 
 		Located in the hills in West Portland, there are various panorama viewpoints of the city.<br><br>
 
+		Free admission<br><br>
+
 		The small on-site Rose Garden store is a definite niche store. Everything rose related.<br><br>
 
-		Terrible parking at peak times of day. But worth the walk, if you have to park a ways from the park. City parking charges apply.<br><br>
-
-		Free admission</td>
+		Terrible parking at peak times of day. But worth the walk, if you have to park a ways from the park. City parking charges apply.</td>
 	<td valign="top" width="50%">
 	<a href="https://www.portland.gov/sites/default/files/styles/2_1_1600w/public/2020-04/international-rose-test-garden.jpg?itok=Vgm5tgty" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 	
@@ -1395,11 +1395,11 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 <table width="100%"><td valign="top" width="50%">
 		Area <span class="f2">C</span> - 50 miles West of Beaverton (about 5 minutes south of Tillamook) <img border="0" src="images-nw/symbol-books.svg" class="static-nav-icon"><br><br>
 		
-		<a href="https://www.tillamookair.com/hangar-b" target="_blank" rel="noopener noreferrer">Hangar B</a><br><br>
+		Tillamook Air Museum <a href="https://www.tillamookair.com/hangar-b" target="_blank" rel="noopener noreferrer">Hangar B</a><br><br>
 
 		<a href="https://www.nps.gov/articles/us-naval-air-station-dirigible-hangar-b.htm" target="_blank" rel="noopener noreferrer">nps.gov/articles/us-naval-air-station-dirigible-hangar-b</a><br><br>
 
-		During WWII, Tillamook Naval Air Station headquartered various blimps to conduct anti-submarine patrols along the Oregon Coast. There used to be two big blimp hangars here. They were acknowledged to be among the largest wooden structures in the world. After the war, the Air Station closed.<br><br>
+		During WWII, Tillamook Naval Air Station headquartered various blimps to conduct anti-submarine patrols along the Oregon Coast. There used to be two big blimp hangars here (A & B). They were acknowledged to be among the largest wooden structures in the world. After the war, the Air Station closed.<br><br>
 
 		Fall of 1992, Blimp Hangar A burned down. At the time we were renting a house about 3 miles away. Mary had just got off her late hospital shift at 11pm and arrived home to tell me about it as she could see the fire directly down the highway from the house. I immediately drove down Hwy 101 and parked to observe the raging fire. It was so hot that sitting in my pickup about a mile away, I could feel the intense heat thru the closed window.<br><br>
 
@@ -1469,13 +1469,36 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 </table></div>
 
 
+<div id="site-table"><p class="site-header-txt">Neskowin</p> 
+<table width="100%"><td valign="top" width="50%">
+		Area <span class="f2">C</span> - 70 miles Southwest of Beaverton (about 25 miles South of Tillamook)  <img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-stopwatch.svg" class="static-nav-icon"><br><br>
+
+		<a href="https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=161" target="_blank" rel="noopener noreferrer">stateparks.oregon.gov</a><br><br>
+
+		No State Park fee, but the parking lot can sometimes fill up fast.<br><br>
+
+		Neskowin is a quiet coastal village known for:
+		<ul>
+		<li>Proposal Rock is a pominent sea stack topped with trees near the outlet of Hawk Creek (right).</li>
+		<li><a href="https://traveloregon.com/wp-content/uploads/2026/03/26April_Neskowin_hero.jpg" target="_blank" rel="noopener noreferrer">Ghost Forest</a> is a collection of ancient Skitka spruce tree stumps preserved in the sand and surf dating back roughly 2000 years. They were exposed during the 1997-1998 El Nino. Contrary to popular belief, the trees are not petrified. The trees stayed inact due to a combination of factors including dense, waterlogged sand that kept air out and salt water that helped ward off wood-rotting fungi. There are two theories how the trees got buried: gradual dune encroachment or a Cascadia earthquake and tsunami/landslide buried the coast forest in sediment and ocean water.</li>
+		<li>Neskown Beach is 3 miles of sandy beach along a fronage of quiet cottages. <a href="https://i0.wp.com/balabanovaallover.com/wp-content/uploads/2026/09/2026-05-17-08.20.14-1.jpg?fit=1024%2C576&ssl=1" target="_blank" rel="noopener noreferrer">Cascade Head</a> is visible from the beach.</li>
+		</ul>
+						
+		There are not many services other than a public restroom and a small local market/cafe. However, Newkowin Beach is right off the Hwy 101 strategically well placed for a short stretch break while heading south. The beach is a short walk from the parking area.</td>
+	<td valign="top" width="50%">
+	<a href="https://neskowinshores.org/wp-content/uploads/2020/10/proposal-rock-neskowin-post-card-1990s.jpeg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
+
+	<a href="https://www.google.com/maps/place/Neskowin+Beach/@45.2725744,-124.0511511,8.46z/data=!4m6!3m5!1s0x54eae95e606a02ff:0x10537c3a5b171bf4!8m2!3d45.1007983!4d-123.9858473!16s%2Fg%2F1hhgjm20_?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
+</table></div>
+
+
 <div id="site-table"><p class="site-header-txt">God's Thumb</p> 
 <table width="100%"><td valign="top" width="50%">
-		Area <span class="f2">C</span> - 70 miles SE of Beaverton (north of Lincoln City)<br><br>
+		Area <span class="f2">C</span> - 70 miles SE of Beaverton (north of Lincoln City) <img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"><br><br>
 
 		Relatively short hike to a precipice above the beach north of Lincoln City.<br><br>
 		
-		<a href="https://myhikes.org/trails/gods-thumb" target="_blank" rel="noopener noreferrer">myhikes.org/trails/gods-thumb</a> (including a map of the 1.6 mile trail)<br>
+		<a href="https://myhikes.org/trails/gods-thumb" target="_blank" rel="noopener noreferrer">myhikes.org/trails/gods-thumb</a> (including a map of the 1.6 mile trail)<br><br>
 
 		No admission or parking fee at the entry trail head.<br><br>
 		
@@ -1543,6 +1566,22 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 </table></div>
 
 
+<div id="site-table"><p class="site-header-txt">Depoe Bay</p> 
+<table width="100%"><td valign="top" width="50%">
+		Area <span class="f2">C</span> - 10 miles East of Lincoln City <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"><br><br>
+
+		<a href="https://visittheoregoncoast.com/cities/depoe-bay/" target="_blank" rel="noopener noreferrer">Depoe Bay</a><br><br>
+
+		The small compact town of Depoe Bay is known as the "Whale Watching Capital of the Oregon Coast." There is a resident pod of gray whales that stays offhsore for much of the year (commonly March through December).<br><br>
+		
+		This town has the unique distinction of having the world's smallest navigable natural harbor.<br><br>
+				
+		<a href="https://www.google.com/maps/place/Depoe+Bay+City+Hall/@44.868361,-124.1653024,11.46z/data=!4m6!3m5!1s0x54ea87f7ba660083:0xf5e59ad8998ed266!8m2!3d44.8050167!4d-124.060038!16s%2Fg%2F1tdl18y6?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
+	<td valign="top" width="50%">
+	<a href="https://idx-acnt-ihouseprd.b-cdn.net/AR1141371/file_manager/Geographic%20Photos/Depoe%20Bay%2C%20Oregon-5.jpg?width=1200&height=900&aspect_ratio=1200%3A900" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
+</table></div>
+
+
 <div id="site-table"><p class="site-header-txt">Devil's Punchbowl</p> 
 <table width="100%"><td valign="top" width="50%">
 		Area <span class="f2">C</span> - 15 miles South of Lincoln City <img border="0" src="images-nw/symbol-stopwatch.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-tix.svg" class="static-nav-icon"><br><br>
@@ -1557,7 +1596,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 	Need to time your visit with the high tide for best experience.<br><br>
 
-	<a href="https://www.google.com/maps/place/Devils+Punch+Bowl/@45.2594559,-123.3733836,9.17z/data=!4m6!3m5!1s0x54ea7c310b48d637:0x904f0152f7f99dad!8m2!3d44.7476153!4d-124.0670605!16s/g/1vs5wfx8?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
+	<a href="https://www.google.com/maps/place/Devils+Punch+Bowl/@45.2660102,-124.0439123,8.42z/data=!4m6!3m5!1s0x54ea7c310b48d637:0x904f0152f7f99dad!8m2!3d44.7476153!4d-124.0670605!16s%2Fg%2F1vs5wfx8?hl=en&entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
 </table></div>
 
 
