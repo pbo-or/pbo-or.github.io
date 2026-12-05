@@ -156,8 +156,6 @@ Control+Home or the <span style="color: #008000; font-weight: bold; "><b>green</
 	
 	I found a few online articles that compliment content on this web page. Sometimes the content either expires or is locked at the source. So, for more simple viewing and access to the content, I converted them to simple PDF documents.<br><br> 
 	
-	If external links do not function, they worked the last time I updated the page. It is often the source that changes their link locations. Thus, breaking my previously valid link. Contact me if you find a broken or incorrect link and I will try to resolve.<br><br>
-	
 	Click on a photo to go to a larger online version of the same photo. To close the photo and return to this page in Edge and Firefox, click the browser Back Arrow or Alt+Left Arrow.<br><br>
 
 	I recently did external link updates. Most images on this page are uploaded from Internet. If you have a less than 100% full speed Internet connection, you might see a placemark reading, "<b>XXXXXX Placemark</b>" instead of a photo. This can occur if you are trying to view the page on your phone. If you click Refresh, the missing photo should appear. If the photo does not appear on this page, just click the <b>XXXXXX Placemark</b> link and you can view the full sized photo.
@@ -1322,6 +1320,8 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 		This very small state park is about 4 miles south of Cannon Beach. It is more of a wayside. Parking can be limited.<br><br>
 
+		No parking fee<br><br>
+
 		What is interesting about this park is that at low tide you can see the old wheel rut marks in the rock headland where horse and wagons used to traverse the edge of the ocean water to continue north or south using the beach as the coast highway.<br><br>
 
 		<a href="https://www.google.com/maps/place/Hug+Point+State+Recreation+Site/@45.8222044,-124.0688472,11.29z/	data=!4m6!3m5!1s0x5494b07f5ed4c25b:0xe1b8dfe318e5264c!8m2!3d45.8287018!4d-123.9625061!16s%2Fm%2F047rl62?entry=ttu&g_ep=EgoyMDI1MDkwMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
@@ -1602,13 +1602,13 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 <div id="site-table"><p class="site-header-txt">Newport</p> 
 <table width="100%"><td valign="top" width="50%">
-		Area <span class="f2">C</span> - 85 miles southwest of Beaverton <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-tix.svg" class="static-nav-icon"><br><br>
+		Area <span class="f2">C</span> - 85 miles southwest of Beaverton <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"><br><br>
 
 		<a href="https://www.tripadvisor.com/Attractions-g51992-Activities-Newport_Oregon.html" target="_blank" rel="noopener noreferrer">tripadvisor.com/Attractions-g51992-Activities-Newport_Oregon</a><br><br>
 
 		No admission charge at the Yaquina Bay Lighthouse<br><br>
 		
-		Free entrance to Yaquina Head Lighthouse with NPS Pass<br><br>
+		Free entrance to Yaquina Head Lighthouse with NPS Pass <img border="0" src="images-nw/symbol-tix.svg" class="static-nav-icon"><br><br>
 
 		<a href="https://d3uw6f38ocgirn.cloudfront.net/media/up/189/f9f3d704d902e16146591affb29da982_2018lighthousesyaquinabay.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 	<td valign="top" width="50%">
@@ -1651,7 +1651,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 <div id="site-table"><p class="site-header-txt">Thor's Well</p>
 <table width="100%"><td valign="top" width="50%">
-		Area <span class="f2">C</span> - 105 miles Southwest of Beaverton <img border="0" src="images-nw/symbol-stopwatch.svg" class="static-nav-icon"><br><br>
+		Area <span class="f2">C</span> - 105 miles Southwest of Beaverton <img border="0" src="images-nw/symbol-stopwatch.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-tix.svg" class="static-nav-icon"><br><br>
 
 		About 25 miles south of Newport<br><br>
 
@@ -1950,7 +1950,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 		<a href="https://www.google.com/maps/place/Stonehenge+Memorial,+Stonehenge+Dr,+Goldendale,+WA+98620/@45.7242178,-121.8933878,8.25z/data=!4m6!3m5!1s0x549629d310ff56b1:0xa7bf2e0e82b25144!8m2!3d45.6943626!4d-120.8060691!16s/m/076tdjc?entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
 
-		(Right) That is Mount Hood in the background 50 miles to the West. Beaverton is 50 miles further West facing the other side of the mountain.</td>
+		Right: That is Mount Hood in the background 50 miles to the West. Beaverton is 50 miles further West facing the other side of the mountain.</td>
 	<td valign="top" width="50%">
 	<a href="https://img.atlasobscura.com/myz4x37rY4Ea8Itrw2NYy1XEmh8wLd7lZzJGHM4tlM4/rs:fill:580:580:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8zNTQ0/NjIzODk4XzhlMmM3/NDFjMjhfby5qcGc.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 </table></div>
@@ -2145,6 +2145,8 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 		About 30 minutes West of Bend<br><br>
 
 		In the Deschutes National Forest. Short hikes from parking lot for views of the Falls.<br><br>
+
+		Free parking with State Park Pass<br><br>
 
 		<a href="https://www.oregonlive.com/resizer/kTpM7mmZeRP0VNNCVwTMdOoDVKk=/800x0/smart/cloudfront-us-east-1.images.arcpublishing.com/advancelocal/G4MCHORKMJHRXPBNAEJXOWZIKE.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 	<td valign="top" width="50%">
@@ -2481,7 +2483,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 <table width="100%"><td valign="top" width="50%">
 		Area <span class="f2">G</span> - 170+ miles North of Beaverton <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"><br><br>
 
-		The ferries criss cross all around the Puget Sound to the West of Seattle. Both for pedestrians and those taking their car along. We took a vacation about 20 years ago totally dedicated to riding the ferries to different sites/landings all around the Sound. Lots of different towns, light houses and natural environments to see.<br><br>
+		The ferries criss cross all around the Puget Sound to the West of Seattle. Both for pedestrians and those taking their car along. We took a vacation about 20 years ago totally dedicated to riding the ferries to different sites/landings all around the Sound. Lots of different towns, lighthouses and natural environments to see.<br><br>
 
 		<a href="https://qph.cf2.quoracdn.net/main-qimg-f771fd4305312d018ee072ad155d8fe1-pjlq" target="_blank" rel="noopener noreferrer">Map</a> of the ferry routes.<br><br>
 
@@ -2556,7 +2558,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 <div id="site-table"><p class="site-header-txt">Dungeness National Wildlife Refuge</p> 
 <table width="100%"><td valign="top" width="50%">
-		Area <span class="f2">G</span> - 185 miles North of Beaverton <img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-tix.svg" class="static-nav-icon"><br><br>
+		Area <span class="f2">G</span> - 185 miles North of Beaverton <img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"><br><br>
 
 		<a href="https://www.wta.org/go-hiking/hikes/dungeness-recreation-area" target="_blank" rel="noopener noreferrer">wta.org/go-hiking/hikes/dungeness-recreation-area</a><br><br>
 
@@ -2607,7 +2609,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 <div id="site-table"><p class="site-header-txt">Ruby Beach</p> 
 <table width="100%"><td valign="top" width="50%">
-		Area <span class="f2">G</span> - 170 miles NW of Beaverton	<img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon"><br><br>
+		Area <span class="f2">G</span> - 170 miles NW of Beaverton	<img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-tix.svg" class="static-nav-icon"><br><br>
 		<a href="https://www.allolympicpark.com/beaches/ruby_beach.php" target="_blank" rel="noopener noreferrer">allolympicpark.com/beaches/ruby_beach</a><br><br>
 
 		Part of the Olympic National Park, this is one of the nicer beaches on the Washington Coast.<br><br>
@@ -2829,8 +2831,6 @@ Watch out for the <a href="images-fern-canyon-travel/photo-fern-canyon-2002.jpg"
 
 		Make sure to go on a mid-week day to avoid any crowds.<br><br>
 	
-		Parking costs has increased over the years to the current $12/vehicle. I remember during our first visit to Fern Canyon parking was only $2. But at the current price, it is still worth it.<br><br>
-
 		<a href="https://www.themandagies.com/wp-content/uploads/2020/10/Fern-Canyon-Redwoods-National-Park-Northern-California-Road-Trip-The-Mandagies-58-scaled.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 	<td valign="top" width="45%">
 	<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2_34oD5aynXgElK29QmU8reYj9q5t4v7hoFV3YRCF-sn5qfMfJH0VNkU&s=10" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
