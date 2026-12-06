@@ -87,7 +87,7 @@ html				{scroll-behavior: smooth; }
 <div id="Content">
 <p class="site-header-txt"><a href="https://pbo-or.github.io/nw-travel1.shtml"><span class="area-header-txt">Northwest Travel Sites</span></a></p> 
 
-<p style="text-align: center">Last update: December 5, 2026</p>
+<p style="text-align: center">Last update: December 6, 2026</p>
 
 <p style="text-align: center"><img border="0" src="images-nw/map-nw-general.jpg" width="608" height="auto" style="border: 0px solid black; box-shadow: 8px 8px 12px #999"></p>
 
@@ -115,16 +115,16 @@ Control+Home or the <span style="color: #008000; font-weight: bold; "><b>green</
 
 	There is much more to see than listed below. These are just many of the classic sites that I grew up with and am familiar with.<br><br>
 
-	If you have heard about other sites or find others mentioned in the links below, just ask for details.<br><br>
+	If you have heard about other sites or find others mentioned in the links, just ask for details.<br><br>
 
-	I list admission or parking costs below. Not to make you shy away from any specific location. Just so you aware. Some sites are no charge, but not many.<br><br>
+	I list admission or parking costs. Not to make you shy away from any specific location. Just so you aware. Some sites are no charge, but not many.<br><br>
 
-	Something about timed use permits. They are increasingly being used to control traffic and peak time visitors. Including Fern Canyon, Lava Cave at Newberry National Volcanic Monument, Columbia River Gorge Hwy, Pittock Mansion and the Space Needle.
+	Something about <span style="font-weight: bold; background-color: #fa9b9b">timed use permits</span>. They are increasingly being used to control traffic and peak time visitor numbers. They take some advance planning and advance acquisition to use on the desired day.  Sites using them include Fern Canyon, Lava Cave at Newberry National Volcanic Monument, Columbia River Gorge Hwy, Pittock Mansion and the Space Needle.
 </div>
 
 <p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(NAVBox)">Navigation Tips</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
 <div id="NAVBox" style="display: none">
-	This web page uses HTML CSS coding. I have not mastered various aspects of the language so page functionality is pretty basic. I have not yet figured out to make it friendly to all Smart phones and some tablet browsers. So it is best viewed with a laptop or PC screen with a mainstream browser.<br>
+	Site icons used on this page:<br>
 	
 	<blockquote>
 		<img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon">&nbsp;&nbsp;&nbsp;=&nbsp; Bring binoculars<br><br>
@@ -148,17 +148,19 @@ Control+Home or the <span style="color: #008000; font-weight: bold; "><b>green</
 		<blockqoute><blockquote><blockquote>
 			Both passes apply to the entry vehicle and its occupants<br><br>
 
-			Not being Washington State residents, we don't get any free benefits for those parks.
+			Not being Washington State residents, we don't qualify for any free benefits for those parks.
 		</blockqoute></blockquote></blockquote>
 		
 		&nbsp;<img src="images-general/down-arrow.svg" class="static-icon" />&nbsp;&nbsp;&nbsp;&nbsp;=&nbsp; The link before this arrow is a dropdown box. Click on the link to expand the box. Refresh browser to collapse box(es).
 	</blockquote>
 	
-	I found a few online articles that compliment content on this web page. Sometimes the content either expires or is locked at the source. So, for more simple viewing and access to the content, I converted them to simple PDF documents.<br><br> 
+	I found a few online articles that compliment content on this web page. Sometimes the content either expires or is locked at the source. So, for simple viewing and access to the content, I converted them to simple PDF documents.<br><br> 
 	
+	I recently did external link updates. Most images on this page are uploaded directly from the Internet. If you have a less than 100% full speed Internet connection, you might see a placemark reading, "<b>XXXXXX Placemark</b>" instead of a photo. This can occur if you are trying to view the page on your phone. If you click Refresh, the missing photo should appear. If the photo does not appear on this page, just click the <b>XXXXXX Placemark</b> link and you can view the full sized photo.<br><br>
+
 	Click on a photo to go to a larger online version of the same photo. To close the photo and return to this page in Edge and Firefox, click the browser Back Arrow or Alt+Left Arrow.<br><br>
 
-	I recently did external link updates. Most images on this page are uploaded from Internet. If you have a less than 100% full speed Internet connection, you might see a placemark reading, "<b>XXXXXX Placemark</b>" instead of a photo. This can occur if you are trying to view the page on your phone. If you click Refresh, the missing photo should appear. If the photo does not appear on this page, just click the <b>XXXXXX Placemark</b> link and you can view the full sized photo.
+	This web page uses HTML CSS coding. I have not mastered various aspects of the language so page functionality is pretty basic. I have not yet figured out to make it friendly to all Smart phones and some tablet browsers. So it is best viewed with a laptop or PC screen with a mainstream browser.
 </div><br>
 
 <p style="text-align: center">Supplemental information:</p>
@@ -264,7 +266,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 		<a href="https://www.powells.com/locations/powells-city-of-books" target="_blank" rel="noopener noreferrer">
 		powells.com/locations/powells-city-of-books</a><br><br>
 
-		A must visit for any first timer to the city. You can't spent just 20 minutes here. You will probably want to return for another visit to see everything you want.<br><br>
+		A must visit for any first timer to the city. You can't spend just 20 minutes here. You will probably want to return for another visit to see everything you want.<br><br>
 
 		This is the largest independent used and new book store in the country covering a city block. And one of the largest bookstores in the world. This is where I go periodically to escape.<br><br>
 
@@ -295,11 +297,11 @@ aka Portland International Rose Test Garden</p>
 
 		Free admission<br><br>
 
-		The small on-site Rose Garden store is a definite niche store. Everything rose related.<br><br>
-
 		Terrible parking at peak times of day. But worth the walk, if you have to park a ways from the park. City parking charges apply.</td>
 	<td valign="top" width="50%">
 	<a href="https://www.portland.gov/sites/default/files/styles/2_1_1600w/public/2020-04/international-rose-test-garden.jpg?itok=Vgm5tgty" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
+		
+	The small on-site Rose Garden store is a definite niche store. Everything rose related.<br><br>
 	
 	<a href="https://www.google.com/maps/place/International+Rose+Test+Garden/@45.5331159,-122.7440989,12.33z/ata=!4m6!3m5!1s0x5495098a88c9aa7d:0x91fbfe94968fdfc6!8m2!3d45.5189524!4d-122.7052687!16zL20vMDI3amtm?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
 </table></div>
@@ -333,12 +335,14 @@ aka Portland International Rose Test Garden</p>
 		Area <span class="f2">A</span> - Portland West Hills <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"><br><br>
 		<a href="https://pittockmansion.org" target="_blank" rel="noopener noreferrer">pittockmansion.org</a><br><br>
 
-		Home of the first owner of The Oregonian newspaper. Views of the north side of the city. Minutes away from the International Rose Test Garden.<br><br>
+		Home of one of the first owners of The Oregonian newspaper. Views of the north side of the city. Minutes away from the International Rose Test Garden.<br><br>
 
 		The small gift store in the carriage house actually is rather interesting with various local history items.<br><br>
 
 		Admission: Adult $18 pp<br>
 		Senior $16 pp<br><br>
+
+		During busy seasons and holidays, <span style="font-weight: bold; background-color: #fa9b9b">timed use</span> entry tickets are required (online purchase) and recommended for other periods. Roaming outdoor grounds and viewpoints are free.<br><br>
 
 		<a href="https://www.google.com/maps/place/Pittock+Mansion/@45.5532168,-122.7575121,12.04z/data=!4m6!3m5!1s0x549509920bd06f53:0xbfea2f6e1ea1c0fa!8m2!3d45.5252061!4d-122.7162689!16zL20vMDI5bXFt?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
 
@@ -358,7 +362,9 @@ aka Portland International Rose Test Garden</p>
 
 		Recently PDX has received kudos for being rated as the best airport in the country by the Washington Post. This is clearly due to the recent airport remodel. Refreshing experience during arrival or departure.<br><br>
 
-		<a href="https://www.google.com/maps/place/Portland+International+Airport/@45.5372092,-122.8088936,11.04z/data=!4m6!3m5!1s0x5495a0aa74dc20d1:0x5bda7693380e5c3d!8m2!3d45.5852698!4d-122.5917184!16zL20vMDEzd2pt?hl=en&entry=ttu&g_ep=EgoyMDI1MDYyOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a> (this link is provided for reference of where the airport is in relation to the city). Our home is about 11 miles Southwest of the airport just outside of Beaverton.</td>
+		<a href="https://www.google.com/maps/place/Portland+International+Airport/@45.5372092,-122.8088936,11.04z/data=!4m6!3m5!1s0x5495a0aa74dc20d1:0x5bda7693380e5c3d!8m2!3d45.5852698!4d-122.5917184!16zL20vMDEzd2pt?hl=en&entry=ttu&g_ep=EgoyMDI1MDYyOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a> (this link is provided for reference of where the airport is in relation to the city). Our home is about 11 miles Southwest of the airport just outside of Beaverton.<br><br>
+	
+		When traveling from PDX to Beaverton, as you approach downtown on the I-84 freeway, you will see a long standing Portland landmark... the <a href="https://listingsprod.blob.core.windows.net/ourlistings-usa/2e7a5a3a-3c59-4dcf-9c90-4bc116eedd28/b3e2c3c1-dbd5-4cb2-8065-9f7418fa3116-w" target="_blank" rel="noopener noreferrer">White Stag</a> sign was originally installed in 1940. Over the last 80+ years, the original sign has gone through several changes. Best viewed at night when <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK7EQhw-4-yDUWWu4bIgOhQVv7MdANFb3bFLZmPNXXewwSWN8NN1VICvI&s=10" target="_blank" rel="noopener noreferrer">lit up</a>.</td>
 	<td valign="top" width="50%">
 	<a href="https://portlandtribune.com/wp-content/uploads/sites/20/2025/06/671e86b6649bc.image_.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 </table></div>
@@ -373,11 +379,11 @@ aka Portland International Rose Test Garden</p>
 		In short walks from the waterfront you can see various things. Some from this list have their own Travel Boxes below:
 
 		<ul>
-			<li>Lan Su Chinese Garden (below)</li>
+			<li>Lan Su Chinese Garden (below Travel Box)</li>
 			<li><a href="https://museu.ms/museum/details/1415/oregon-maritime-museum" target="_blank" rel="noopener noreferrer">Oregon Maritime Museum</a> (in a docked steam wheeler ship on the river)</li>
 			<li>VooDoo Doughnut (below)</li>
 			<li>The <a href="https://shanghaitunnels.com/" target="_blank" rel="noopener noreferrer">Shanghai Tunnels</a> (just behind VooDoo Doughnut). <a href="https://www.travelportland.com/culture/portland-shanghai-tunnels/" target="_blank" rel="noopener noreferrer"> Tour</a> offers a unique perspective into a different history of Portland. But the reality is this tour can't hold a candle to the same offered in Seattle.</li>
-			<li>Various bridges over the Willamette including the Tilikum Crossing (below)</li>
+			<li>Various bridges over the Willamette including the Tilikum Crossing (below Travel Box)</li>
 		</ul>
 
 		<a href="https://www.google.com/maps/@45.5212028,-122.6742346,15z?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
@@ -504,7 +510,7 @@ aka Portland International Rose Test Garden</p>
 
 		<a href="https://trimet.org/tilikum/#about" target="_blank" rel="noopener noreferrer">trimet.org/tilikum</a><br><br>
 
-		Portland's newest bridge across the Willamette River. Combined ped/bike crossing with transit MAX. No autos allowed.<br><br>
+		Portland's newest <a href="https://archjourney.org/wp-content/uploads/2019/12/3.-Tilikum-Crossing-Bridge-1030x773.jpg" target="_blank" rel="noopener noreferrer">bridge</a> across the Willamette River. Combined ped/bike crossing with transit MAX. No autos allowed.<br><br>
 
 		<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZIhnZ5MTcJikVikoeZyUnSjf82MDRO45KmO1LJu3eJN6XebjKW2qCSZc&s=10" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 	<td valign="top" width="50%">
@@ -526,7 +532,7 @@ aka Portland International Rose Test Garden</p>
 
 		The tram accesses Oregon Health Sciences University on top of the hill (which is known for terrible parking). A nice viewpoint of the city from the top.<br><br>
 
-		The base of the tram is accessible by Portland Streetcar from downtown. Streetcar passes by the Tilikum Bridge.<br><br>
+		The base of the tram is accessible by Portland Streetcar from downtown. Streetcar passes by the Tilikum Bridge (<b>above</b> Travel Box).<br><br>
 
 		Roundtrip Fare $9 (not part of MAX system)<br>
 		No Senior discount<br><br>
@@ -630,11 +636,11 @@ aka Portland International Rose Test Garden</p>
 		<a href="https://www.oregon.com/attractions/mt-angel-oktoberfest" target="_blank" rel="noopener noreferrer">oregon.com/attractions/mt-angel-oktoberfest</a>. This is a small town that features a decent Oktoberfest in the Fall. Variety of beer halls, good music, decent food. Definitely reminded me of my LT days in Bavaria.<br><br>
 
 		Oktoberfest Admission is free<br>
-		Parking $5 Parking.<br><br>
+		Parking $5<br><br>
 
 		<a href="https://www.google.com/maps/place/Mt+Angel+Oktoberfest/@45.4231863,-123.2890547,9.42z/data=!4m6!3m5!1s0x54bfe1fdd6087ee9:0x14e39ff119ec59f1!8m2!3d45.0634489!4d-122.7983758!16s/g/11ckqzh8_h?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
 
-		We recently visited the nearby Mount Angel Abbey (Monastery). It was so unexpected that I decided to give the Abbey its own Travel Box (next).</td>
+		We recently visited the nearby Mount Angel Abbey (Monastery). It was so unexpected that I decided to give the Abbey its own Travel Box (<b>next</b>).</td>
 	<td valign="top" width="50%">
 	<a href="https://www.statesmanjournal.com/gcdn/-mm-/5f05378b30c2de2908e142ad6eb6c80b73daccef/c=0-140-2800-1715/local/-/media/Salem/2014/09/13/sal0913-oktoberfestarsecondary.jpg20140912.jpg?width=2800&height=1575&fit=crop&format=pjpg&auto=webp" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 </table></div>
@@ -729,7 +735,7 @@ aka Portland International Rose Test Garden</p>
 	<td valign="top" width="50%">
 	<a href="https://www.registerguard.com/gcdn/-mm-/bffa432f834a1943d9e2e4f9f7d456be8537fe0a/c=0-300-3200-2100/local/-/media/2020/08/17/Eugene/ghows-CK-200619750-7db34c35.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	There is one hike combo of 7.2 miles to view ten different waterfalls. I understand there are varying hike lengths for those with less endurance.<br><br>
+	There is one hike combination of 7.2 miles to view ten different waterfalls. I understand there are varying hike lengths for those with less endurance.<br><br>
 
 	Free parking with State Park Pass<br><br>
 	
@@ -753,7 +759,7 @@ aka Portland International Rose Test Garden</p>
 	<td valign="top" width="50%">
 	<a href="https://www.splintercat.org/PortlandHikers/140613AbiquaButteCreek05.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 	
-	At this time I cannot fully endorse this park. However, there is a rumor of the state will possibly acquire Abiqua Falls. If they ever improve the access road, we might try another visit.<br><br>
+	<i>At this time I cannot fully endorse this park. However, there is a rumor of the state will possibly acquire Abiqua Falls. If they ever improve the access road, we might try another visit.</i><br><br>
 
 	If waterfalls intrigue you, we have a lot of them here. Check out the Waterfalls page link near the bottom of this page.<br><br>
 	
@@ -879,7 +885,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 		A retired friend of mine (the former city engineer for Sherwood) is now a volunteer docent giving tours. His specialty area is the Spruce Goose. But, he knows plenty about the rest of the museum. He has offered to provide a guided tour to our guests (max of 3 persons at a time).<br><br>
 
 		Adults $28+<br>
-		Seniors and Veterans $24+ (my friend may be able to provide free entry)<br><br>
+		Seniors and Veterans $24+ (my friend may be able to provide free entry for a guided tour)<br><br>
 
 		<a href="https://www.google.com/maps/place/Evergreen+Aviation+&+Space+Museum/@45.5109105,-123.7884016,8.83z/data=!4m6!3m5!1s0x54954f522bd317f5:0xcf98b5bc38f4befc!8m2!3d45.204304!4d-123.14543!16zL20vMDI1Zmg0?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>. About an hour drive from Beaverton.</td>
 	<td valign="top" width="50%">
@@ -1002,7 +1008,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 		<a href="https://www.britannica.com/place/Astoria-Oregon" target="_blank" rel="noopener noreferrer">britannica.com/place/Astoria-Oregon</a><br><br>
 
-		Established in 1812, Astoria is the oldest city in the state and was the first permanent American settlement west of the Rocky Mountains soon after the Lewis and Clark trip (see Fort Clatsop below).<br><br>
+		Established in 1812, Astoria is the oldest city in the state and was the first permanent American settlement west of the Rocky Mountains soon after the Lewis and Clark trip (see Fort Clatsop Tavel Box below).<br><br>
 
 		River front trolley, restaurants, a few museums, 20 minute drive to ocean beaches.<br><br>
 
@@ -1059,7 +1065,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 		Admission: Adults $16<br>
 		Seniors (65+) $15<br><br>
 
-		Includes admission to the Columbia Lightship (below) docked outside on the Columbia River. Self-guided tour.<br><br>
+		Includes admission to the Columbia Lightship (<b>below</b>) docked outside on the Columbia River. Self-guided tour.<br><br>
 
 		<a href="https://wereintherockies.com/wp-content/uploads/2025/08/IMG_8517-1024x768.jpeg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
@@ -1175,7 +1181,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 		<a href="https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=129" target="_blank" rel="noopener noreferrer">stateparks.oregon.gov</a><br><br>
 
-		State Park including campground, beach access, coastal and Columbia River viewpoints (below), museum, concrete bunkers and gun emplacements (<b>right</b>). Fort Stevens was a former fort defending the end of the Columbia River at the Pacific from Japanese submarines. In 1942 an enemy sub actually fired upon the fort. They missed their target a long ways off. They were aiming at a supposed submarine base on the other side of Astoria (that was never built) and hit ground 10 miles away. Good intelligence from High Command!<br><br>
+		State Park including campground, beach access, coastal and Columbia River viewpoints (<b>below</b>), museum, concrete bunkers and gun emplacements (<b>right</b>). Fort Stevens was a former fort defending the end of the Columbia River at the Pacific from Japanese submarines. In 1942 an enemy sub actually fired upon the fort. They missed their target a long ways off. They were aiming at a supposed submarine base on the other side of Astoria (that was never built) and hit ground 10 miles away. Good intelligence from High Command!<br><br>
 
 		Free parking with State Park Pass<br><br>
 
@@ -1385,7 +1391,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 	<td valign="top" width="49%">
 	<a href="https://d3uw6f38ocgirn.cloudfront.net/media/up/116/b2ffab338a4bbd209a7382659418949a_TillamookCheeseFactory.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 	
-	Below: Mary swears by the Blue Heron French Cheese Company for a stop (if you prefer Brie over Cheddar cheese). She says that they have very good sandwiches.<br>
+	<b>Below</b>: Mary swears by the Blue Heron French Cheese Company for a stop (if you prefer Brie over Cheddar cheese). She says that they have very good sandwiches.<br>
 	<a href="https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/7/b2/7b252a34-e6e8-11e9-b85b-176ed239b473/5d97b08f92ebb.image.jpg?resize=667,500" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 </table></div>
 
@@ -1529,6 +1535,8 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 	In the <b>above</b> photo, the prominent head sticking out in the ocean in the distance is Cascade Head (mentioned in the Neskown Travel Box)<br><br>
 
+	Some descriptions of the trail mention wet, muddy areas to traverse if it has rained recently.<br><br>
+
 	<a href="https://www.google.com/maps/place/The+Knoll+Open+Space+Trailhead/@45.0111016,-124.0113887,12.33z/data=!4m6!3m5!1s0x54eaed336259bd4d:0x8717af00672f47bc!8m2!3d45.0108678!4d-123.9976814!16s%2Fg%2F11fxw8kh75?entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a> (trail head start)</td>
 </table></div>
 
@@ -1629,7 +1637,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 		Various activities include:
 
 		<ul>
-			<li>2 nearby lighthouses: Yaquina Bay (<b>below</b>), Yaquina Head (<b>right)</li>
+			<li>2 nearby lighthouses: Yaquina Bay (<b>below</b>), Yaquina Head (<b>right</b>)</li>
 			<li><a href="https://traveloregon.com/things-to-do/attractions/aquariums-zoos/oregon-coast-aquarium/" target="_blank" rel="noopener noreferrer">Oregon Coast Aquarium</a> on Yaquina Bay</li>
 			<li>Downtown Newport has many shops and eateries.</li>
 			<li>Several nice beaches and coastal viewpoints enroute to Newport.</li>
@@ -1857,7 +1865,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 	<td valign="top" width="50%">
 	<p style="text-align: center">Rooster Rock<br>
 	<a href="https://www.nps.gov/common/uploads/cropped_image/primary/BF70A694-ECA8-907C-7AD51B39E439FCB8.jpg?width=1600&quality=90&mode=crop" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p>
-	Near Vista House is Rooster Rock (<b>above</b>). In 1805 as Lewis and Clark were paddling down the Columbia River toward the Pacific, this is the point where they noticed that there was a tidal influence on the river meaning they were getting close to the ocean. The nearby beach is also known for being clothing optional.</p><br>
+	Near Vista House is Rooster Rock (<b>above</b>). In 1805 as Lewis and Clark were paddling down the Columbia River toward the Pacific, this is the point where they noticed that there was a tidal influence on the river meaning they were getting close to the ocean. The nearby beach is also known for being clothing optional.</p>
 	<a href="https://www.google.com/maps/place/Vista+House+at+Crown+Point/@45.5699883,-122.6903876,10.58z/data=!4m6!3m5!1s0x549595d331b13b2d:0x4c72a4fe3cf86bdb!8m2!3d45.5395694!4d-122.2443611!16s/m/06_5319?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
 </table></div>
 
@@ -1872,10 +1880,10 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 		No admission charge (if you can find parking).<br><br>
 
-		$2/pp reservations per vehicle (timed use permits).<br><br>
+		$2/pp reservations per vehicle (<span style="font-weight: bold; background-color: #fa9b9b">timed use permits</span>).<br><br>
 		<a href="https://www.google.com/maps/place/Multnomah+Falls/@45.6416341,-122.5527586,10z/data=!4m6!3m5!1s0x5495eb3601ec5e6b:0xc26bd1e8d3abe27!8m2!3d45.5774878!4d-122.1174536!16s/g/11ghn70t8q?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
 
-		The Falls are relatively close to the Portland Metro area so it can get crowded. This explains the newly implemented time use permits. Just finding a parking space is horrendous unless you have timed use permit.<br><br>
+		The Falls are relatively close to the Portland Metro area so it can get crowded. This explains the newly implemented time use permits. Just finding a parking space is horrendous unless you have a timed use permit.<br><br>
 
 		<a href="https://carsonridgecabins.com/wp-content/uploads/2017/05/Multnomah-Falls.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 	<td valign="top" width="50%">
@@ -1891,7 +1899,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 		The drive is about 15 miles long with a variety of curves.<br><br>
 
-		Due to heavy summer traffic on this curvy, sometimes narrow road, advance reservations ($2 timed-use permits) are required.<br><br>
+		Due to heavy summer traffic on this curvy, sometimes narrow road, advance reservations ($2 <span style="font-weight: bold; background-color: #fa9b9b">timed use permits</span>) are required.<br><br>
 
 		Driving this roadway is often done in conjunction with the next Travel Box.<br><br>
 
@@ -2164,15 +2172,13 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 		About 30 minutes West of Bend<br><br>
 
-		In the Deschutes National Forest. Short hikes from parking lot for views of the Falls.<br><br>
-
-		Free parking with State Park Pass<br><br>
-
 		<a href="https://www.oregonlive.com/resizer/kTpM7mmZeRP0VNNCVwTMdOoDVKk=/800x0/smart/cloudfront-us-east-1.images.arcpublishing.com/advancelocal/G4MCHORKMJHRXPBNAEJXOWZIKE.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 	<td valign="top" width="50%">
 	<a href="https://res.cloudinary.com/sagacity/image/upload/v1436993282/0815-tumalo-falls_qqjhtu.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	Free entrance with NPS Pass<br><br>
+	Short hikes from parking lot for views of some of the Falls.<br><br>
+
+	Free entrance with NPS Pass (part of the Deschutes National Forest)<br><br>
 
 	<a href="https://www.google.com/maps/place/Tumalo+Falls/@44.9619712,-123.9568708,7.58z/data=!4m6!3m5!1s0x54b8b10ed248cd3f:0x25fba35d1e66310f!8m2!3d44.0339557!4d-121.5668789!16s/m/0jk_w2g?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
 </table></div>
@@ -2194,7 +2200,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 		<ul>
 			<li>Lava Butte (<b>above</b>) and the Lava Lands Visitor Center. The 15 minute butte car trip is pretty good. Panorama at the top is sharp. Bring binos.</li>
-			<li><a href="https://www.pinesnvines.com/adventures/lava-river-cave" target="_blank" rel="noopener noreferrer">Lava River Cave</a>. So popular that it now requires time reservations. No access after 2:30pm.</li>
+			<li><a href="https://www.pinesnvines.com/adventures/lava-river-cave" target="_blank" rel="noopener noreferrer">Lava River Cave</a>. So popular that it now requires <span style="font-weight: bold; background-color: #fa9b9b">timed use permit</span> reservations. No access after 2:30pm.</li>
 			<li>The Paulina Visitor Center, Pauline Lake, East Lake and Newberry Caldera (<b>above</b>). Slave to snow removal. Best seen in the summer.</li>
 			<li>Big Obsidian Flow. Hard to describe. Biggest collection of obsidian rock(s) you will find. Fairly easy hike to reach the edge of the flow. You can see part of the flow on the right side of the <b>right above</b> photo along with the two lakes.</li>
 		</ul>
@@ -2291,19 +2297,17 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 		<a href="https://thenatureseeker.com/everything-you-need-to-know-about-the-fern-canyon-trail/" target="_blank" rel="noopener noreferrer">Everything You Need to Know About The Fern Canyon Trail</a><br><br>
 
-		Outstanding small state park by the Redwoods next to the ocean. Have to see it to believe this place. 1 mile hike up the stream. I think this is one of the best hidden jewels along the Pacific Ocean in northern California or Oregon.<br><br>
+		Outstanding small state/federal park by the Redwoods next to the ocean. Have to see it to believe this place. 1 mile hike up the stream. I think this is one of the best hidden jewels along the Pacific Ocean in northern California or Oregon.<br><br>
 
 		Bring hiking shoes you can get wet. The short hike up the canyon has changing conditions so the creek crossing points can turn into jumping to/from dry rock patches.<br><br>
 
 		<img border="0" src="images-fern-canyon-travel/photo-fern-canyon-2009b.jpg" width="440" height="auto"><br><br>
 
-		One neat experience: put your head near the ferns and hear the trickling water behind the plants. Then push against the ferns to feel the water eventually come up the fern vertical surface.<td>
+		One neat experience: put your head near the ferns and hear the trickling water behind the plants. Then push against the ferns to feel the water eventually come up to the ferns vertical surface.<td>
 	<td valign="top" width="49%">
-		Free entrance with NPS Pass (but a no fee timed use permit is required for parking mid-May to mid-September).<br><br>
+	Free entrance with NPS Pass. I heard recently from someone who went down there that the park is now so popular that the state now has a <span style="font-weight: bold; background-color: #fa9b9b">timed use permit</span> reservation system for visitors. The secret is out on this place!<br><br>
 
-		I heard recently from someone who went down there, that the park is now so popular that the state now has a timed use reservation system for visitors. The secret is out on this place!<br><br>
-
-		These 2 maps show the route from Hwy 101 to the park entrance:
+	These 2 maps show the route from Hwy 101 to the park entrance:
 
 	<ul>
 		<li><a href="images-nw/map-south-fern-canyon.jpg">National Park Service map</a> (partial)</li>
@@ -2431,7 +2435,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 	<td valign="top" width="50%">
 	Years ago I took my father-in-law, Joe Johnson, to the museum and as a WWII Navy vet, he thoroughly enjoyed it. Joe also completely enjoyed the harbor tour of the nearby mothballed fleet (&quot;Ghost Fleet&quot;) at anchor including several aircraft carriers. Unfortunately the harbor tour is no longer offered.<br><br>
 
-	Nearby is the Vietnam era Turner Joy Destroyer (below). The $21/$20 admission (for veterans/seniors) provides access to the entire ship to explore.<br><br>
+	Nearby is the Vietnam era Turner Joy Destroyer (<b>below</b>). The $21/$20 admission (for veterans/seniors) provides access to the entire ship to explore.<br><br>
 
 	<a href="https://images.seattletimes.com/wp-content/uploads/2025/03/02202025_withchrisbackstory_124443.jpg?d=2040x1752" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 </table></div>
@@ -2467,7 +2471,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 	<td valign="top" width="50%">
 	<a href="https://www.we12travel.com/blog/wp-content/uploads/2018/06/pacific-northwest-rondreis-seattle-space-needle.jpg.webp" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	Very expensive tickets for a once in a lifetime view.<br><br>
+	Very expensive <span style="font-weight: bold; background-color: #fa9b9b">timed use</span> tickets for a once in a lifetime view.<br><br>
 
 	Regular Admission $35-$55 pp<br><br>
 
@@ -2567,7 +2571,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 		Odd sensation to be driving thru lush green forests to suddenly enter a zone similar to Kansas.<br><br>
 
-		Very near the Dungeness National Wildlife Refuge (next).<br><br>
+		Very near the Dungeness National Wildlife Refuge (next Travel Box).<br><br>
 
 		<a href="https://www.google.com/maps/place/City+of+Sequim+City+Hall/@46.9386997,-124.4221577,7.38z/data=!4m6!3m5!1s0x548fbf5a3804e8a5:0xc54ef49b6563d0d7!8m2!3d48.0808024!4d-123.1038324!16s/g/11c1lm3tz4?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br></td>
 	<td valign="top" width="50%">
@@ -2802,7 +2806,7 @@ A few interesting articles... I found these well after putting together this pag
 <a href="https://www.atlasobscura.com/things-to-do/washington/places" target="_blank" rel="noopener noreferrer">All Places in Washington</a><br>
 <a href="https://financebuzz.com/underrated-towns-pacific-northwest-4?pid=1692" target="_blank" rel="noopener noreferrer">15 Underrated Towns To Visit in the Pacific Northwest</a><br>
 <a href="https://www.islands.com/2098994/oregon-5-best-waterfall-hiking-trails-ranked/" target="_blank" rel="noopener noreferrer">5 best waterfall hiking trails in Oregon</a><br>
-I thought this <a href="https://citybop.com/oregon/columbia-river-maritime-museum" target="_blank" rel="noopener noreferrer">web site</a> contained quite a few of the sites mentioned on this web page. See the left side list of links.</p>
+I mentioned this <a href="https://citybop.com/oregon/columbia-river-maritime-museum" target="_blank" rel="noopener noreferrer">web site</a> above. It contains quite a few of the sites reivewed on this web page. See the left side of the page for a list of links.</p>
 
 
 <div id="site-table"><p class="site-header-txt">The Late Purchase</p> 
@@ -2825,7 +2829,7 @@ I thought this <a href="https://citybop.com/oregon/columbia-river-maritime-museu
 		</ul></td>
 	<td valign="top" width="50%">
 	<a href="https://madeinoregon.com/cdn/shop/files/washington_square_location_600x600@2x.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
-	By chance I saw an interesting wine here made of Marion Berries. Nicely priced and not too bad. Good find.</td>
+	By chance I saw an interesting wine here made from Marion Berries. Nicely priced and not too bad. Good find.</td>
 </table></div><br><br>
 
 <b>More details about Fern Canyon</b><br><br>
@@ -2837,12 +2841,12 @@ I thought this <a href="https://citybop.com/oregon/columbia-river-maritime-museu
 <a href="images-fern-canyon-travel/photo-fern-canyon-2009c.jpg" target="_blank" rel="noopener noreferrer">Me &amp; Mary</a><br>
 <a href="images-fern-canyon-travel/photo-fern-canyon-2009d.jpg" target="_blank" rel="noopener noreferrer">The family</a><br><br>
 
-This state park is a hidden jewel at the perimeter of the Redwood National Park. It is located right next to the beach. A couple mile drive West from Hwy 101 on a gravel road under <a href="images-fern-canyon-travel/photo-fern-canyon-2009e.jpg" target="_blank" rel="noopener noreferrer">heavy cover canopy</a>. Have to ford at least one small creek with your car. The 1+ mile hiking trail up Fern Canyon starts at the beach.<br><br>
+This park is a hidden jewel at the perimeter of the Redwood National Park. It is actually co-managed at both state and federal levels as part of the Redwood National and States in Northern California. It is located right next to the beach. A couple mile drive West from Hwy 101 on a gravel road under <a href="images-fern-canyon-travel/photo-fern-canyon-2009e.jpg" target="_blank" rel="noopener noreferrer">heavy cover canopy</a>. Have to ford at least one small creek with your car. The 1+ mile hiking trail up Fern Canyon starts at the beach.<br><br>
 
 Watch out for the <a href="images-fern-canyon-travel/photo-fern-canyon-2002.jpg" target="_blank" rel="noopener noreferrer">wildlife</a> walking to the trailhead from the parking lot. Incredible. <br><br>
 
 <table width="100%"><td valign="top" width="55%">
-		Well worth the 2-3 hour stopover visit while heading North from CA to OR.<br><br>
+		Well worth the 2-3 hour stop over visit while heading North from CA to OR.<br><br>
 
 		From the Hwy 101 turnoff to the last parking lot is about 7 miles. This access road has some very thick tree cover so relying on a Smartphone GPS for most of the road trip might not be reliable. The drive itself is worth a leisurely pace. Count on need for a car wash after the visit (dust).<br><br>
 
@@ -2852,13 +2856,10 @@ Watch out for the <a href="images-fern-canyon-travel/photo-fern-canyon-2002.jpg"
 	
 		<a href="https://www.themandagies.com/wp-content/uploads/2020/10/Fern-Canyon-Redwoods-National-Park-Northern-California-Road-Trip-The-Mandagies-58-scaled.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 	<td valign="top" width="45%">
-	<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2_34oD5aynXgElK29QmU8reYj9q5t4v7hoFV3YRCF-sn5qfMfJH0VNkU&s=10" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
-	
-	A late note: if you think I cherry picked the best pics of Fern Canyon for this web page, look over a <a href="https://www.google.com/search?q=fern+canyon&sca_esv=568381026&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjo7a6ln8eBAxXFOn0KHesQDPsQ_AUoAnoECAYQBA&biw=1255&bih=936&dpr=0.9" target="_blank" rel="noopener noreferrer">Google pic search</a> of the location. Every pic is breathtaking.</td>
-	
+	<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2_34oD5aynXgElK29QmU8reYj9q5t4v7hoFV3YRCF-sn5qfMfJH0VNkU&s=10" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 </table>
 
-<br>
+ <i>A late note: If you think I cherry picked the best pics of Fern Canyon for this web page, look over a <a href="https://www.google.com/search?q=fern+canyon&sca_esv=568381026&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjo7a6ln8eBAxXFOn0KHesQDPsQ_AUoAnoECAYQBA&biw=1255&bih=936&dpr=0.9" target="_blank" rel="noopener noreferrer">Google pic search</a> of the location. Every pic is breathtaking.</i><br><br><br>
 
 &nbsp;<hr size="4" noshade color="#0000FF"><br>
 
