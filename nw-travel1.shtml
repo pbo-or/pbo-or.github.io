@@ -87,7 +87,7 @@ html				{scroll-behavior: smooth; }
 <div id="Content">
 <p class="site-header-txt"><a href="https://pbo-or.github.io/nw-travel1.shtml"><span class="area-header-txt">Northwest Travel Sites</span></a></p> 
 
-<p style="text-align: center">Last update: December 4, 2026</p>
+<p style="text-align: center">Last update: December 5, 2026</p>
 
 <p style="text-align: center"><img border="0" src="images-nw/map-nw-general.jpg" width="608" height="auto" style="border: 0px solid black; box-shadow: 8px 8px 12px #999"></p>
 
@@ -1469,9 +1469,25 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 </table></div>
 
 
+<div id="site-table"><p class="site-header-txt">Cape Lookout State Park</p> 
+<table width="100%"><td valign="top" width="50%">
+		Area <span class="f2">C</span> - 60 miles West of Beaverton (about 10 road miles Southwest of Tillamook)  <img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-tix.svg" class="static-nav-icon"><br><br>
+
+		<a href="https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2FCape_Lookout_Hiking_bro_%28web%29115349.pdf" target="_blank" rel="noopener noreferrer">stateparks.oregon.gov</a> (PDF). The first page of this PDF has a great map for the 2+ mile trail out to Cape Lookout.<br><br>
+
+		Free parking with State Park Pass<br><br>
+		
+		The viewpoints at Cape Lookout are visited twice every year by many to view the migration of gray whales up and down the Pacific Coast. Gray whales migrate southbound from mid-December through mid-January and northbound from late February or late March through June. Good photos are hard to take with a conventional camera, but the whales can be seen blowing and surfacing for air. Binos are a must. In the early 2000's we hiked out on Cape Lookout and observed perhaps a dozen whales during their migration.<br><br>
+
+		<a href="https://www.google.com/maps/place/Cape+Lookout+State+Park/@45.663639,-124.1501561,8.54z/data=!4m6!3m5!1s0x54ead87b0e0dd927:0x83bff20f3660b696!8m2!3d45.355822!4d-123.9714861!16zL20vMDY3ZzJ6?hl=en&entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
+	<td valign="top" width="50%">
+	<a href="https://oregonisforadventure.com/wp-content/uploads/2021/02/cape-lookout-trail-view.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
+</table></div>
+
+
 <div id="site-table"><p class="site-header-txt">Neskowin</p> 
 <table width="100%"><td valign="top" width="50%">
-		Area <span class="f2">C</span> - 70 miles Southwest of Beaverton (about 25 miles South of Tillamook)  <img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-stopwatch.svg" class="static-nav-icon"><br><br>
+		Area <span class="f2">C</span> - 70 miles Southwest of Beaverton (about 25 miles South of Tillamook) <img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-stopwatch.svg" class="static-nav-icon"><br><br>
 
 		<a href="https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=161" target="_blank" rel="noopener noreferrer">stateparks.oregon.gov</a><br><br>
 
@@ -1488,7 +1504,9 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 	<td valign="top" width="50%">
 	<a href="https://neskowinshores.org/wp-content/uploads/2020/10/proposal-rock-neskowin-post-card-1990s.jpeg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	<a href="https://www.google.com/maps/place/Neskowin+Beach/@45.2725744,-124.0511511,8.46z/data=!4m6!3m5!1s0x54eae95e606a02ff:0x10537c3a5b171bf4!8m2!3d45.1007983!4d-123.9858473!16s%2Fg%2F1hhgjm20_?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
+	<a href="https://www.google.com/maps/place/Neskowin+Beach/@45.2725744,-124.0511511,8.46z/data=!4m6!3m5!1s0x54eae95e606a02ff:0x10537c3a5b171bf4!8m2!3d45.1007983!4d-123.9858473!16s%2Fg%2F1hhgjm20_?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
+
+	Between Neskowin and Lincoln City, an agressive hiker can do an approximate 3.1 mile hike from a remote parking area to the <a href="https://images.squarespace-cdn.com/content/v1/6226f62738f4f73d2b353e79/2f42f798-9049-4999-a62b-e9dd64287e1a/DSC09329.jpg" target="_blank" rel="noopener noreferrer">Cascade Head Lower Viewpoint</a>. This scene looks to the South from Cascade Head. I call it aggressive for the 1200+ foot elevation gain in 3.1 miles.</td>
 </table></div>
 
 
@@ -1508,7 +1526,9 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 	<td valign="top" width="50%">
 	<p style="text-align: center">View to the North<br>
 	<a href="https://static.wixstatic.com/media/35f303_f6807a780e7e460b85c62fdba650f30d~mv2.jpg/v1/fill/w_980,h_652,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/35f303_f6807a780e7e460b85c62fdba650f30d~mv2.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p>
-	
+
+	In the <b>above</b> photo, the prominent head sticking out in the ocean in the distance is Cascade Head (mentioned in the Neskown Travel Box)<br><br>
+
 	<a href="https://www.google.com/maps/place/The+Knoll+Open+Space+Trailhead/@45.0111016,-124.0113887,12.33z/data=!4m6!3m5!1s0x54eaed336259bd4d:0x8717af00672f47bc!8m2!3d45.0108678!4d-123.9976814!16s%2Fg%2F11fxw8kh75?entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a> (trail head start)</td>
 </table></div>
 
