@@ -59,7 +59,7 @@ td				{margin-left: auto; margin-right: auto; font-size: 10pt; border: 0px solid
 
 html				{scroll-behavior: smooth; }
 
-.back-to-top		{position: fixed; bottom: 20px; right: 20px; z-index: 99; background-color: #00a700; padding: 12px 16px; border-radius: 6px; font-family: Tahoma font-size: 14px; }
+.back-to-top		{position: fixed; bottom: 20px; right: 20px; z-index: 99; background-color: #00a700; padding: 12px 16px; border-radius: 6px; font-family: Tahoma; font-size: 14px; }
 
 .back-to-top:hover	{background-color: #00e100; }
 
@@ -109,7 +109,7 @@ Control+Home or the <span style="color: #008000; font-weight: bold; "><b>green</
 
 <p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(ABOUTBox)">About This Web Page</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
 <div id="ABOUTBox" style="display: none">
-	I put together this web page to give travel ideas for a Pacific Northwest visit. It is for personal use only (friends and family). If shared, please make sure the receiver understands this. I am not running a tourist business or profiting from my interest in collecting and sharing information. If you spot errors or page problems, don't hesitate to send me an email so I can make any needed updates. PBO<br><br>
+	I put together this web page to give travel ideas for a Pacific Northwest visit. It is for personal use only (friends and family). If shared, please make sure the receiver understands this. If you spot errors or page problems, don't hesitate to send me an email so I can make any needed updates. PBO<br><br>
 
 	Below are more 100 unique site <b>Travel Boxes</b> corresponding with the above map areas. Another <a href="images-nw/map-or-boxes.JPG" target="_blank" rel="noopener noreferrer">map</a> with specific sites.<br><br>
 
@@ -121,7 +121,7 @@ Control+Home or the <span style="color: #008000; font-weight: bold; "><b>green</
 
 	I list admission or parking costs. Not to make you shy away from any specific location. Just so you aware. Some sites are no charge, but not many.<br><br>
 
-	Something about <span class="timed-use-txt">timed use permits</span>. They are increasingly being used to control traffic and peak time visitor numbers. They take some advance planning and advance acquisition to use on the desired day.  Sites using them include Fern Canyon, Lava Cave at Newberry National Volcanic Monument, Columbia River Gorge Hwy, Pittock Mansion and the Space Needle.
+	Something about <span class="timed-use-txt">timed use permits</span>. They are increasingly being used to control traffic and peak time visitor numbers. They take some advance planning and advance acquisition to use on a desired day.  Sites using them include Fern Canyon, Lava Cave at Newberry National Volcanic Monument, Columbia River Gorge Hwy, Pittock Mansion and the Space Needle.
 </div>
 
 <p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(NAVBox)">Navigation Tips</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
@@ -150,7 +150,7 @@ Control+Home or the <span style="color: #008000; font-weight: bold; "><b>green</
 		<blockqoute><blockquote><blockquote>
 			Both passes apply to the entry vehicle and its occupants<br><br>
 
-			Not being Washington State residents, we don't qualify for any free benefits for those parks. Washington State does have a one Discover pass that can be purchased for entry and parking at all Washington State Parks.
+			Not being Washington State residents, we don't qualify for any free benefits for those parks. Washington State does have a one day Discover pass that can be purchased for entry and parking at all Washington State Parks.
 		</blockqoute></blockquote></blockquote>
 		
 		&nbsp;<img src="images-general/down-arrow.svg" class="static-icon" />&nbsp;&nbsp;&nbsp;&nbsp;=&nbsp; The link before this arrow is a dropdown box. Click on the link to expand the box. Refresh browser to collapse box(es).
@@ -158,7 +158,7 @@ Control+Home or the <span style="color: #008000; font-weight: bold; "><b>green</
 	
 	I found a few online articles that compliment content on this web page. Sometimes the content either expires or is locked at the source. So, for simple viewing and access to the content, I converted them to simple PDF documents.<br><br> 
 	
-	I recently did external link updates. Most images on this page are uploaded directly from the Internet. If you have a less than 100% full speed Internet connection, you might see a placemark reading, "<b>XXXXXX Placemark</b>" instead of a photo. This can occur if you are trying to view the page on your phone. If you click Refresh, the missing photo should appear. If the photo does not appear on this page, just click the <b>XXXXXX Placemark</b> link and you can view the full sized photo.<br><br>
+	Most images on this page are uploaded directly from the Internet. If you have a less than 100% full speed Internet connection, you might see a placemark reading, "<b>XXXXXX Placemark</b>" instead of a photo. This can occur if you are trying to view the page on your phone. If you click Refresh, the missing photo should complete loading andappear. If the photo does not appear on this page, just click the <b>XXXXXX Placemark</b> link and you can view the full sized photo.<br><br>
 
 	Click on a photo to go to a larger online version of the same photo. To close the photo and return to this page in Edge and Firefox, click the browser Back Arrow or Alt+Left Arrow.<br><br>
 
@@ -169,7 +169,7 @@ Control+Home or the <span style="color: #008000; font-weight: bold; "><b>green</
 
 <p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(WeatherBox)">Local Weather</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
 <div id="WeatherBox" style="display: none">
-	Oregon weather can be hit and miss. Generally summer is decent but, that comes with crowds and lines. Visiting Oregon during off-prime weather season does have benefits: fewer crowds and lines. Just increased risk of rain and clouds.<br>
+	Oregon weather can be hit and miss. Generally summer is decent but, that comes with crowds and lines. Visiting Oregon during off-prime weather season does have benefits: fewer crowds and lines. Just increased risk of rain and clouds. I think the Oregon sweet spots for decent weather versus crowds is either late May or early September (but no promises).<br>
 	<p style="text-align: center"><img border="0" src="images-nw/image-weather.jpg" width="802" height="auto"></p>
 	More weather information at:<br>
 	<a href="https://weatherspark.com/y/721/Aerage-Weather-in-Beaverton-Oregon-United-States-Year-Round" target="_blank" rel="noopener noreferrer">weatherspark.com/y/721/Average-Weather-in-Beaverton-Oregon-United-States-Year-Round</a>
@@ -187,7 +187,7 @@ Control+Home or the <span style="color: #008000; font-weight: bold; "><b>green</
 	<a href="https://smalltownwashington.com/best-day-trips-from-portland-oregon/" target="_blank" rel="noopener noreferrer">smalltownwashington.com/best-day-trips-from-portland-oregon</a><br><br>
 
 	After I worked up the below list of Portland sites, I found this web page. Again reaffirms many of my site choices:<br>
-	<a href="https://citybop.com/things-to-do-in-portland-oregon" target="_blank" rel="noopener noreferrer">citybop.com/things-to-do-in-portland-oregon</a><br><br>
+	<a href="https://citybop.com/things-to-do-in-portland-oregon" target="_blank" rel="noopener noreferrer">citybop.com/things-to-do-in-portland-oregon</a>. On this page scroll down to see <b>Oregon Trips</b> in the left sidebar. These selections coincide with many of the sites on this Travel web page.<br><br>
 
 	I thought this map with some exaggerated relief really helped define the topography in the Northwest:<br>
 	<a href="images-nw/map-relief.JPG" class="responsive-img" target="_blank" rel="noopener noreferrer">NW Relief Map</a><br>
@@ -198,7 +198,7 @@ Control+Home or the <span style="color: #008000; font-weight: bold; "><b>green</
 	<b>For options of traveling around the area, there are various choices:</b><br>
 
 		<ul>
-			While here we look forward to hosting you with daily car trips to see desired sites. Classic options by others have included a coastal/beach loop, Mt Hood loop, local vineyards, other day trips. Day lengths can vary depending how much you want to fit into a day.<br><br>
+			While here we look forward to hosting you with daily car trips to see desired sites. Options chosen by others have included one or two coastal/beach loops, Mt Hood loop, local vineyards, other day trips. Just seeing sights in the Portland area can chew up a day. Day lengths can vary depending how much you want to fit into a day.<br><br>
 
 			Of course, you could take your own vehicle to view sites on your own, if preferred.<br>
 		</ul>
@@ -232,10 +232,10 @@ Control+Home or the <span style="color: #008000; font-weight: bold; "><b>green</
 <div id="StateParksBox" style="display: none">
 	<p style="text-align: center">Links to state parks in both Oregon and Washington. Many are mentioned below in the Travel Boxes. Here I tried to create a custom map with sites but it got too complex.<br><br> 
 
-	These are the best of web pages with lists and maps of the various state parks that I could find.<br><br>
+	These are the best of web pages with lists and maps of the various state parks that I could find. Nothing trying to overwhelm you with information. Just providing resources to start a discussion<br><br>
 
 	Oregon State Parks:<br>
-	<a href="https://stateparks.oregon.gov/index.cfm?do=v.publication&d=4c60f6ab6a" target="_blank" rel="noopener noreferrer">Oregon State Parks Guide</a><br>
+	<a href="https://stateparks.oregon.gov/index.cfm?do=v.publications" target="_blank" rel="noopener noreferrer">Oregon State Parks Guide</a><br>
 	<a href="https://en.wikipedia.org/wiki/List_of_Oregon_state_parks" target="_blank" rel="noopener noreferrer">Wikipedia-List of Oregon state parks</a><br>
 	<a href="https://www.alltrails.com/us/oregon/state-parks" target="_blank" rel="noopener noreferrer">Best state parks in Oregon</a><br><br>
 
@@ -393,7 +393,7 @@ aka Portland International Rose Test Garden</p>
 	<td valign="top" width="50%">
 	<a href="https://upload.wikimedia.org/wikipedia/commons/8/86/Waterfront_Park,_Portland.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	<b>Left/Below</b>: The Rose Festival each June including Fleet Week is very popular with visiting US and Canadian naval ships and that of the US Coast Guard. Their arrival and departure for the Rose Festival is the big news story every year. <img border="0" src="images-nw/symbol-books.svg" class="static-nav-icon"><br><br>
+	<b>Left/Below</b>: Every year the <a href="https://www.myfamilyguide.com/wp-content/uploads/2023/05/348863313_202552055985435_130706498754674300_n.jpg" target="_blank" rel="noopener noreferrer">Rose Festival</a> including the <a href="https://thumbs.dreamstime.com/b/float-spirit-mountain-casino-grand-floral-parade-traditional-annual-rose-festival-portland-oregon-sponsor-festival-72862832.jpg" target="_blank" rel="noopener noreferrer">Grand Floral Parade</a> occurs in early June time frame. Each Rose Festival includes Fleet Week with visiting US and Canadian naval ships and that of the US Coast Guard. Their arrival and departure for the Rose Festival is the big local news story every year. <img border="0" src="images-nw/symbol-books.svg" class="static-nav-icon"><br><br>
 
 	<a href="https://i.pinimg.com/originals/ca/a6/42/caa642cd5818b2edb2241f132bedd0ed.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 </table></div>
@@ -549,7 +549,7 @@ aka Portland International Rose Test Garden</p>
 		
 	<a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/12/6a/38/omsi-from-the-river.jpg?w=1200&h=-1&s=1" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	The <b>above</b> pic of the OMSI submarine docked in the Willamette River was taken from the Tilikum Crossing Bridge looking north (<b>next</b> Travel box).<br><br>
+	The <b>above</b> pic of the OMSI submarine docked in the Willamette River was taken from the Tilikum Crossing Bridge looking north (<b>next</b> Travel Box).<br><br>
 
 	<a href="https://www.google.com/maps/place/OMSI/@45.5305259,-122.6979505,12.92z/data=!4m6!3m5!1s0x54950a72e8b112d1:0xd074694827faf84c!8m2!3d45.5083931!4d-122.6660355!16zL20vMDFzam1y?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
 </table></div>
@@ -774,9 +774,9 @@ aka Portland International Rose Test Garden</p>
 
 <div id="site-table"><p class="site-header-txt">Northwest Bridges</p> 
 <table width="100%"><td valign="top" width="50%">
-		These bridges are thoughout most of Oregon and the Northwest.<br><br>
+		These bridges are throughout most of Oregon and the Northwest.<br><br>
 		
-		This web page is a decent collection of covered bridges in the Eugene area (about 100 miles south of Beaverton:<br><br>
+		This web page is a decent collection of covered bridges in the Eugene area (about 100 miles south of Beaverton):<br><br>
 
 		<a href="https://bestofthenorthwest.com/12-covered-bridges-to-tour-in-autumn/" target="_blank" rel="noopener noreferrer">12 Covered Bridges to Tour in Autumn</a><br><br>
 
@@ -794,7 +794,7 @@ aka Portland International Rose Test Garden</p>
 <div id="area-table" class="area-table">
 <p><span class="area-header-txt">BEAVERTON-TUALATIN VALLEY AREA</span> - Area <span class="f1">B</span><br><br>
 
-Many of the Portland and Beaverton sites shown on a single map: <a href="images-nw/map-pdx.JPG" target="_blank" rel="noopener noreferrer">Portland/Beaverton Reference Map</a></p> </div>
+Many of the Portland and Beaverton sites shown on a single map: <a href="images-nw/map-pdx.JPG" target="_blank" rel="noopener noreferrer">Portland/Beaverton Reference Map</a></p></div>
 
 <div id="site-table"><p class="site-header-txt">Local Wine Region Overview in the Northwest Oregon Area</p> 
 <table width="100%"><td valign="top" width="50%">
@@ -909,7 +909,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 		<a href="https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=140" target="_blank" rel="noopener noreferrer">stateparks.oregon.gov</a><br><br>
 		
-		This Natural Area is in the coast range on the way to the beach. It provides a sweeping view of the coast range and Pacific Ocean up to the Columbia River. The full hike to the summit is about 3.5 miles round trip. The trail is steep and rocky in places. The summit is about 3,283 feet above sea level.<br><br>
+		This Natural Area is in the coast range on the way to the beach. It provides a sweeping distant view of the coast range and Pacific Ocean up to the Columbia River. The full hike to the summit is about 3.5 miles round trip. The trail is steep and rocky in places. The summit is about 3,283 feet above sea level.<br><br>
 
 		The summit is a great place to take a break and enjoy the view.<br><br>
 
@@ -986,7 +986,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 	Below are various sites to see on these two loop trips.<br><br>
 
-	I have heard good things about getting a meal at <a href="https://oceanfrontseaside.com/camp-18/" target="_blank" rel="noopener noreferrer">Camp 18</a> while driving to or from the beach along Hwy 26 ('North Loop'). It is located about two thirds of the way to the beach in the small town of Elsie. A morning logger style breakfast at the start of a day trip loop to the beach sounds like a great way to start the day. <img border="0" src="images-nw/symbol-coffee.svg" class="static-nav-icon"> Camp 18 also serves lunch and dinner for travelers returning from the beach. Outside the restaurant is free museum dedicated to logging (history, equipment).</td>
+	I have heard good things about getting a meal at <a href="https://oceanfrontseaside.com/camp-18/" target="_blank" rel="noopener noreferrer">Camp 18</a> while driving to or from the beach along Hwy 26 ('North Loop'). It is located about two thirds of the way to the beach in the small town of Elsie. A morning logger style breakfast at the start of a day trip loop to the beach sounds like a great way to start the day. <img border="0" src="images-nw/symbol-coffee.svg" class="static-nav-icon"> Camp 18 also serves lunch and dinner for travelers returning from the beach. Outside the restaurant is a free museum dedicated to logging (history, equipment).</td>
 </table></div>
 
 
@@ -1034,7 +1034,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 	<a href="https://www.google.com/maps/place/Astoria,+OR+97103/@46.1431822,-124.2080408,9.21z/data=!4m6!3m5!1s0x54937b440995fb8b:0xf7dd72f1a11b8abf!8m2!3d46.1878841!4d-123.8312534!16zL20vMHRzcw?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
 
-	In 1998, the USS Missouri (BB-63) was taking its final voyage (pulled by tugs) to Hawaii for permanent display. After departing Bremerton, WA it made a stop in Astoria docking at the peir that cruise ships now use. I remember so desparately wanting to see the ship. The boys and I drove up to Astoria to see a line a half mile long to get on the ship. With boys aged 3 and 7, I knew there was no way I could wait in line for hours. I ended up only getting <a href="images-nw/photo-1998-USS-missouri-in-astoria.jpg" target="_blank" rel="noopener noreferrer">photos</a> from a distance including from high ground above the ship.</td>
+	In 1998, the USS Missouri (BB-63) was taking its final voyage (pulled by tugs) to Hawaii for permanent display. After departing Bremerton, WA it made a stop in Astoria docking at the pier that cruise ships now use. I remember so desperately wanting to see the ship. The boys and I drove up to Astoria to see a line a half mile long to get on the ship. With boys aged 3 and 7, I knew there was no way I could wait in line for hours. I ended up only getting <a href="images-nw/photo-1998-USS-missouri-in-astoria.jpg" target="_blank" rel="noopener noreferrer">photos</a> from a distance including from high ground above the ship.</td>
 </table></div>
 
 
@@ -1260,7 +1260,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 		
 		<a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/18/4e/3b/caption.jpg?w=1200&h=1200&s=1" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 	
-		When I review web sites about Seaside, I am struck by the intenstive references to areas and sites <u>around</u> Seaside (that I have mentioned elsewhere on this web page).<br><br>
+		When I review web sites about Seaside, I am struck by the intensive references to areas and sites <u>around</u> Seaside (that I have mentioned elsewhere on this web page).<br><br>
 	
 		<a href="https://www.google.com/maps/place/Seaside+Beach+Oregon/@45.9186498,-123.39639,8.88z/data=!4m6!3m5!1s0x5494a1bb7ebe6c3b:0x41db894896f19593!8m2!3d45.9931529!4d-123.930876!16s%2Fg%2F11c1nqgyyt?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
 	<td valign="top" width="50%">
@@ -1271,7 +1271,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 	
 		<li><a href="https://kessiworld.com/wp-content/uploads/2022/04/Kessiworld-Promenade-2.jpeg" target="_blank" rel="noopener noreferrer">The Promenade</a> is the 1.5 miles concrete walkway adjacent to the beach. See the beach, but don't get all of the sand that comes with walking on the beach.</li>
 		
-		<li>The town is known for various classic tourist activities such as shops, arcades, ice cream spots, restaurants and the Seaside Acquairum.</li>
+		<li>The town is known for various classic tourist activities such as shops, arcades, ice cream spots, restaurants and the Seaside Aquarium.</li>
 		
 		<li>At the south side of Seaside is <a href="https://www.oceanviewresort.com/wp-content/themes/ocean_view_resort/images/resort-beach.jpg" target="_blank" rel="noopener noreferrer">Tillamook Head</a>, a major promontory 1,000 to 1,200 feet above the Pacific Ocean. It is located within Ecola State Park (next 2 Travel Boxes). There is a 12+ mile <a href="https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESvgEBxCJF1ydfyWuHWGosaLyV_tDMTVtkURlvy7vb7n5CJ3px-AX_iDQWyo289koAMdBlMC0oucPhGe8jwHN30qT_TzEQdrwH5Z0YpfO0AeGKN1i_dOM0qzTELStndyG_VozKpRH0qyRCFZ9-JiEAcdbnpt7gWe8OW-MYrnH22C5PmbhhZ1OcEqMa5YHmJGMffxVuozAcKG5c89Y0WQld7kb8wJH0o55v4Gya85VlqmRl5yoY77eIt8b46iSeCepR&ved=2ahUKEwjUl9f-5rKYAxUrEzQIHRoYLYAQFnoECBwQAQ&uoh=2&usg=AOvVaw2lqVVTYDhNRc91Fz-zBH4t" target="_blank" rel="noopener noreferrer">trail</a> connecting Seaside to Cannon Beach. Probably too long for most (or even a day trip to the beach), but it is broken into shorter segments for day hikes.</li>
 		
@@ -1302,7 +1302,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 	<td valign="top" width="50%">
 	<a href="https://assets.goaaa.com/image/upload/c_fill,g_auto,w_1170,h_593,q_auto:best/v1647562566/singularity-migrated-images/cannon-beach-haystack-rock-via-magazine.jpg.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 	
-	Of interest... some 55+ years ago, I remember going to the beach cabin in Cannon Beach of one of our neighbors. During that trip, just north of Cannon Beach, they had just completed some clear cut logging adjacent to Hwy 101. I remember looking at the <a href="https://columbiainsight.org/wp-content/uploads/Jetty-Creek-watershed-Drone-photography-by-Dr.-Trygve-Steen.jpg" target="_blank" rel="noopener noreferrer">desolate landscape</a> and thinking that it was a shame to see the swath of old growth forest cut down. But along with the logging, Clatsop County had/has an agressive tree replanting program. With the thriving 2nd growth, now I drive by the same location and cannot even see where the logging occurred.</td>
+	Of interest... some 55+ years ago, I remember going to the beach cabin in Cannon Beach of one of our neighbors. During that trip, just north of Cannon Beach, they had just completed some clear cut logging adjacent to Hwy 101. I remember looking at the <a href="https://columbiainsight.org/wp-content/uploads/Jetty-Creek-watershed-Drone-photography-by-Dr.-Trygve-Steen.jpg" target="_blank" rel="noopener noreferrer">desolate landscape</a> and thinking that it was a shame to see the swath of old growth forest cut down. But along with the logging, Clatsop County had/has an aggressive tree replanting program. With the thriving 2nd growth, now I drive by the same location and cannot even see where the logging occurred.</td>
 </table></div>
 
 
@@ -1509,18 +1509,18 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 		Neskowin is a quiet coastal village known for:
 		<ul>
-			<li>Proposal Rock is a pominent sea stack topped with trees near the outlet of Hawk Creek (<b>right</b>).</li>
-			<li><a href="https://traveloregon.com/wp-content/uploads/2026/03/26April_Neskowin_hero.jpg" target="_blank" rel="noopener noreferrer">Ghost Forest</a> is a collection of ancient Skitka spruce tree stumps preserved in the sand and surf dating back roughly 2000 years. They were exposed during the 1997-1998 El Nino. Contrary to popular belief, the trees are not petrified. The trees stayed inact due to a combination of factors including dense, waterlogged sand that kept air out and salt water that helped ward off wood-rotting fungi. There are two theories how the trees got buried: gradual dune encroachment or a Cascadia earthquake and tsunami/landslide buried the coast forest in sediment and ocean water.</li>
-			<li>Neskown Beach is 3 miles of sandy beach along a frontage of quiet cottages. <a href="https://i0.wp.com/balabanovaallover.com/wp-content/uploads/2026/09/2026-05-17-08.20.14-1.jpg?fit=1024%2C576&ssl=1" target="_blank" rel="noopener noreferrer">Cascade Head</a> is visible from the beach.</li>
+			<li>Proposal Rock is a prominent sea stack topped with trees near the outlet of Hawk Creek (<b>right</b>).</li>
+			<li><a href="https://traveloregon.com/wp-content/uploads/2026/03/26April_Neskowin_hero.jpg" target="_blank" rel="noopener noreferrer">Ghost Forest</a> is a collection of ancient Sitka spruce tree stumps preserved in the sand and surf dating back roughly 2000 years. They were exposed during the 1997-1998 El Nino. Contrary to popular belief, the trees are not petrified. The trees stayed intact due to a combination of factors including dense, waterlogged sand that kept air out and salt water that helped ward off wood-rotting fungi. There are two theories how the trees got buried: gradual dune encroachment or a Cascadia earthquake and tsunami/landslide buried the coast forest in sediment and ocean water.</li>
+			<li>Neskowin Beach is 3 miles of sandy beach along a frontage of quiet cottages. <a href="https://i0.wp.com/balabanovaallover.com/wp-content/uploads/2026/09/2026-05-17-08.20.14-1.jpg?fit=1024%2C576&ssl=1" target="_blank" rel="noopener noreferrer">Cascade Head</a> is visible from the beach.</li>
 		</ul>
 						
-		There are not many services other than a public restroom and a small local market/cafe. However, Newkowin Beach is immediately off the Hwy 101 strategically well placed for a short stretch break while heading south. The beach is a short walk from the parking area.</td>
+		There are not many services other than a public restroom and a small local market/cafe. However, Neskowin Beach is immediately off the Hwy 101 strategically well placed for a short stretch break while heading south. The beach is a short walk from the parking area.</td>
 	<td valign="top" width="50%">
 	<a href="https://neskowinshores.org/wp-content/uploads/2020/10/proposal-rock-neskowin-post-card-1990s.jpeg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
 	<a href="https://www.google.com/maps/place/Neskowin+Beach/@45.2725744,-124.0511511,8.46z/data=!4m6!3m5!1s0x54eae95e606a02ff:0x10537c3a5b171bf4!8m2!3d45.1007983!4d-123.9858473!16s%2Fg%2F1hhgjm20_?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
 
-	Between Neskowin and Lincoln City, an agressive hiker can do an approximate 3.1 mile hike from a remote parking area to the <a href="https://images.squarespace-cdn.com/content/v1/6226f62738f4f73d2b353e79/2f42f798-9049-4999-a62b-e9dd64287e1a/DSC09329.jpg" target="_blank" rel="noopener noreferrer">Cascade Head Lower Viewpoint</a>. This scene looks to the South from Cascade Head. I call it aggressive for the 1200+ foot elevation gain in 3.1 miles.</td>
+	Between Neskowin and Lincoln City, an aggressive hiker can do an approximate 3.1 mile hike from a remote parking area to the <a href="https://images.squarespace-cdn.com/content/v1/6226f62738f4f73d2b353e79/2f42f798-9049-4999-a62b-e9dd64287e1a/DSC09329.jpg" target="_blank" rel="noopener noreferrer">Cascade Head Lower Viewpoint</a>. This scene looks to the South from Cascade Head. I call it aggressive for the 1200+ foot elevation gain in 3.1 miles.</td>
 </table></div>
 
 
@@ -1541,7 +1541,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 	<p style="text-align: center">View to the North<br>
 	<a href="https://static.wixstatic.com/media/35f303_f6807a780e7e460b85c62fdba650f30d~mv2.jpg/v1/fill/w_980,h_652,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/35f303_f6807a780e7e460b85c62fdba650f30d~mv2.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p>
 
-	In the <b>above</b> photo, the prominent head sticking out in the ocean in the distance is Cascade Head (mentioned in the Neskown Travel Box)<br><br>
+	In the <b>above</b> photo, the prominent head sticking out in the ocean in the distance is Cascade Head (mentioned in the Neskowin Travel Box)<br><br>
 
 	Some descriptions of the trail mention wet, muddy areas to traverse if it has rained recently.<br><br>
 
@@ -2514,7 +2514,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 <table width="100%"><td valign="top" width="50%">
 		Area <span class="f2">G</span> - 170+ miles North of Beaverton <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"><br><br>
 
-		The ferries criss cross all around the Puget Sound to the West of Seattle. Both for pedestrians and those taking their car along. We took a vacation about 20 years ago totally dedicated to riding the ferries to different sites/landings all around the Sound. Lots of different towns, lighthouses and natural environments to see.<br><br>
+		The ferries crisscross all around the Puget Sound to the West of Seattle. Both for pedestrians and those taking their car along. We took a vacation about 20 years ago totally dedicated to riding the ferries to different sites/landings all around the Sound. Lots of different towns, lighthouses and natural environments to see.<br><br>
 
 		<a href="https://qph.cf2.quoracdn.net/main-qimg-f771fd4305312d018ee072ad155d8fe1-pjlq" target="_blank" rel="noopener noreferrer">Map</a> of the ferry routes.<br><br>
 
