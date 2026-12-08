@@ -89,7 +89,7 @@ html				{scroll-behavior: smooth; }
 <div id="Content">
 <p class="site-header-txt"><a href="https://pbo-or.github.io/nw-travel1.shtml"><span class="area-header-txt">Northwest Travel Sites</span></a></p> 
 
-<p style="text-align: center">Last update: December 7, 2026</p>
+<p style="text-align: center">Last update: December 8, 2026</p>
 
 <p style="text-align: center"><img border="0" src="images-nw/map-nw-general.jpg" width="608" height="auto" style="border: 0px solid black; box-shadow: 8px 8px 12px #999"></p>
 
@@ -129,32 +129,42 @@ Control+Home or the <span style="color: #008000; font-weight: bold; "><b>green</
 	Site icons used on this page:<br>
 	
 	<blockquote>
-		<img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon">&nbsp;&nbsp;&nbsp;=&nbsp; Bring binoculars<br><br>
+		<img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">Bring binoculars</span><br><br>
 
-		<img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon">&nbsp;&nbsp;&nbsp;=&nbsp; Bring hiking boots or comfortable hiking shoes<br><br>
+		<img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon"><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">Bring hiking boots or comfortable hiking shoes</span><br><br>
 
-		<img border="0" src="images-nw/symbol-max.svg" class="static-nav-icon">&nbsp;&nbsp;&nbsp;=&nbsp; Accessible by MAX Light Rail and/or Portland Streetcar<br><br>
+		<img border="0" src="images-nw/symbol-max.svg" class="static-nav-icon"><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">Accessible by MAX Light Rail and/or Portland Streetcar</span><br><br>
 
-		<img border="0" src="images-nw/symbol-stopwatch.svg" class="static-nav-icon">&nbsp;&nbsp;&nbsp;=&nbsp; Not a destination, but worth a quick stop if traveling near<br><br>
+		<img border="0" src="images-nw/symbol-stopwatch.svg" class="static-nav-icon"><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">Not a destination, but worth a quick stop if traveling near</span><br><br>
 
-		<img border="0" src="images-nw/symbol-coffee.svg" class="static-nav-icon">&nbsp;&nbsp;&nbsp;=&nbsp; Have encountered some good coffee at this site<br><br>
+		<img border="0" src="images-nw/symbol-coffee.svg" class="static-nav-icon"><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">Have encountered some good coffee at this site</span><br><br>
 
-		<img border="0" src="images-nw/symbol-books.svg" class="static-nav-icon">&nbsp;&nbsp;&nbsp;=&nbsp; I can't help it. These sites bring out the military/navy history buff in me.<br><br>
+		<img border="0" src="images-nw/symbol-books.svg" class="static-nav-icon"><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">I can't help it. These sites bring out the military/navy history buff in me.</span><br>
+		
+		<blockqoute><blockquote>
+			<span style="color: green; font-weight: bold;"><span style="padding-left: 10px;">For non-military enthusiasts, there is relief: often the same sites that are loaded with </span><br>
+			<span style="padding-left: 10px;">military history often have great scenic views (especially those along water fronts).</span></span>
+		</blockquote></blockquote>
 
-		<img border="0" src="images-nw/symbol-tix.svg" class="static-nav-icon">&nbsp;&nbsp;&nbsp;=&nbsp; Various parks charge a parking or entrance fee. But we now have 2 park passes:
+	<blockquote>
+		<img border="0" src="images-nw/symbol-tix.svg" class="static-nav-icon"><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">Various parks charge a parking or entrance fee. But we now have 2 park passes:</span>
 		<ul><ul>
 			<li>America The Beautiful Pass for National Parks Service (NPS) and Federal Recreational Lands. Got it as part of a senior citizen life time pass. Already recouped half of the Pass cost during a recent road trip.</li>
 			<li>Recently acquired a 10 year free parking pass for Oregon State Parks as part of a program offered to vets with disabilities.<br></li>
 		</ul></ul>
+	</blockquote>
 
-		<blockqoute><blockquote><blockquote>
-			Both passes apply to the entry vehicle and its occupants<br><br>
+		<blockqoute><blockquote><blockquote><blockquote>
+			Both passes apply to the entry vehicle and its occupants.<br><br>
 
 			Not being Washington State residents, we don't qualify for any free benefits for those parks. Washington State does have a one day Discover pass that can be purchased for entry and parking at all Washington State Parks.
-		</blockqoute></blockquote></blockquote>
+		</blockqoute></blockquote></blockquote></blockquote>
 		
-		&nbsp;<img src="images-general/down-arrow.svg" class="static-icon" />&nbsp;&nbsp;&nbsp;&nbsp;=&nbsp; The link before this arrow is a dropdown box. Click on the link to expand the box. Refresh browser to collapse box(es).
+	<blockquote>
+		&nbsp;<img src="images-general/down-arrow.svg" class="static-icon" /><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">The link before this arrow is a dropdown box. Click on the link to expand the box.</span><br>
 	</blockquote>
+	
+	Refresh browser to collapse dropdownbox(es).<br><br>
 	
 	I found a few online articles that compliment content on this web page. Sometimes the content either expires or is locked at the source. So, for simple viewing and access to the content, I converted them to simple PDF documents.<br><br> 
 	
@@ -463,7 +473,7 @@ aka Portland International Rose Test Garden</p>
 
 <div id="site-table"><p class="site-header-txt">Forest Park</p> 
 <table width="100%"><td valign="top" width="50%">
-		Area <span class="f2">A</span> - Portland West Hills - 4 miles East of Beaverton <img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon"><br><br>
+		Area <span class="f2">A</span> - Portland West Hills - 4 miles East of Beaverton <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon"><br><br>
 
 		Within the City of Portland, this is one of the largest city parks in the country. About 8 miles long in the west hills above Portland.<br><br>
 
@@ -651,7 +661,7 @@ aka Portland International Rose Test Garden</p>
 
 		We recently visited the nearby Mount Angel Abbey (Monastery). It was so unexpected that I decided to give the Abbey its own Travel Box (<b>next</b>).</td>
 	<td valign="top" width="50%">
-	<a href="https://www.statesmanjournal.com/gcdn/-mm-/5f05378b30c2de2908e142ad6eb6c80b73daccef/c=0-140-2800-1715/local/-/media/Salem/2014/09/13/sal0913-oktoberfestarsecondary.jpg20140912.jpg?width=2800&height=1575&fit=crop&format=pjpg&auto=webp" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
+	<a href="https://www.pdxmonthly.com/wp-content/uploads/ink-cloudinary/Glockenspiel_no_sign_npbvr7.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 </table></div>
 
 
@@ -766,15 +776,15 @@ aka Portland International Rose Test Garden</p>
 
 		<a href="https://www.alltrails.com/parks/us/oregon/silver-falls-state-park" target="_blank" rel="noopener noreferrer">alltrails.com/parks/us/oregon/silver-falls-state-park</a><br><br>
 
-		<a href="https://media.cntraveler.com/photos/627d6d9d711456a8bef300e0/16:9/w_1920,c_limit/Silver%2520Falls%2520State%2520Park_GettyImages-977850572.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
-	<td valign="top" width="50%">
-	<a href="https://www.registerguard.com/gcdn/-mm-/bffa432f834a1943d9e2e4f9f7d456be8537fe0a/c=0-300-3200-2100/local/-/media/2020/08/17/Eugene/ghows-CK-200619750-7db34c35.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
+		<a href="https://media.cntraveler.com/photos/627d6d9d711456a8bef300e0/16:9/w_1920,c_limit/Silver%2520Falls%2520State%2520Park_GettyImages-977850572.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	There is one hike combination of 7.2 miles to view ten different waterfalls. I understand there are varying hike lengths for those with less endurance.<br><br>
+		There is one hike combination of 7.2 miles to view ten different waterfalls. I understand there are varying hike lengths for those with less endurance.<br><br>
 
-	Free parking with State Park Pass<br><br>
+		Free parking with State Park Pass<br><br>
 	
-	<a href="https://www.google.com/maps/place/Silver+Falls+State+Park/@45.418786,-123.7517267,8.54z/data=!4m6!3m5!1s0x54bfedda86d4a279:0x3d55c036fa2ccf71!8m2!3d44.8652189!4d-122.6262228!16s/m/0268vc1?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
+		<a href="https://www.google.com/maps/place/Silver+Falls+State+Park/@45.418786,-123.7517267,8.54z/data=!4m6!3m5!1s0x54bfedda86d4a279:0x3d55c036fa2ccf71!8m2!3d44.8652189!4d-122.6262228!16s/m/0268vc1?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
+	<td valign="top" width="50%">
+	<a href="https://wvva.objects.liquidweb.services/photos/1187-salem_silverfallshike2_calebwallace-720x1000.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 </table></div>
 
 
@@ -1086,7 +1096,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 	<a href="https://classicboatshow.com/wp-content/uploads/2021/03/journey-1024x609.jpeg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 	
 	<p style="text-align: center">Mariners Hall<br>
-	<a href="https://www.orartswatch.org/wp-content/uploads/2026/10/inside-building-1024x572.jpeg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p>
+	<a href="https://cloudfront-us-east-1.images.arcpublishing.com/opb/ROORSDQ7AZEZVBODZI6JI3S274.JPG" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p>
 
 	I have seen recent photos of a <a href="https://www.pdxmonthly.com/wp-content/uploads/ink-cloudinary/CRMM_Thumbnail_May_yqyzd1.jpg" target="_blank" rel="noopener noreferrer">pilot boat</a> now on the display in front of the museum.<br><br>
 		
@@ -1203,7 +1213,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 	The old military post housing is now a public residential area, but in a drive-thru you can see the outlines of the former officer housing and parade ground.<br><br>
 
-	In 1906 the <a href="https://www.oregonhistoryproject.org/media/uploads/Wreck-of-Peter-Iredale-1906-FSDM.jpg">Peter Iredale</a> ran aground at the beach. No loss of life, but the ship was abandoned as a loss. For over a century sands have shifted with the tides and storms. Recently in October 2023, much of the ship's steel hull was exposed. In looking at this <a href="https://www.oregonlive.com/resizer/72Hx2eove1cQ3yzr0maEI5YTTc4=/800x0/smart/cloudfront-us-east-1.images.arcpublishing.com/advancelocal/5IBRDQ5JURHOZCSSUYXZ274MXU.JPG" target="_blank" rel="noopener noreferrer">	photo</a>, consider that in the 1970's I remember visiting the site to only see only a foot of the top of the bow of the ship exposed in the sand. Gives a flavor for how much the beach shifts around over time.<br><br>
+	In 1906 the <a href="https://www.oregonhistoryproject.org/media/uploads/Wreck-of-Peter-Iredale-1906-FSDM.jpg">Peter Iredale</a> ran aground at the beach. No loss of life, but the ship was abandoned as a loss. For over a century sands have shifted with the tides and storms. Recently in October 2023, much of the ship's steel hull was exposed. In looking at this <a href="https://www.oregonlive.com/resizer/72Hx2eove1cQ3yzr0maEI5YTTc4=/800x0/smart/cloudfront-us-east-1.images.arcpublishing.com/advancelocal/5IBRDQ5JURHOZCSSUYXZ274MXU.JPG" target="_blank" rel="noopener noreferrer">photo</a>, consider that in the 1970's I remember visiting the site to only see only a foot of the top of the bow of the ship exposed in the sand. Gives a flavor for how much the beach shifts around over time.<br><br>
 
 	<a href="https://www.google.com/maps/place/Fort+Stevens+State+Park/@46.1893233,-124.019104,12.04z/data=!4m6!3m5!1s0x549365e7b416899f:0xe6d2b271686f4771!8m2!3d46.1993713!4d-123.9790652!16s/g/1n3dw4ynx?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
 </table></div>
@@ -1216,9 +1226,9 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 		<a href="https://www.lewisandclark.travel/listing/cape-disappointment-state-park-lewis-and-clark-interpretive-center" target="_blank" rel="noopener noreferrer">lewisandclark.travel/listing/cape-disappointment-state-park-lewis-and-clark-interpretive-center/</a><br><br>
 		<a href="https://parks.wa.gov/find-parks/state-parks/cape-disappointment-state-park/lewis-clark-interpretive-center" target="_blank" rel="noopener noreferrer">parks.wa.gov</a><br><br>
 
-		Decent museum dedicated to the Lewis and Clark Voyage of Discovery (8000 mile round trip to/from St. Louis).<br><br>
+		Decent museum dedicated to the Lewis and Clark Voyage of Discovery (8,000 mile round trip to/from St. Louis).<br><br>
 
-		Cape Disappointment Lighthouse is a short hiking distance away (half mile 15 minute hike).<br><br>
+		<a href="https://www.wta.org/site_images/trip-reports/2023/tripreport-image-2023-07-14-1206393135/@@images/b73a550c-d169-42bb-9e93-ee68c3af152e.jpeg" target="_blank" rel="noopener noreferrer">Cape Disappointment Lighthouse</a> is a short hiking distance away (half mile 15 minute hike).<br><br>
 
 		The museum and lighthouse are within Fort Canby State Park.Along with Fort Stevens in Oregon and Fort Columbia in Washington, Fort Canby was one of the three forts protecting the entrance to the Columbia River from the Pacific Ocean. Fort Canby includes several bunkers and other military structures<br><br>
 
@@ -1294,7 +1304,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 		<a href="https://www.cannonbeach.org" target="_blank" rel="noopener noreferrer">cannonbeach.org</a><br><br>
 
-		Very picturesque tourist town. Very well known to Oregon residents. Haystack Rock (the prominent rock feature off the beach) is 235 ft high and is the 3rd highest intertidal structure in the world.<br><br>
+		Very picturesque tourist town. Very well known to Oregon residents. <a href="https://www.craiggoodwinphoto.com/images/xl/cannon-beach-haystack-rock-elk4-1.jpg" target="_blank" rel="noopener noreferrer">Haystack Rock</a> (the prominent rock feature off the beach) is 235 ft high and is the 3rd highest intertidal structure in the world.<br><br>
 
 		Shops, art galleries, food, beach access, nearby Ecola State Park (next Travel Box). Lots high end vacation homes.<br><br>
 
@@ -1401,7 +1411,9 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 		Some other things to do in the Tillamook area:<br><br>
 
-		<a href="https://52perfectdays.com/articles/savoring-tillamooks-cheese-and-coastal-beauty/" target="_blank" rel="noopener noreferrer">52perfectdays.com/articles/savoring-tillamooks-cheese-and-coastal-beauty</a></td>
+		<a href="https://52perfectdays.com/articles/savoring-tillamooks-cheese-and-coastal-beauty/" target="_blank" rel="noopener noreferrer">52perfectdays.com/articles/savoring-tillamooks-cheese-and-coastal-beauty</a><br><br>
+	
+		Of note: With any big dairy business, be prepared to see cows (and their wonderous odors if a breezy day) around the county.</td>
 	<td valign="top" width="49%">
 	<a href="https://d3uw6f38ocgirn.cloudfront.net/media/up/116/b2ffab338a4bbd209a7382659418949a_TillamookCheeseFactory.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 	
@@ -1585,6 +1597,8 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 		They have a fairly decent collection of local travel books.<br><br>
 
 		I think this is the best used bookstore along the Oregon coast.<br><br>
+
+		The <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP79riuF_2ORbIYIEQNkrqO8dp4CzPqQ2fKCZ0Y_Vd9OWmtqj6EJzZxEQE&s=10" target="_blank" rel="noopener noreferrer">store</a> is easy miss along the main highway especially if you are in a hurry to see sites further south.<br><br>
 
 		Recent newspaper <a href="images-nw/coast-roberts-bookshop.pdf">article</a> (PDF).<br><br>
 
@@ -2022,7 +2036,7 @@ Unfortunately, partaking in any Hood River activities beyond quick stops will 'e
 	Looks interesting. Something you don't envision as part of your Mount Hood experience.<br><br>
 
 	From a distance, the flow looks smooth (like <b>above</b>). Up close, it is actually numerous large boulders (<b>left</b>).<br><br>
-	<a href="https://www.google.com/maps/place/Parkdale+Lava+Flow/@45.4364808,-121.7983922,36944m/data=!3m1!1e3!4m6!3m5!1s0x5495fecc3e69780d:0x572807e520a26087!8m2!3d45.4959997!4d-121.6224289!16s/g/1tf7rvn8?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
+	<a href="https://www.google.com/maps/place/Parkdale+Lava+Flow/@45.4850847,-121.7616538,57398m/data=!3m1!1e3!4m6!3m5!1s0x5495fecc3e69780d:0x572807e520a26087!8m2!3d45.4959997!4d-121.6224289!16s%2Fg%2F1tf7rvn8?hl=en&entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
 </table></div>
 
 
@@ -2174,7 +2188,7 @@ Unfortunately, partaking in any Hood River activities beyond quick stops will 'e
 
 		It is minutes south of Bend<br><br>
 
-		This museum has received some high praise for its displays.<br><br>
+		This museum has received some high praise for its <a href="https://upload.wikimedia.org/wikipedia/commons/6/65/High_Desert_Museum%2C_Oregon_%282013%29_-_17.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" target="_blank" rel="noopener noreferrer">displays</a>.<br><br>
 
 		Spring-Fall Admission: Adults $24<br>
 		Seniors (65+) $19<br><br>
@@ -2276,7 +2290,9 @@ Traveling South of Eugene (about 100 miles South of Portland) will likely result
 
 	Free entrance with NPS Pass<br><br>
 
-	<a href="https://www.google.com/maps/place/Crater+Lake+National+Park/@44.1186908,-123.8770564,7.21z/data=!4m6!3m5!1s0x54c6170840e5e339:0x902bf2e1452fe3a3!8m2!3d42.9294762!4d-122.1279394!16zL20vMDE3eXk0?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
+	<a href="https://www.google.com/maps/place/Crater+Lake+National+Park/@44.1186908,-123.8770564,7.21z/data=!4m6!3m5!1s0x54c6170840e5e339:0x902bf2e1452fe3a3!8m2!3d42.9294762!4d-122.1279394!16zL20vMDE3eXk0?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
+
+	Crater Lake is doable in one day, but but you will likely get exhausted by the end of the long day (with the freeway and highway driving).</td>
 </table></div>
 
 
@@ -2391,7 +2407,7 @@ Traveling North of Mt St Helens will likely result in a multi-day trip especiall
 
 		<a href="https://i.pinimg.com/originals/68/d8/a0/68d8a0a8d6ea8598c9106c239833c0b2.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-		During one of our various trips, we stayed at the Manresa Castle in Port Townsend. Rumored to be haunted. Unusual experience. In reviewing photos afterwards, it seems we captured evidence of <a href="images-nw/photo-wa-port-townsend-manresa-orbs.jpg" target="_blank" rel="noopener noreferrer">orbs</a> while roaming the hallways.<br><br>
+		During one of our various trips, we stayed at the <a href="https://img.atlasobscura.com/dcQ64uuatOLO-4lVEHaSHwALEbxcvySbL2P8rD2DrdY/rt:fit/w:1200/q:80/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy83MjEz/OTNhZi1iNWY3LTQz/ZDItOWI0NS00NDEy/MjI1ZjM0M2Y5YzVl/NDcyMjI3NDMxN2E4/NzRfbWFucmVzYS1j/YXN0bGUuanBn.jpg" target="_blank" rel="noopener noreferrer">Manresa Castle</a> in Port Townsend. Rumored to be haunted. Unusual experience. In reviewing photos afterwards, it seems we captured evidence of <a href="images-nw/photo-wa-port-townsend-manresa-orbs.jpg" target="_blank" rel="noopener noreferrer">orbs</a> while roaming the hallways.<br><br>
 
 		See Fort Worden in the next Travel Box.</td>
 	<td valign="top" width="50%">
@@ -2412,7 +2428,7 @@ Traveling North of Mt St Helens will likely result in a multi-day trip especiall
 
 		<a href="https://www.naturallyamazing.com/americasparks/428202185815PM.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 	<td valign="top" width="50%">
-	The former coastal artillery post on the north side of Port Townsend () was located to protect the entry of the Puget Sound from enemy subs during WWII. It includes a parade ground and officers' row housing, concrete bunkers.<br><br>
+	<a href="https://foxrvtravel.com/wp-content/uploads/2022/10/PXL_20220902_210759524-2.jpg" target="_blank" rel="noopener noreferrer">Photo</a> of Fort Worden during WWII.<br><br>
 	
 	<a href="https://www.van-tramp.com/wp/wp-content/uploads/2015/09/IMG_7092.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
@@ -2533,7 +2549,7 @@ Traveling North of Mt St Helens will likely result in a multi-day trip especiall
 <table width="100%"><td valign="top" width="50%">
 		Area <span class="f2">G</span> - 170+ miles North of Beaverton <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"><br><br>
 
-		The ferries crisscross all around the Puget Sound to the West of Seattle. Both for pedestrians and those taking their car along. We took a vacation about 20 years ago totally dedicated to riding the ferries to different sites/landings all around the Sound. Lots of different towns, lighthouses and natural environments to see.<br><br>
+		The <a href="https://media-hofftoseetheworld.s3.us-west-2.amazonaws.com/wp-content/uploads/2021/01/26111249/Puget-Sound-Islands-1024x691.jpg" target="_blank" rel="noopener noreferrer">ferries</a> crisscross all around the Puget Sound to the West of Seattle. Both for pedestrians and those taking their car along. We took a vacation about 20 years ago totally dedicated to riding the ferries to different sites/landings all around the Sound. Lots of different towns, lighthouses and natural environments to see.<br><br>
 
 		<a href="https://qph.cf2.quoracdn.net/main-qimg-f771fd4305312d018ee072ad155d8fe1-pjlq" target="_blank" rel="noopener noreferrer">Map</a> of the ferry routes.<br><br>
 
@@ -2652,6 +2668,8 @@ Traveling North of Mt St Helens will likely result in a multi-day trip especiall
 	</ul>
 	
 	<p>The small town of Forks is located between the National Park and the ocean to the West. This is the setting for the Twilight movies. Given the adjacent rain forest conditions, this is one of the most overcast areas of the country on a continual basis.<br><br>
+
+	About 40 miles Northwest of the Olympic National Park is Cape Flattery, the furtherest northwest point in the contiguous United States. It is possible to drive to to Cape Flattery. Unfortunately, the <a href="https://d6qyz3em3b312.cloudfront.net/upload/images/media/2020/11/04/28244454799_b1ac88f435_k.2048x1024.jpg" target="_blank" rel="noopener noreferrer">Cape Flattery Lighthouse</a> is not open to the public and a $20 permit is required to enter the Makah Indian Reservation.<br><br>
 
 	<a href="https://www.google.com/maps/place/Olympic+National+Park/@46.5618859,-125.0067717,7.08z/data=!4m6!3m5!1s0x548e8009cf0472d1:0x2087abb27d7951!8m2!3d47.8021067!4d-123.6043524!16zL20vMDE1bnJu?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a></p></td>
 </table></div>
