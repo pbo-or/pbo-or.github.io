@@ -104,8 +104,22 @@ html				{scroll-behavior: smooth; }
 <a href="#NWashington">Seattle/N. Washington - Area G</a><br><br>
 
 To return to top of this page (and these Quick Navigation Links), click <br>
-Control+Home or the <span style="color: #008000; font-weight: bold; "><b>green</b></span> <b>Top</b> box in the lower right corner<br><br>
+Control+Home or the <span style="background-color: #00a700; padding: 1px 7px 3px 7px; border-radius: 6px; color: #0000FF;"><b>↑ Top</b></span> box in the lower right corner<br><br>
 <!-- <i>I have read that in some browsers that these Quick Links may not work.</i></p><br> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 <p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(ABOUTBox)">About This Web Page</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
 <div id="ABOUTBox" style="display: none">
@@ -1205,7 +1219,9 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 		<a href="https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=129" target="_blank" rel="noopener noreferrer">stateparks.oregon.gov</a><br><br>
 
-		State Park including campground, beach access, coastal and Columbia River viewpoints (<b>below</b>), museum, concrete bunkers and gun emplacements (<b>right</b>). Fort Stevens was a former fort defending the end of the Columbia River at the Pacific from Japanese submarines. In 1942 an enemy sub actually fired upon the fort. They missed their target a long ways off. They were aiming at a supposed submarine base on the other side of Astoria (that was never built) and hit ground 10 miles away. Good intelligence from High Command!<br><br>
+		State Park including campground, beach access, coastal and Columbia River viewpoints (<b>below</b>), museum, concrete bunkers and gun emplacements (<b>right</b>). Fort Stevens was a former fort defending the end of the Columbia River at the Pacific from Japanese submarines.<br><br>
+		
+		In 1942 an enemy sub actually fired upon the fort. They missed their target a long ways off. They were aiming at a supposed submarine base on the other side of Astoria (that was never built) and hit ground 10 miles away. Good intelligence from High Command!<br><br>
 
 		Free parking with State Park Pass<br><br>
 
@@ -1278,7 +1294,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 		
 		<a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/18/4e/3b/caption.jpg?w=1200&h=1200&s=1" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 	
-		When I review web sites about Seaside, I am struck by the intensive references to areas and sites <u>around</u> Seaside (that I have mentioned elsewhere on this web page).<br><br>
+		When I review web sites about Seaside, I am struck by the number of extensive references to areas and sites <u>around</u> Seaside (that I have mentioned elsewhere on this web page).<br><br>
 	
 		<a href="https://www.google.com/maps/place/Seaside+Beach+Oregon/@45.9186498,-123.39639,8.88z/data=!4m6!3m5!1s0x5494a1bb7ebe6c3b:0x41db894896f19593!8m2!3d45.9931529!4d-123.930876!16s%2Fg%2F11c1nqgyyt?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
 	<td valign="top" width="50%">
@@ -1460,7 +1476,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 		
 		The viewpoints at Cape Lookout are visited twice every year by many to view the migration of gray whales up and down the Pacific Coast. Gray whales migrate southbound from mid-December through mid-January and northbound from late February or late March through June.<br><br>
 		
-		Good photos are hard to take with a conventional camera, but the whales can be seen blowing and surfacing for air. Binos are a must. In the early 2000's we hiked out on Cape Lookout and observed perhaps a dozen whales during their migration.<br><br>
+		Good photos are hard to take with a cell phone, but the whales can be seen blowing and surfacing for air. Binos are a must. In the early 2000's we hiked out on Cape Lookout and observed perhaps a dozen whales during their migration.<br><br>
 
 		<a href="https://www.google.com/maps/place/Cape+Lookout+State+Park/@45.663639,-124.1501561,8.54z/data=!4m6!3m5!1s0x54ead87b0e0dd927:0x83bff20f3660b696!8m2!3d45.355822!4d-123.9714861!16zL20vMDY3ZzJ6?hl=en&entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
 	<td valign="top" width="50%">
@@ -2584,7 +2600,9 @@ Traveling North of Mt St Helens will likely result in a multi-day trip especiall
 
 		I have read about a few tour boat businesses that will refund the day trip cost if you don't see any orcas that day.<br><br>
 
-		There are some whale watching partial day trips available on the Oregon Coast. But that is mostly seasonal during the grey whale migrations.<br><br>
+		I have include numerous photos of orcas on this web page. They can be see year round in the Puget Sound, but viewing is best April-October. Puget Sound does actually have some <a href="https://static.wixstatic.com/media/7c8975_7b30834904e54a78872f5d4c3babbef1~mv2.jpg/v1/fill/w_980,h_588,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/7c8975_7b30834904e54a78872f5d4c3babbef1~mv2.jpg" target="_blank" rel="noopener noreferrer">gray whales</a> that regularly feed in the North Puget Sound area late February through April. But the orcas are the main attraction for whale watching.<br><br>
+
+		There are some whale watching partial day trips available on the Oregon Coast. But that is mostly seasonal during the gray whale migrations.<br><br>
 
 		Comparison <a href="images-nw/pdf-wa-car-ferry-vs.whale-watching-boat-tour.pdf">article</a> (PDF) of whale watching excursions versus the Washington State Ferry System.</td>
 	<td valign="top" width="50%">
