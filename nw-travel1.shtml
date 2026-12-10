@@ -91,35 +91,27 @@ html				{scroll-behavior: smooth; }
 
 <p style="text-align: center">Last update: December 9, 2026</p>
 
-<p style="text-align: center"><img border="0" src="images-nw/map-nw-general.jpg" width="608" height="auto" style="border: 0px solid black; box-shadow: 8px 8px 12px #999"></p>
+<p style="text-align: center"><img border="0" src="images-nw/map-nw-general.jpg" width="608" height="auto" style="border: 0px solid black; box-shadow: 8px 8px 12px #999"></p><br>
 
-<p style="text-align: center"><b>Quick Navigation Links</b>:<br><br>
+<table width="100%">
+				<td valign="top" width="23%"></td>
+			<td valign="top" width="25%">
+			<p style="text-align: center"><b>Quick Navigation Links</b>:<br><br>
 
-<a href="#Portland">Portland - Area A</a><br>
-<a href="#Beaverton">Beaverton - Area B</a><br>
-<a href="#Coast">Coast/Beaches - Area C</a><br>
-<a href="#Vancouver">Vancouver - Area D</a><br>
-<a href="#ColumbiaRiver">Columbia River+ - Area E</a><br>
-<a href="#SOregon">S. Oregon/N. California - Area F </a><br>
-<a href="#NWashington">Seattle/N. Washington - Area G</a><br><br>
-
-To return to top of this page (and these Quick Navigation Links), click <br>
-Control+Home or the <span style="background-color: #00a700; padding: 1px 7px 3px 7px; border-radius: 6px; color: #0000FF;"><b>↑ Top</b></span> box in the lower right corner<br><br>
-<!-- <i>I have read that in some browsers that these Quick Links may not work.</i></p><br> -->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+			<a href="#Portland">Portland - Area A</a><br>
+			<a href="#Beaverton">Beaverton - Area B</a><br>
+			<a href="#Coast">Coast/Beaches - Area C</a><br>
+			<a href="#Vancouver">Vancouver - Area D</a><br>
+			<a href="#ColumbiaRiver">Columbia River+ - Area E</a><br>
+			<a href="#SOregon">S. Oregon/N. California - Area F </a><br>
+			<a href="#NWashington">Seattle/N. Washington - Area G</a></p></td>
+		<td valign="top" width="30%"><br><br>
+		<p style="text-align: center">To return to top of this page<br>
+		(and these Quick Navigation Links),<br>
+		enter <span style="background-color: #000000; padding: 1px 6px 2px 4px; border-radius: 6px; color: #ffffff;">Cntl</span>+<span style="background-color: #000000; padding: 1px 6px 2px 5px; border-radius: 6px; color: #ffffff;">Home</span> or click the <span style="background-color: #00a700; padding: 1px 7px 3px 7px; border-radius: 6px; color: #0000FF;"><b>↑ Top</b></span><br> box button in the lower right corner</p></td>
+	<td valign="top" width="22%"></td>
+</table>
+<br>
 
 <p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(ABOUTBox)">About This Web Page</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
 <div id="ABOUTBox" style="display: none">
