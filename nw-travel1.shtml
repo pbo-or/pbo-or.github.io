@@ -90,7 +90,7 @@ html				{scroll-behavior: smooth; }
 <div id="Content">
 <p class="site-header-txt"><a href="https://pbo-or.github.io/nw-travel1.shtml"><span class="area-header-txt">Northwest Travel Sites</span></a></p> 
 
-<p style="text-align: center">Last update: December 10, 2026</p>
+<p style="text-align: center">Last update: December 11, 2026</p>
 
 <p style="text-align: center"><img border="0" src="images-nw/map-nw-general.jpg" width="608" height="auto" style="border: 0px solid black; box-shadow: 8px 8px 12px #999"></p><br>
 
@@ -109,7 +109,8 @@ html				{scroll-behavior: smooth; }
 		<td valign="top" width="30%"><br><br>
 		<p style="text-align: center">To return to top of this page<br>
 		(and these Quick Navigation Links),<br>
-		enter <span style="background-color: #000000; padding: 1px 6px 2px 4px; border-radius: 6px; color: #ffffff;">Cntl</span>+<span style="background-color: #000000; padding: 1px 6px 2px 5px; border-radius: 6px; color: #ffffff;">Home</span> or click the <span style="background-color: #00a700; padding: 1px 7px 3px 7px; border-radius: 6px; color: #0000FF;"><b>↑ Top</b></span><br> box button in the lower right corner</p></td>
+		enter <span style="background-color: #000000; padding: 1px 6px 2px 4px; border-radius: 6px; color: #ffffff;">Cntl</span>+<span style="background-color: #000000; padding: 1px 6px 2px 5px; border-radius: 6px; color: #ffffff;">Home</span> or click the <span style="background-color: #00a700; padding: 1px 7px 3px 7px; border-radius: 6px; color: #0000FF;"><b>↑ Top</b></span><br>
+		button in the lower right corner</p></td>
 	<td valign="top" width="22%"></td>
 </table>
 <br>
@@ -118,7 +119,7 @@ html				{scroll-behavior: smooth; }
 <div id="ABOUTBox" style="display: none">
 	I put together this web page to give travel ideas for a Pacific Northwest visit. It is for personal use only (friends and family). If shared, please make sure the receiver understands this. If you spot errors or page problems, don't hesitate to send me an email so I can make any needed updates. PBO<br><br>
 
-	Below are more 100 unique site <b>Travel Boxes</b> corresponding with the above map areas. Another <a href="images-nw/map-or-boxes.JPG" target="_blank" rel="noopener noreferrer">map</a> with specific sites.<br><br>
+	Below are more 100 unique <b>Site Boxes</b> corresponding with the above map areas. Another <a href="images-nw/map-or-boxes.JPG" target="_blank" rel="noopener noreferrer">map</a> with specific sites.<br><br>
 
 	During a week long visit to Oregon, there is obviously no way to see all of these sites. So by refining your preferences and interests, we can tailor a more focused causal week of visiting desired sites in the Portland area or the Northwest in general.<br><br>
 
@@ -144,7 +145,7 @@ html				{scroll-behavior: smooth; }
 
 		<img border="0" src="images-nw/symbol-stopwatch.svg" class="static-nav-icon"><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">Not a destination, but worth a quick stop if traveling near</span><br><br>
 
-		<img border="0" src="images-nw/symbol-coffee.svg" class="static-nav-icon"><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">Have encountered some good coffee at this site</span><br><br>
+		<img border="0" src="images-nw/symbol-coffee.svg" class="static-nav-icon"><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">Have encountered or heard about some good coffee at this site</span><br><br>
 
 		<img border="0" src="images-nw/symbol-books.svg" class="static-nav-icon"><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">I can't help it. These sites bring out the military/navy history buff in me.</span><br>
 		
@@ -177,7 +178,7 @@ html				{scroll-behavior: smooth; }
 	
 	Most images on this page are uploaded directly from the Internet. If you have a less than 100% full speed Internet connection, you might see a placemark reading, "<b>XXXXXX Placemark</b>" instead of a photo. This can occur if you are trying to view the page on your phone. If you click Refresh, the missing photo should complete loading andappear. If the photo does not appear on this page, just click the <b>XXXXXX Placemark</b> link and you can view the full sized photo.<br><br>
 
-	Click on a photo to go to a larger online version of the same photo. To close the photo and return to this page in Edge and Firefox, click the browser navigation Back Arrow or <span style="background-color: #000000; padding: 1px 6px 2px 4px; border-radius: 6px; color: #ffffff;">Cntl</span>+<span style="background-color: #000000; padding: 1px 6px 2px 5px; border-radius: 6px; color: #ffffff;">W</span>.<br><br>
+	Click on a photo to go to a larger online version of the same photo. To close the photo and return to this page in Edge and Firefox, click the browser navigation Back Arrow or <span style="background-color: #000000; padding: 1px 6px 2px 4px; border-radius: 6px; color: #ffffff;">Cntl</span>+<span style="background-color: #000000; padding: 1px 5px 2px 5px; border-radius: 6px; color: #ffffff;">W</span>.<br><br>
 
 	This web page uses HTML CSS coding. I have not yet figured out to make it friendly to all Smart phones and some tablet browsers. So it is best viewed with a laptop or PC screen with a mainstream browser.
 </div><br>
@@ -225,7 +226,7 @@ html				{scroll-behavior: smooth; }
 		<ul>
 			Classic road trip across the country<br><br>
 
-			Fly into/out of Portland International Airport/PDX (see below Travel Box). Depending on traffic, the airport is only 25-45 minutes from our home (a relatively easy car trip to pick you up).<br><br>
+			Fly into/out of Portland International Airport/PDX (see below Site Box). Depending on traffic, the airport is only 25-45 minutes from our home (a relatively easy car trip to pick you up).<br><br>
 
 			Take AMTRAK rail from Chicago to Portland on the <a href="https://www.amtrak.com/empire-builder-train" target="_blank" rel="noopener noreferrer">Empire Builder</a>. The Portland Union Station is the train stop in Portland (<a href="https://www.google.com/maps/place/Portland+Union/@45.5234776,-122.7086865,13.21z/data=!3m1!5s0x1207f8761e0277df:0x5af721273c3b2b3c!4m6!3m5!1s0x5495a7555e2584d5:0xea4ce5e34dbfbcba!8m2!3d45.5289753!4d-122.6770226!16zL20vMDNfZl83?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a>). 10-15 minutes from our home. <a href="https://www.oregonlive.com/resizer/v2/ATW6AVNUXBGAJEB2ZDTDVDNDAI.JPG?auth=fa711fcc7fe839fffbf088114a7fb76cff167bd2fc56a7802cdbdba8625bb140&width=1280&smart=true" target="_blank" rel="noopener noreferrer">Union Station</a><br><br>
 
@@ -247,7 +248,7 @@ html				{scroll-behavior: smooth; }
 
 <p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(StateParksBox)">Oregon and Washington State Parks</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
 <div id="StateParksBox" style="display: none">
-	<p style="text-align: center">Links to state parks in both Oregon and Washington. Many are mentioned below in the Travel Boxes. Here I tried to create a custom map with sites but it got too complex.<br><br> 
+	<p style="text-align: center">Links to state parks in both Oregon and Washington. Many are mentioned below in the Site Boxes. Here I tried to create a custom map with sites but it got too complex.<br><br> 
 
 	These are the best of web pages with lists and maps of the various state parks that I could find. Nothing trying to overwhelm you with information. Just providing resources to start a discussion<br><br>
 
@@ -398,14 +399,14 @@ aka Portland International Rose Test Garden</p>
 
 		The waterfront along the Willamette River can be very scenic especially in season when the cherry blossoms bloom.&nbsp;They bloom for 2-3 weeks between mid-March to early April.<br><br>
 
-		In short walks from the waterfront you can see various things. Some from this list have their own Travel Boxes below:
+		In short walks from the waterfront you can see various things. Some from this list have their own Site Boxes below:
 
 		<ul>
-			<li>Lan Su Chinese Garden (below Travel Box)</li>
+			<li>Lan Su Chinese Garden (below Site Box)</li>
 			<li><a href="https://museu.ms/museum/details/1415/oregon-maritime-museum" target="_blank" rel="noopener noreferrer">Oregon Maritime Museum</a> (in a docked steam wheeler ship on the river)</li>
-			<li>VooDoo Doughnut (below Travel Box)</li>
+			<li>VooDoo Doughnut (below Site Box)</li>
 			<li>The <a href="https://shanghaitunnels.com/" target="_blank" rel="noopener noreferrer">Shanghai Tunnels</a> (just behind VooDoo Doughnut). <a href="https://www.travelportland.com/culture/portland-shanghai-tunnels/" target="_blank" rel="noopener noreferrer"> Tour</a> offers a unique perspective into a different history of Portland. But the reality is this tour can't hold a candle to the same offered in Seattle.</li>
-			<li>Various bridges over the Willamette including the Tilikum Crossing (below Travel Box)</li>
+			<li>Various bridges over the Willamette including the Tilikum Crossing (below Site Box)</li>
 		</ul>
 
 		<a href="https://www.google.com/maps/@45.5212028,-122.6742346,15z?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
@@ -491,7 +492,7 @@ aka Portland International Rose Test Garden</p>
 			<li>70 miles of recreational trails. The <a href="https://www.portland.gov/parks/nature/trails" target="_blank" rel="noopener noreferrer">Wildwood Trail</a> runs the length of the park with lots of zigzags. Trail maps are about 2/3 the way down this linked web page.</li>
 			<li><a href="https://www.travelportland.com/attractions/oregon-zoo/" target="_blank" rel="noopener noreferrer">Oregon Zoo</a> (largest zoo in the State). This zoo has several unique distinctions making a visit worth consideration. Parking and admission charges are pricey. However, the Zoo and Vietnam Memorial (next bullet) are easily accesible by elevator to the MAX tunnel station 260 feet <a href="https://assets.goaaa.com/image/upload/w_2208,c_fit,q_auto,f_auto/v1647565507/singularity-migrated-images/max-station-washington-park-portland-via-magazine_0_0.jpg.jpg" target="_blank" rel="noopener noreferrer">below ground</a>. <img border="0" src="images-nw/symbol-max.svg" class="static-nav-icon"></li>
 			<li>Close to the zoo entrance is <a href="https://cdn.wedding-spot.com/images/venues/5488/Hoyt-Arboretum-Wedding-Portland-OR-3.jpg" target="_blank" rel="noopener noreferrer">The Garden of Solace</a>, a Vietnam Veterans of Oregon Memorial.</li>
-			<li><a href="https://en.wikipedia.org/wiki/Hoyt_Arboretum" target="_blank" rel="noopener noreferrer">Hoyt Arboretum</a> (smaller park within Forest Park includes 12 miles of trails the various resting areas (<a href="https://images.squarespace-cdn.com/content/v1/61eb640f60360a71b6ced4e7/4100dd4a-a76e-464a-b53b-aa1655a5568f/IMG_4486.jpg" target="_blank" rel="noopener noreferrer">1</a>,<a href="https://images.squarespace-cdn.com/content/v1/61eb640f60360a71b6ced4e7/9dee6572-2888-4f16-85e3-a4035b77ce3d/IMG_8418.jpg" target="_blank" rel="noopener noreferrer">2</a>) thru preserved dense forest of Douglas-fir and other trees and wildlife). Arboretum <a href="https://www.hoytarboretum.org/wp-content/uploads/2020/01/Hoyt_Map_Web.pdf">map</a> (PDF). Admission is free. City paid parking applies at the Visitor Center.</li>
+			<li><a href="https://en.wikipedia.org/wiki/Hoyt_Arboretum" target="_blank" rel="noopener noreferrer">Hoyt Arboretum</a> (smaller park within Forest Park includes 12 miles of trails the various resting areas [<a href="https://images.squarespace-cdn.com/content/v1/61eb640f60360a71b6ced4e7/4100dd4a-a76e-464a-b53b-aa1655a5568f/IMG_4486.jpg" target="_blank" rel="noopener noreferrer">1</a>,<a href="https://images.squarespace-cdn.com/content/v1/61eb640f60360a71b6ced4e7/9dee6572-2888-4f16-85e3-a4035b77ce3d/IMG_8418.jpg" target="_blank" rel="noopener noreferrer">2</a>] thru preserved dense forest of Douglas-fir and other trees and wildlife). Arboretum <a href="https://www.hoytarboretum.org/wp-content/uploads/2020/01/Hoyt_Map_Web.pdf">map</a> (PDF). Admission is free. City paid parking applies at the Visitor Center.</li>
 			<li>The <a href="https://www.atlasobscura.com/places/the-witches-castle-portland-oregon" target="_blank" rel="noopener noreferrer">Witch's Castle</a>.</li>
 			<li>Various city <a href="https://bucketeer-d57e4b8a-9958-49c4-a7a0-a1659858cb32.s3.amazonaws.com/public/brightspot-inline/26/1b/36e26c05bbd7ceaef0381b22638a/bmm-7580.jpg" target="_blank" rel="noopener noreferrer">viewpoints</a><br></li>
 		</ul></td>
@@ -572,7 +573,7 @@ aka Portland International Rose Test Garden</p>
 		
 	<a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/12/6a/38/omsi-from-the-river.jpg?w=1200&h=-1&s=1" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	The <b>above</b> pic of the OMSI submarine docked in the Willamette River was taken from the Tilikum Crossing Bridge looking north (next Travel Box).<br><br>
+	The <b>above</b> pic of the OMSI submarine docked in the Willamette River was taken from the Tilikum Crossing Bridge looking north (next Site Box).<br><br>
 
 	<a href="https://www.google.com/maps/place/OMSI/@45.5305259,-122.6979505,12.92z/data=!4m6!3m5!1s0x54950a72e8b112d1:0xd074694827faf84c!8m2!3d45.5083931!4d-122.6660355!16zL20vMDFzam1y?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
 </table></div>
@@ -604,7 +605,7 @@ aka Portland International Rose Test Garden</p>
 
 		A nice viewpoint of the city from the top has turned this commuter tool into a popular attraction.<br><br>
 		
-		The base of the tram is accessible by Portland Streetcar from downtown. Streetcar passes by the Tilikum Bridge (above Travel Box).<br><br>
+		The base of the tram is accessible by Portland Streetcar from downtown. Streetcar passes by the Tilikum Bridge (above Site Box).<br><br>
 
 		Roundtrip Fare $9 (not part of MAX system)<br>
 		No Senior discount<br><br>
@@ -624,13 +625,13 @@ aka Portland International Rose Test Garden</p>
 
 	<ul>
 		<li>Portland Greek Festival in east Portland (September)</li>
-		<li>Mt Angel Oktoberfest. See the Travel Box below.</li>
+		<li>Mt Angel Oktoberfest. See the Site Box below.</li>
 		<li>If you like Oktoberfest events, during Sep/Oct time frame are various local fests in the Portland area to look into:<br>
 		<a href="https://www.portlandtribune.com/lifestyle/its-oktoberfest-time-here-are-7-places-in-portland-area-to-party-down-german-style/article_ffc68198-5287-11ee-b61c-3743924003de.html" target="_blank" rel="noopener noreferrer">www.portlandtribune.com/lifestyle/oktoberfests</a></li>
 		<li>Garlic Festival northwest of Beaverton in North Plains (August)</li>
-		<li>Rose Festival/City Fair (see the Waterfront Travel Box <b>above</b>)</li>
+		<li>Rose Festival/City Fair (see the Waterfront Site Box <b>above</b>)</li>
 		<li>Oregon Brewers Festival at the Willamette Waterfront May/Jun)</li>
-		<li>Chinese New Year Festival at Lan Su Garden (see the Travel Box <b>above</b>)</li>
+		<li>Chinese New Year Festival at Lan Su Garden (see the Site Box <b>above</b>)</li>
 		<li>Portland Convention Center hold events throughout the year including: CoffeeFest, Chocolatefest, Wine and Seafood Fest, ScanFair (December Scandinavia Festival), Beer and Wine Fest and others</li>
 		<li>Astoria has a neat <a href="https://astoriascanfest.com/" target="_blank" rel="noopener noreferrer">Midsummer Scandinavian Festival</a></li>
 	</ul></td>
@@ -670,7 +671,7 @@ aka Portland International Rose Test Garden</p>
 
 		<a href="https://www.google.com/maps/place/Mt+Angel+Oktoberfest/@45.4231863,-123.2890547,9.42z/data=!4m6!3m5!1s0x54bfe1fdd6087ee9:0x14e39ff119ec59f1!8m2!3d45.0634489!4d-122.7983758!16s/g/11ckqzh8_h?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
 
-		We recently visited the nearby Mount Angel Abbey (Monastery). It was so unexpected that I decided to give the Abbey its own Travel Box (<b>next</b>).</td>
+		We recently visited the nearby Mount Angel Abbey (Monastery). It was so unexpected that I decided to give the Abbey its own Site Box (<b>next</b>).</td>
 	<td valign="top" width="50%">
 	<a href="https://www.pdxmonthly.com/wp-content/uploads/ink-cloudinary/Glockenspiel_no_sign_npbvr7.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 </table></div>
@@ -699,7 +700,7 @@ aka Portland International Rose Test Garden</p>
 			<li>Did not see it, but there is a <a href="https://images.squarespace-cdn.com/content/v1/5f5a624a96e5374cbcece43b/9cc45b1d-e00d-49a6-bdc1-2f2b6c25311a/488952045_1459897595219299_3955537311407055452_n.jpg" target="_blank" rel="noopener noreferrer">brewery</a> somewhere near the site that sells beer to the public. I understand it is in the town itself (not on Abbey land). Worth another visit in the future to check this out.</li>
 		</ul>
 
-		A relaxing experience overall. I would describe the refreshing affect of an afternoon wondering about the Monastery as roughly equivalent to visiting the Japanese Garden in the West Hills above downtown Portland (above Travel Box).</td>
+		A relaxing experience overall. I would describe the refreshing affect of an afternoon wondering about the Monastery as roughly equivalent to visiting the Japanese Garden in the West Hills above downtown Portland (above Site Box).</td>
 	<td valign="top" width="50%">
 	<a href="https://www.atomic-ranch.com/wp-content/uploads/2021/12/9541040204_d9f9e8dfdc_k.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
@@ -725,7 +726,7 @@ aka Portland International Rose Test Garden</p>
 
 		It was originally built in Wilsonville overlooking the Willamette River about 21 miles to the north of its current location. When new owners bought the house from the original owners, they wanted to tear it down to build their own house on the parcel. Luckily, a conversancy group got involved to save and move the house in 4 major sections to Silverton in 2001. Since then it has been refurbished and looks <a href="https://media.podpage.com/podcasts/12838055713794/tinymce/ac842f70-f7d7-470d-83b2-d0d4c7ca26eb.jpg" target="_blank" rel="noopener noreferrer">impressive</a>.<br><br>
 
-		The Gordon House is located on the Oregon Garden property (see next Travel Box). However, it is a separate admission from the Garden.<br><br>
+		The Gordon House is located on the Oregon Garden property (see next Site Box). However, it is a separate admission from the Garden.<br><br>
 
 		45 minute tour<br>
 		$20 per person<br><br>
@@ -761,7 +762,7 @@ aka Portland International Rose Test Garden</p>
 
 		<a href="https://www.oregonhikers.org/field_guide/abiqua_falls_hike" target="_blank" rel="noopener noreferrer">www.oregonhikers.org</a><br><br>
 
-		Private park owned by the Mount Angel Abbey (above Travel Box).<br><br>
+		Private park owned by the Mount Angel Abbey (above Site Box).<br><br>
 
 		This falls is a challenge to get to. About 15 road miles from the Abbey (part gravel road). It is a more or less native park facility. We understand there is a rope guide to assist down the steep trail slope to the falls.<br><br>
 		
@@ -995,7 +996,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 <h2 id="Coast"> </h2>
 <div id="area-table" class="area-table">
-<p><span class="area-header-txt">OREGON COAST</span> - Area <span class="f1">C</span> - 50+ miles west of Beaverton (the rough order of the below Travel Boxes is north to south)</p> </div>
+<p><span class="area-header-txt">OREGON COAST</span> - Area <span class="f1">C</span> - 50+ miles west of Beaverton (the rough order of the below Site Boxes is north to south)</p> </div>
 
 
 <div id="site-table"><p class="site-header-txt">North Oregon Coastal Loop Trips</p> 
@@ -1004,11 +1005,11 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 	<td valign="top" width="50%">
 	The yellow <b>North Loop</b> is a car day trip of about 224 miles not including stops at classic sites or choice off-route stops. Often broken down to 2 separate day trips:<br><br>
 	
-	North leg (Beaverton to/from Astoria) including Astor Column, Fort Stevens, Fort Clatsop, Seaside and possibly Cannon Beach. Hint: bring binoculars.<br><br>
+	North leg (Beaverton to/from Astoria) including Astor Column, Fort Stevens, Fort Clatsop, Seaside and possibly Cannon Beach. Hint: bring binoculars.<br><br><br>
 
-	South leg (Beaverton to/from Tillamook) including Cannon Beach, coastal viewpoints and Tillamook Creamery.<br><br><br>
+	South leg (Beaverton to/from Tillamook) including Cannon Beach, coastal viewpoints and Tillamook Creamery.<br><br>
 
-	The yellow <b>south Loop</b> is a car day trip of up to 254 miles. But it is typically taken in shorter destination legs reducing the travel distance for a comfortable day drive.<br><br>
+	The yellow <b>South Loop</b> is a car day trip of up to 254 miles. But it is typically taken in shorter destination legs reducing the travel distance for a comfortable day drive.<br><br>
 
 	Example breakdown is direct trip to Lincoln City and Newport and returning the same route.<br><br>
 
@@ -1045,13 +1046,13 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 		<a href="https://www.britannica.com/place/Astoria-Oregon" target="_blank" rel="noopener noreferrer">britannica.com/place/Astoria-Oregon</a><br><br>
 
-		Established in 1812, Astoria is the oldest city in the state and was the first permanent American settlement west of the Rocky Mountains soon after the Lewis and Clark trip (see Fort Clatsop Tavel Box below).<br><br>
+		Established in 1812, Astoria is the oldest city in the state and was the first permanent American settlement west of the Rocky Mountains soon after the Lewis and Clark trip (see Fort Clatsop Site Box below).<br><br>
 
 		River front trolley, restaurants, a few museums, 20 minute drive to ocean beaches. Astoria has a variety of older <a href="https://www.astoria.gov/assets/dept_3/pm/images/HistoricReview/image16.jpeg" target="_blank" rel="noopener noreferrer">Victorian houses</a> and older <a href="https://mir-s3-cdn-cf.behance.net/project_modules/1400/09535e21213157.562fd714dfceb.jpg" target="_blank" rel="noopener noreferrer">cottages</a> on the hill downtown. Many include <a href="https://cloudfront-us-east-1.images.arcpublishing.com/advancelocal/TWQPSIQMUJDHNBG7MZZAIJ3Q3M.jpg" target="_blank" rel="noopener noreferrer">views</a> of the river below.<br><br>
 
 		This article puts a friendly spin on Astoria: <a href="https://www.beachconnection.net/news/seriously_quaint_town_international_us_travel080523.php" target="_blank" rel="noopener noreferrer">beachconnection.net</a><br><br>
 
-		The <b>right</b> photo is taken from the top of the Astor Column (next Travel Box).<br><br>
+		The <b>right</b> photo is taken from the top of the Astor Column (next Site Box).<br><br>
 
 		Nearby <a href="https://www.nps.gov/places/youngs-river-falls.htm" target="_blank" rel="noopener noreferrer">Youngs River Falls</a> is reportedly a very nice site to visit.<br><br>
 
@@ -1176,15 +1177,17 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 <div id="site-table"><p class="site-header-txt">Cannery Pier Hotel</p> 
 <table width="100%"><td valign="top" width="50%">
-		<a href="https://www.confettitravelcafe.com/wp-content/uploads/2026/07/IMG_126952-Medium.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
-
-		We have stayed here a couple of times during Winter coastal storms. Surprising how easy it is to fall asleep to the heavy rain and wind. An interesting experience watching a distant tanker or container ship in the dark with its navigation lights on rumbling up the river under the bridge.</td>
+		Right on the Columbia River in Astoria almost under the Astoria-Megler Bridge connecting Oregon to Washington. Nice dining nearby. Or try a local more casual restaurant for local beer and food.<br><br>
+		
+		<a href="https://www.confettitravelcafe.com/wp-content/uploads/2026/07/IMG_126952-Medium.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 	<td valign="top" width="50%">
-	If you think you would like to view the north Oregon coast at more casual pace, staying here a night splits up long travel days.<br><br>
-
 	<a href="https://cannerypierhotel.com/" target="_blank" rel="noopener noreferrer">cannerypierhotel.com</a><br><br>
 
-	Right on the Columbia River in Astoria almost under the Astoria-Megler Bridge connecting Oregon to Washington. Nice dining nearby. Or try a local more casual restaurant for local beer and food. Access to the river front, trolley.<br><br>
+	We have stayed here a couple of times during Winter coastal storms. Surprising how easy it is to fall asleep to the heavy rain and wind. An interesting experience watching a distant tanker or container ship in the dark with its navigation lights on rumbling up the river under the bridge.<br><br>
+	
+	If you think you would like to view the north Oregon coast at more casual pace, staying here a night splits up long travel days.<br><br>
+
+	Access to the river front, trolley.<br><br>
 
 	<a href="https://lewisandclark.s3.amazonaws.com/wp-content/uploads/2021/05/20091128/Screen-Shot-2021-05-10-at-8.29.14-AM-e1674205885833.png" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
@@ -1202,7 +1205,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 		The Visitor Center includes a museum and bookstore.<br><br>
 
-		Some interesting historical displays<br><br>
+		Some interesting historical displays. Access to trails including the original canoe launch point.<br><br>
 
 		Free entrance with NPS Pass<br><br>
 
@@ -1309,7 +1312,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 		
 		<li>The town is known for various classic tourist activities such as shops, arcades, ice cream spots, restaurants and the Seaside Aquarium.</li>
 		
-		<li>At the south side of Seaside is <a href="https://www.oceanviewresort.com/wp-content/themes/ocean_view_resort/images/resort-beach.jpg" target="_blank" rel="noopener noreferrer">Tillamook Head</a>, a major promontory 1,000 to 1,200 feet above the Pacific Ocean. It is located within Ecola State Park (next 2 Travel Boxes). There is a 12+ mile <a href="https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESvgEBxCJF1ydfyWuHWGosaLyV_tDMTVtkURlvy7vb7n5CJ3px-AX_iDQWyo289koAMdBlMC0oucPhGe8jwHN30qT_TzEQdrwH5Z0YpfO0AeGKN1i_dOM0qzTELStndyG_VozKpRH0qyRCFZ9-JiEAcdbnpt7gWe8OW-MYrnH22C5PmbhhZ1OcEqMa5YHmJGMffxVuozAcKG5c89Y0WQld7kb8wJH0o55v4Gya85VlqmRl5yoY77eIt8b46iSeCepR&ved=2ahUKEwjUl9f-5rKYAxUrEzQIHRoYLYAQFnoECBwQAQ&uoh=2&usg=AOvVaw2lqVVTYDhNRc91Fz-zBH4t" target="_blank" rel="noopener noreferrer">trail</a> connecting Seaside to Cannon Beach. Probably too long for most (or even a day trip to the beach), but it is broken into shorter segments for day hikes.</li>
+		<li>At the south side of Seaside is <a href="https://www.oceanviewresort.com/wp-content/themes/ocean_view_resort/images/resort-beach.jpg" target="_blank" rel="noopener noreferrer">Tillamook Head</a>, a major promontory 1,000 to 1,200 feet above the Pacific Ocean. It is located within Ecola State Park (next 2 Site Boxes). There is a 12+ mile <a href="https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESvgEBxCJF1ydfyWuHWGosaLyV_tDMTVtkURlvy7vb7n5CJ3px-AX_iDQWyo289koAMdBlMC0oucPhGe8jwHN30qT_TzEQdrwH5Z0YpfO0AeGKN1i_dOM0qzTELStndyG_VozKpRH0qyRCFZ9-JiEAcdbnpt7gWe8OW-MYrnH22C5PmbhhZ1OcEqMa5YHmJGMffxVuozAcKG5c89Y0WQld7kb8wJH0o55v4Gya85VlqmRl5yoY77eIt8b46iSeCepR&ved=2ahUKEwjUl9f-5rKYAxUrEzQIHRoYLYAQFnoECBwQAQ&uoh=2&usg=AOvVaw2lqVVTYDhNRc91Fz-zBH4t" target="_blank" rel="noopener noreferrer">trail</a> connecting Seaside to Cannon Beach. Probably too long for most (or even a day trip to the beach), but it is broken into shorter segments for day hikes.</li>
 		
 		<li>Enroute to Tillamook Head parking area is Seaside Cove. It is a small beach area with a small parking lot. It provides a decent <a href="https://www.beachconnection.net/news/seas_cove_purp.jpg" target="_blank" rel="noopener noreferrer"> view of the ocean and back north to Seaside</a>.</li>
 	</ul>
@@ -1326,7 +1329,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 		Very picturesque tourist town. Very well known to Oregon residents. <a href="https://www.craiggoodwinphoto.com/images/xl/cannon-beach-haystack-rock-elk4-1.jpg" target="_blank" rel="noopener noreferrer">Haystack Rock</a> (the prominent rock feature off the beach) is 235 ft high and is the 3rd highest intertidal structure in the world.<br><br>
 
-		Shops, art galleries, food, beach access, nearby Ecola State Park (next Travel Box). Lots of high end vacation homes.<br><br>
+		Shops, art galleries, food, beach access, nearby Ecola State Park (next Site Box). Lots of high end vacation homes.<br><br>
 
 		If you have time (and can find a place to park), it is a nice time walking the beach to Haystack Rock. You don't need hiking boots for a beach walk.<br><br>
 
@@ -1521,7 +1524,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 	<td valign="top" width="50%">
 	<a href="https://images.squarespace-cdn.com/content/v1/538c9b1ae4b029b17b1cc5b3/1421536852551-QF5N1B0HP4XHZ34CZIUR/Facebook.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 	
-	A couple of years after the Hanger B grand opening, the Tillamook Air Museum 50's cafe was opened. Not bad food after roaming around the air museum. <img border="0" src="images-nw/symbol-coffee.svg" class="static-nav-icon"> But this assumes that you are not already full from eating ice cream during a visit at the Tillamook Creamery (above Travel Box).<br><br>
+	A couple of years after the Hanger B grand opening, the Tillamook Air Museum 50's cafe was opened. Not bad food after roaming around the air museum. <img border="0" src="images-nw/symbol-coffee.svg" class="static-nav-icon"> But this assumes that you are not already full from eating ice cream during a visit at the Tillamook Creamery (above Site Box).<br><br>
 
 	<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKdxOQwMhFawg_QDXAytIQwbARuluu1PN3vqQLsJ5muuHiXUTG5fJaCcJB&s=10" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 </table></div>
@@ -1589,7 +1592,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 	<p style="text-align: center">View to the north<br>
 	<a href="https://static.wixstatic.com/media/35f303_f6807a780e7e460b85c62fdba650f30d~mv2.jpg/v1/fill/w_980,h_652,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/35f303_f6807a780e7e460b85c62fdba650f30d~mv2.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p>
 
-	In the <b>above</b> photo, the prominent head sticking out in the ocean in the distance is Cascade Head (mentioned in the Neskowin Travel Box)<br><br>
+	In the <b>above</b> photo, the prominent head sticking out in the ocean in the distance is Cascade Head (mentioned in the Neskowin Site Box)<br><br>
 
 	Some descriptions of the trail mention wet, muddy areas to traverse if it has rained recently.<br><br>
 
@@ -1711,7 +1714,9 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 	(free entrance/parking with NPS Pass) <img border="0" src="images-nw/symbol-tix.svg" class="static-nav-icon">
 	<a href="https://cloudfront-us-east-1.images.arcpublishing.com/opb/CJYD3QREWTLBTNUYSXGVP5JELU.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p>
 	
-	<a href="https://www.google.com/maps/place/Newport,+OR/@44.6586457,-124.4642812,9.67z/data=!4m6!3m5!1s0x54c1d5db4c7c988d:0xd41f72f161fcfb72!8m2!3d44.6367836!4d-124.0534505!16zL20vMHpkeDM?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
+	<a href="https://www.google.com/maps/place/Newport,+OR/@44.6586457,-124.4642812,9.67z/data=!4m6!3m5!1s0x54c1d5db4c7c988d:0xd41f72f161fcfb72!8m2!3d44.6367836!4d-124.0534505!16zL20vMHpkeDM?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
+
+	* The Newport area is probably the <b>distance limit</b> from Beaverton for a comfortable day round trip. Any further south and you should consider a place for the night or plan a very long day (and return to Beaverton in the dark).</td>
 </table></div>
 
 
@@ -1731,9 +1736,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 	<td valign="top" width="50%">
 	<a href="https://beautifuloregon.com/wp-content/uploads/2024/01/yahchats-oregon-coast-landscape-photography-122-143-192.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 	
-	<a href="https://www.google.com/maps/place/Yachats+State+Recreation+Area/@45.0143185,-124.3614187,8.25z/data=!4m6!3m5!1s0x54c1eb522d174ef7:0x642a53443fe7ae1c!8m2!3d44.310463!4d-124.107411!16s/m/02q3bhf?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
-
-	* The Yachats area is probably the <b>distance limit</b> from Beaverton for a comfortable day round trip. Any further south and you should consider a place for the night or plan a very long day (and return to Beaverton in the dark).</td>
+	<a href="https://www.google.com/maps/place/Yachats+State+Recreation+Area/@45.0143185,-124.3614187,8.25z/data=!4m6!3m5!1s0x54c1eb522d174ef7:0x642a53443fe7ae1c!8m2!3d44.310463!4d-124.107411!16s/m/02q3bhf?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
 </table></div>
 
 
@@ -1833,7 +1836,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 		Parking charges for city parking lot or street parking<br><br>
 		
-		Combine this visit with the next Travel Box. There is a 1.8 mile pedestrian pathway connecting these 2 sites that goes along the river part of the way.<br><br>
+		Combine this visit with the next Site Box. There is a 1.8 mile pedestrian pathway connecting these 2 sites that goes along the river part of the way.<br><br>
 
 		<a href="https://www.google.com/maps/place/Vancouver+Waterfront/@45.428704,-123.2187955,9.42z/data=!4m6!3m5!1s0x5495a8bbbc57b8bf:0x33ddd1223fd8fa19!8m2!3d45.6239711!4d-122.6809047!16s/g/11c3x4lsj4?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
 	<td valign="top" width="50%">
@@ -1964,7 +1967,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 		Due to heavy summer traffic on this curvy, sometimes narrow road, advance reservations ($2 <span class="timed-use-txt">timed use permits</span>) are required.<br><br>
 
-		Driving this roadway is often done in conjunction with the next Travel Box.<br><br>
+		Driving this roadway is often done in conjunction with the next Site Box.<br><br>
 
 		The above Vista House is only accessible from/along the Historic Columbia River Highway.</td>
 	<td valign="top" width="50%">
@@ -2273,7 +2276,7 @@ Unfortunately, partaking in any Hood River activities beyond quick stops will 'e
 			<li><a href="https://www.pinesnvines.com/adventures/lava-river-cave" target="_blank" rel="noopener noreferrer">Lava River Cave</a>. So popular that it now requires <span class="timed-use-txt">timed use permit</span> reservations. No access after 2:30pm.</li>
 			<li>The Paulina Visitor Center, Paulina Lake, East Lake and Newberry Caldera (<b>above right</b>). Slave to snow removal. Best seen in the summer.</li>
 			<li>These lakes are at 6,331 foot elevation (higher than Timberline Lodge!).</li>
-			<li>Big Obsidian Flow. Hard to describe. Biggest collection of obsidian rock(s) you will find. Fairly easy short hike to reach the edge of the flow. Option of a <a href="https://lh3.googleusercontent.com/pw/AM-JKLXz-g7lUTtXev7pfhYtvy3RQSdLDZMxsop4aCf8MrEQNaZPEj_xKdF2CyL63uI7_2-AD1uXMXNIDGLHWU6ZUCABIi-63rKhixHdpjElrfzAivag_SZ4rsR2N0Ud0mkeT_mSWAUbfkSxqo7H_t0uzUEXAA=w1155-h866-no?authuser=0" target="_blank" rel="noopener noreferrer">hike</a> to the top of the flowYou can see part of the flow on the right side of the lakes photo above.</li>
+			<li>Big Obsidian Flow. Hard to describe. Biggest collection of obsidian rock(s) you will find. Fairly easy short hike to reach the edge of the flow. Option of a <a href="https://lh3.googleusercontent.com/pw/AM-JKLXz-g7lUTtXev7pfhYtvy3RQSdLDZMxsop4aCf8MrEQNaZPEj_xKdF2CyL63uI7_2-AD1uXMXNIDGLHWU6ZUCABIi-63rKhixHdpjElrfzAivag_SZ4rsR2N0Ud0mkeT_mSWAUbfkSxqo7H_t0uzUEXAA=w1155-h866-no?authuser=0" target="_blank" rel="noopener noreferrer">hike</a> to the top of the flow. You can see part of the flow on the right side of the lakes photo <b>above right</b>.</li>
 		</ul>
 	
 		<a href="https://www.google.com/maps/place/Newberry+National+Volcanic+Monument/@43.8164453,-121.3313318,11.17z/data=!4m6!3m5!1s0x54b8910feb09419f:0x80f9c3d2a5c2e38a!8m2!3d43.9098549!4d-121.3568955!16zL20vMDFuNWZq?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
@@ -2353,7 +2356,7 @@ Traveling south of Eugene (about 100 miles south of Portland) will likely result
 
 		<a href="https://www.nps.gov/redw/index.htm" target="_blank" rel="noopener noreferrer">nps.gov/redw</a><br><br>
 
-		I would recommend going to one of the Visitor Centers to review options of things to see. That is how we, by chance, found out about the next Travel Box (Fern Canyon).<br><br>
+		I would recommend going to one of the Visitor Centers to review options of things to see. That is how we, by chance, found out about the next Site Box (Fern Canyon).<br><br>
 
 		Free admission<br><br>
 
@@ -2412,7 +2415,7 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 <table width="100%"><td valign="top" width="50%">
 		<p style="text-align: left">Area <span class="f2">G</span> - 160 miles north of Beaverton <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"><br><br>
 
-		Puget Sound area has numerous sites and things to see. Many are outlined in the below Travel Boxes including:</p>
+		Puget Sound area has numerous sites and things to see. Many are outlined in the below Site Boxes including:</p>
 
 		<ul>
 			<li>Port Townsend</li>
@@ -2444,9 +2447,9 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 
 		During one of our various trips, we stayed at the <a href="https://img.atlasobscura.com/dcQ64uuatOLO-4lVEHaSHwALEbxcvySbL2P8rD2DrdY/rt:fit/w:1200/q:80/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy83MjEz/OTNhZi1iNWY3LTQz/ZDItOWI0NS00NDEy/MjI1ZjM0M2Y5YzVl/NDcyMjI3NDMxN2E4/NzRfbWFucmVzYS1j/YXN0bGUuanBn.jpg" target="_blank" rel="noopener noreferrer">Manresa Castle</a> in Port Townsend. Rumored to be haunted. Unusual experience. In reviewing photos afterwards, it seems we captured evidence of <a href="images-nw/photo-wa-port-townsend-manresa-orbs.jpg" target="_blank" rel="noopener noreferrer">orbs</a> while roaming the hallways.<br><br>
 
-		See Fort Worden in the next Travel Box.</td>
+		See Fort Worden in the next Site Box.</td>
 	<td valign="top" width="50%">
-	Whidbey Island (below Travel Box) and Port Townsend are the setting for the movie Officer and a Gentleman.<br><br>
+	Whidbey Island (below Site Box) and Port Townsend are the setting for the movie Officer and a Gentleman.<br><br>
 
 	<a href="https://www.realadventures.com/listingimages/1021/1021987/l_1021987d_1024.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
@@ -2651,7 +2654,7 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 
 		Odd sensation to be driving thru lush green forests to suddenly enter a zone similar to Kansas.<br><br>
 
-		Very near the Dungeness National Wildlife Refuge (next Travel Box).<br><br>
+		Very near the Dungeness National Wildlife Refuge (next Site Box).<br><br>
 
 		<a href="https://www.google.com/maps/place/City+of+Sequim+City+Hall/@46.9386997,-124.4221577,7.38z/data=!4m6!3m5!1s0x548fbf5a3804e8a5:0xc54ef49b6563d0d7!8m2!3d48.0808024!4d-123.1038324!16s/g/11c1lm3tz4?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br></td>
 	<td valign="top" width="50%">
