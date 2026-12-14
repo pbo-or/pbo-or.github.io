@@ -39,6 +39,8 @@ td				{margin-left: auto; margin-right: auto; font-size: 10pt; border: 0px solid
 
 #TidesBox			{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 700px; height: auto; }
 
+#RoseFestivalBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 400px; height: auto; }
+
 .site-header-txt	{text-align: center; font-size: 11pt; font-weight: bold; }
 
 .area-table		{background-color: #1ad531; }
@@ -165,7 +167,7 @@ html				{scroll-behavior: smooth; }
 		<blockqoute><blockquote><blockquote><blockquote>
 			Both passes apply to the entry vehicle and its occupants.<br><br>
 
-			Not being Washington State residents, we don't qualify for any free benefits for those parks. Washington State does have a one day Discover pass that can be purchased for entry and parking at all Washington State Parks.
+			Not being Washington State residents, we don't qualify for any free benefits for those parks. Washington State does have a one day $10 Discover pass that can be purchased for entry and parking at all Washington State Parks.			
 		</blockqoute></blockquote></blockquote></blockquote>
 		
 	<blockquote>
@@ -176,7 +178,7 @@ html				{scroll-behavior: smooth; }
 	
 	I found a few online articles that compliment content on this web page. Sometimes the content either expires or is locked at the source. So, for simple viewing and access to the content, I converted them to simple PDF documents.<br><br> 
 	
-	Most images on this page are uploaded directly from the Internet. If you have a less than 100% full speed Internet connection, you might see a placemark reading, "<b>XXXXXX Placemark</b>" instead of a photo. This can occur if you are trying to view the page on your phone. If you click Refresh, the missing photo should complete loading andappear. If the photo does not appear on this page, just click the <b>XXXXXX Placemark</b> link and you can view the full sized photo.<br><br>
+	Most images on this page are uploaded directly from the Internet. If you have a less than 100% full speed Internet connection, you might see a placemark reading, "<b>XXXXXX Placemark</b>" instead of a photo. This can occur if you are trying to view the page on your phone. If you click Refresh, the missing photo should complete loading and appear. If the photo does not appear on this page, just click the <b>XXXXXX Placemark</b> link and you can view the full sized photo.<br><br>
 
 	Click on a photo to go to a larger online version of the same photo. To close the photo and return to this page in Edge and Firefox, click the browser navigation Back Arrow or <span style="background-color: #000000; padding: 1px 6px 2px 4px; border-radius: 6px; color: #ffffff;">Cntl</span>+<span style="background-color: #000000; padding: 1px 5px 2px 5px; border-radius: 6px; color: #ffffff;">W</span>.<br><br>
 
@@ -314,7 +316,20 @@ aka Portland International Rose Test Garden</p>
 
 		<a href="https://www.portland.gov/parks/washington-park-international-rose-test-garden" target="_blank" rel="noopener noreferrer">portland.gov/parks/washington-park-international-rose-test-garden</a><br><br>
 
-		The Rose Garden has been in existence for over 100 years. The Garden is best viewed when most roses are in bloom early June each year (when Rose Festival is happening in downtown Portland).<br><br>
+		The Rose Garden has been in existence for over 100 years. The Garden is best viewed when most roses are in bloom early June each year (when 
+		
+		<a href="JavaScript:doExpand(RoseFestivalBox)">Rose Festival</a> <img src="images-general/down-arrow.svg" class="static-icon" />
+<div id="RoseFestivalBox" style="display: none">
+	<span style="text-align: left">The Rose Festival is an annual event in downtown Portland in late May and early June with various activities including:
+		
+		<ul><li>City Fair: carnival rides, fair food and living entertainment with opening night fireworks</li>
+		<li>Rose Festival Parade on a Saturday morning thru parts of Portland</li>
+		<li>Fleet Week with visiting ships from US and Canadian Navies along with US Coast Guard ships. Tours are available on the ships docked along the Portland waterfront.</li>
+		<li>Other activities</li>
+		</ul>
+
+		The Portland Waterfront Site Box below for further details.</span></div>
+		 is happening in downtown Portland).<br><br>
 
 		Located in the hills in West Portland, there are various <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgQ4cR4Pg49bBXhDRgCRBIV-GfFYf83wRBTKnayfqidgcoUm8O-LxPg9yX&s=10" target="_blank" rel="noopener noreferrer">panorama</a> viewpoints of the city.<br><br>
 
@@ -677,7 +692,7 @@ aka Portland International Rose Test Garden</p>
 
 <div id="site-table"><h2 id="mtangelabbey"> </h2><p class="site-header-txt">Mount Angel Abbey</p> 
 <table width="100%"><td valign="top" width="50%">
-		Area <span class="f2">A</span> - 31 miles south of Beaverton <img border="0" src="images-nw/symbol-coffee.svg" class="static-nav-icon"><br><br>
+		Area <span class="f2">A</span> - 31 miles south of Beaverton<br><br>
 
 		During the various times I have visited Mount Angel for the Oktoberfest, I have not visited the nearby Monastery until recently.<br><br>
 
@@ -692,9 +707,9 @@ aka Portland International Rose Test Garden</p>
 			<li>After previously seeing some photos, I was intent on visiting the library. Free entry to the public (strict silence enforced). I was very impressed with the modern architecture. Link/photos <b>right</b>.</li>
 			<li>I found it almost surreal to wander the the library and seeing an occasional <a href="https://www.collegiosantanselmo.com/wp-content/uploads/2022/10/Mount-Angel-Abbey-Library-1.jpg" target="_blank" rel="noopener noreferrer">monk</a> clad in block robe sitting studying materials at a desk. The library content has a unique focus, but I did find a couple of sections of interest to me.</li>
 			<li>The Abbey itself was an impressive church structure (<b>right</b>).</li>
-			<li>In the basement of the Abbey was a very impressive small <a href="https://www.atlasobscura.com/places/mount-angel-abbey-museum" target="_blank" rel="noopener noreferrer">museum</a> with all sorts of artifacts and stuffed animals. Worth the 20 minutes to wander through.</li>
+			<li>In the basement of the Abbey was a small <a href="https://www.atlasobscura.com/places/mount-angel-abbey-museum" target="_blank" rel="noopener noreferrer">museum</a> with all sorts of artifacts and stuffed animals. Worth the 20 minutes to wander through.</li>
 			<li>At the north end of the campus is an interesting Abbey <a href="https://www.mountangelabbey.org/wp-content/uploads/IMG_5204-web-crop-1550359683-1600x800.jpg" target="_blank" rel="noopener noreferrer">store</a> selling various niche items (for a monastery). Akin to the gift store at the Portland Rose Garden (focused on all things roses).</li>
-			<li>In the same building is a nice <a href="https://bestofthenorthwest.com/wp-content/uploads/2019/02/Screen-Shot-2019-02-19-at-1.18.04-PM.png" target="_blank" rel="noopener noreferrer">coffee shop</a> with various tables to sit at. The coffee smelled impressive.</li>
+			<li>In the same building is a nice <a href="https://bestofthenorthwest.com/wp-content/uploads/2019/02/Screen-Shot-2019-02-19-at-1.18.04-PM.png" target="_blank" rel="noopener noreferrer">coffee shop</a> with various tables to sit at. The coffee smelled impressive. <img border="0" src="images-nw/symbol-coffee.svg" class="static-nav-icon"></li>
 			<li>Did not see it, but there is a <a href="https://images.squarespace-cdn.com/content/v1/5f5a624a96e5374cbcece43b/9cc45b1d-e00d-49a6-bdc1-2f2b6c25311a/488952045_1459897595219299_3955537311407055452_n.jpg" target="_blank" rel="noopener noreferrer">brewery</a> somewhere near the site that sells beer to the public. I understand it is in the town itself (not on Abbey land). Worth another visit in the future to check this out.</li>
 		</ul>
 
@@ -936,7 +951,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 <div id="site-table"><p class="site-header-txt">Saddle Mountain</p>
 <table width="100%"><td valign="top" width="50%">
-		Area <span class="f2">B</span> - between Beaverton and the beach. 55 miles northwest of Beaverton<br>
+		Area <span class="f2">B</span> - between Beaverton and the beach. 55 miles northwest of Beaverton 
 		<img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-tix.svg" class="static-nav-icon"><br><br>
 
 		<a href="https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=140" target="_blank" rel="noopener noreferrer">stateparks.oregon.gov</a><br><br>
@@ -961,7 +976,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 		The Portland-Beaverton area is known for a variety of food choices. Just takes making a decision and splurging.<br><br>
 
-		On the west side of Portland, there are 2 good sized sites with a variety of food choices:
+		On the west side of Portland, there are 2 good sized food cart sites with a variety of food choices:
 
 		<ul>
 			<li><a href="https://www.tripadvisor.com/Restaurant_Review-g51765-d14002979-Reviews-BG_s_Food_Cartel-Beaverton_Oregon.html" target="_blank" rel="noopener noreferrer">Beaverton BG Food Cartel</a> includes a large building seating area with beer and wine to avoid heat or rain exposure.</li>
@@ -1276,7 +1291,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 		I found it a very interesting <a href="https://images.squarespace-cdn.com/content/v1/65e6adeae4488e0b039f19fb/cded1fb6-266f-4afa-96e2-06ccb779f526/FOFC_Photos.jpg" target="_blank" rel="noopener noreferrer">smaller coastal fort</a> in the Northwest. I suspect they never fired any	rounds from the concrete bunkers. A single round being fired probably would have shattered all windows in the adjacent barracks and buildings due to their proximity.<br><br>
 
-		Admission: Washington State Discover Pass (for day use parking) $10. Good at other WA state parks that day.<br><br>
+		Admission: $10 per vehicle day-use parking. Good at other WA state parks that day.<br><br>
 
 		<a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/1c/f3/43/the-higher-you-climb.jpg?w=1200&h=-1&s=1" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 	<td valign="top" width="50%">
@@ -1338,6 +1353,8 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 		Can't miss <a href="https://www.vacationrentalsmanzanita.com/post/bruces-candy-kitchen" target="_blank" rel="noopener noreferrer">Bruce's Candy Kitchen</a> at the north end of the main street for all sorts of salt water taffy and other sweets.<br><br>
 	
+		Mary insisted that I include reference to <a href="https://getoliveoilnow.com/" target="_blank" rel="noopener noreferrer">The Oil & Vinegar Bar</a> on 2nd Street. Every time we pass thru Cannon Beach, we leave with some store product.<br><br>
+
 		<a href="https://www.google.com/maps/place/Cannon+Beach,+OR/@45.8859808,-124.0507125,11.38z/data=!4m6!3m5!1s0x5494a52740cfce5d:0x1bfe4f4cea593a21!8m2!3d45.8917738!4d-123.9615274!16zL20vMHpjNjE?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
 	<td valign="top" width="50%">
 	<a href="https://assets.goaaa.com/image/upload/c_fill,g_auto,w_1170,h_593,q_auto:best/v1647562566/singularity-migrated-images/cannon-beach-haystack-rock-via-magazine.jpg.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
@@ -1362,7 +1379,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 	<td valign="top" width="50%">
 	<a href="https://www.historic-structures.com/or/seaside/images/tlh007.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	You can see the old Tillamook Rock Light (a former deactivated lighthouse) about 2 miles off shore. Nicknamed &quot;Terrible Tilly&quot; due to big storms and poor access.<br><br>
+	<b>Above</b> you can see the old Tillamook Rock Light (a former deactivated lighthouse) about 2 miles off shore. Nicknamed &quot;Terrible Tilly&quot; due to big storms and poor access.<br><br>
 	
 	It operated as a lighthouse from 1881 to 1957. Then as a Columbarium from 1980-1999. Currently the site sits within the Oregon Islands National Wildlife Refuge used by sea lions and seabirds. It is private property and has no public access.<br><br>
 
@@ -1943,9 +1960,8 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 		Well known waterfall and hiking trail at the entry of the Columbia River Gorge. It drops over 600 feet in two tiers, making it one of the tallest year-round waterfalls in the entire United States. Nice hike to first bridge over the falls.<br><br>
 
-		No admission charge (if you can find parking).<br><br>
+		No admission charge. Parking is free outside peak summer permit hours (including in December). During peak summer (late may to early September 9am-6pm), a $2 per vehicle <span class="timed-use-txt">timed use permit</span> is required.<br><br>
 
-		$2/pp reservations per vehicle (<span class="timed-use-txt">timed use permits</span>).<br><br>
 		<a href="https://www.google.com/maps/place/Multnomah+Falls/@45.6416341,-122.5527586,10z/data=!4m6!3m5!1s0x5495eb3601ec5e6b:0xc26bd1e8d3abe27!8m2!3d45.5774878!4d-122.1174536!16s/g/11ghn70t8q?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
 
 		The Falls are relatively close to the Portland Metro area so it can get crowded. This explains the newly implemented time use permits. Just finding a parking space is horrendous unless you have a timed use permit.<br><br>
@@ -2032,7 +2048,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 		<li>The Hood River area offers numerous wineries and <a href="https://www.google.com/search?q=vineyards+in+hood+river&sca_esv=528c5c4bd4df70c5&udm=local&biw=1365&bih=876&sxsrf=AKL5yDh1b65HwRc1LP2cTSSSzd0cdiHQIw%3A1796690267528&ei=W1EXa-bfH6290PEPrJHq2AE&ved=2ahUKEwim-arpyMKYAxWtHjQIHayIGhsQ4dUDegQIBhAP&uact=5&oq=vineyards+in+hood+river&gs_lp=EhZnd3Mtd2l6LW1vZGVsZXNzLWxvY2FsIhd2aW5leWFyZHMgaW4gaG9vZCByaXZlcjIEEAAYHjIEEAAYHjIGEAAYBRgeSK4YUIIGWO4VcAF4AJABAJgBP6AB4QOqAQE5uAEDyAEA-AEBmAIKoAL9A8ICChAAGIAEGIoFGEPCAgUQABiABMICBhAAGAcYHsICBhAAGAgYHsICBRAAGO8FwgIIEAAYCBgHGB7CAggQABgFGAcYHsICCBAAGIkFGKIEwgIIEAAYgAQYogTCAgsQABiABBiKBRiGA5gDAIgGAZIHAjEwoAePK7IHATm4B_gDwgcFMC44LjLIBxOACAE&sclient=gws-wiz-modeless-local" target="_blank" rel="noopener noreferrer">vineyards</a> to visit.</li>
 	</ul>
 
-Unfortunately, partaking in any Hood River activities beyond quick stops will 'eat' up most of the travel day around Mt Hood. A die-hard Mt Hood loop traveler could probably spend 2 solid days exploring all options available.</td>
+Unfortunately, partaking in any Hood River and Columbia River Gorge activities beyond quick stops will 'eat' up most of the travel day around Mt Hood. A die-hard Mt Hood loop traveler could probably spend 2 solid days exploring all options available.</td>
 </table></div>
 
 
@@ -2459,7 +2475,7 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 <div id="site-table"><p class="site-header-txt">Fort Worden Historical State Park</p> 
 <table width="100%"><td valign="top" width="50%">
 		Area <span class="f2">G</span> - 180 miles north of Beaverton <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-books.svg" class="static-nav-icon"><br><br>
-		The former coastal artillery post on the north side of Port Townsend was located to protect the entry of the Puget Sound from enemy subs during WWII. It includes a parade ground and officers' row housing, concrete bunkers.<br><br>
+		The former coastal artillery post on the north side of Port Townsend was located to protect the entry of the Puget Sound from enemy subs during WWII. It includes a parade ground and Officers Row housing, concrete bunkers.<br><br>
 
 		<a href="https://parks.wa.gov/find-parks/state-parks/fort-worden-historical-state-park" target="_blank" rel="noopener noreferrer">parks.wa.gov</a><br><br>
 
@@ -2790,11 +2806,13 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 
 		<a href="https://www.snoqualmiefalls.com/" target="_blank" rel="noopener noreferrer">snoqualmiefalls.com</a><br><br>
 
-		This site is about 20 miles east of downtown Seattle. Worth a stop over if heading east of Seattle. The scenic view of the falls is shown in the TV mini-series, Twin Peaks.<br><br>
+		This site is about 20 miles east of downtown Seattle. Worth a stop over if heading east of Seattle. The scenic view of the <a href="https://www.wta.org/site_images/trip-reports/2016/tripreport.image.2016-01-13.5250331889/@@images/16165f69-1abc-4a3a-a708-e4df20804717.jpeg" target="_blank" rel="noopener noreferrer">falls</a> is shown in the TV mini-series, Twin Peaks.<br><br>
+
+		There is a 1.4 mile <a href="https://wa100.dnr.wa.gov/assets/n-cascades/snoqualmie-falls/snoqualmie_falls.jpg" target="_blank" rel="noopener noreferrer">hike</a> of the local area that looks <a href="https://www.wta.org/site_images/hikes/img_5508.jpg/@@images/3c8eeb3e-6112-40be-b94c-dec75426a6bc.jpeg" target="_blank" rel="noopener noreferrer">appealing and easy</a>.<br><br>
 
 		<a href="https://www.google.com/maps/place/Snoqualmie+Falls/@47.5319996,-121.9334927,9.58z/data=!4m6!3m5!1s0x54907bd11b8d91c1:0xed0ab0625a0dad38!8m2!3d47.5417209!4d-121.8377019!16zL20vMDM0aGo3?hl=en&entry=ttu&g_ep=EgoyMDI1MDEyMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
 	<td valign="top" width="50%">
-	<a href="https://www.wta.org/site_images/trip-reports/2016/tripreport.image.2016-01-13.5250331889/@@images/16165f69-1abc-4a3a-a708-e4df20804717.jpeg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
+	<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYuRcATZd_XY_lkc20-iHYwFP4NYsTCY8kNLjZJppK84OzTBetEY0mU3c&s=10" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 </table></div>
 
 
@@ -2805,6 +2823,8 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 		National Park Service <a href="https://www.nps.gov/mora/planyourvisit/upload/Mount-Rainier-Brochure-final_Combo_508_v2023.pdf">brochure</a> (PDF)<br><br>
 
 		Free entrance with NPS Pass<br><br>
+
+		The nearest National Park entrance to Seattle is about 2 hours away.<br><br>
 
 		This is Mary's old stomping grounds when she was stationed in Washington State in the mid-80s. She can tell stories of various trails and viewpoints.<br><br>
 
@@ -2841,7 +2861,9 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 <table width="100%"><td valign="top" width="50%">
 		Area <span class="f2">G</span> - 170 miles northeast of Beaverton<br><br>
 
-		Nestled on the east slope of the Cascade Range, this town has a Bavarian theme. Many buildings look very authentic. Seasonally each Fall, there is a big Oktoberfest here. The nearby mountains add to the German Alpine effect.<br><br>
+		Nestled on the east slope of the Cascade Range, this town has a Bavarian theme. Many buildings look very authentic.<br><br>
+		
+		Seasonally each Fall, there is a big Oktoberfest here. The nearby mountains add to the German Alpine effect.<br><br>
 
 		During the Winter the town is lit up with various <a href="https://i.pinimg.com/736x/a0/81/da/a081da863b3974490acc55b77f06fb06--winter-activities-winter-ideas.jpg" target="_blank" rel="noopener noreferrer">Christmas light displays</a>.<br><br>
 
@@ -2883,18 +2905,18 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 <br><p style="text-align: center"><span style="background-color: #FFFF00"><a href="nw-waterfalls.shtml" target="_blank" rel="noopener noreferrer">Pacific Northwest Waterfalls</a></span><br>
 <i>(this link opens to a new browser page)</i></p><br>
 
-A few interesting articles... I found these well after putting together this page. Lots of items covered on this web page. But, also includes some new items I have heard about or never heard of...<br>
+A few interesting articles... I found these well after putting together this page. Lots of items covered on this web page. But, also includes some new items I have not heard about previously...<br>
 
 <p style="text-align: center"><a href="https://www.atlasobscura.com/things-to-do/oregon/places" target="_blank" rel="noopener noreferrer">All Places in Oregon</a><br>
 <a href="https://www.atlasobscura.com/things-to-do/washington/places" target="_blank" rel="noopener noreferrer">All Places in Washington</a><br>
 <a href="https://financebuzz.com/underrated-towns-pacific-northwest-4?pid=1692" target="_blank" rel="noopener noreferrer">15 Underrated Towns To Visit in the Pacific Northwest</a><br>
 <a href="https://www.islands.com/2098994/oregon-5-best-waterfall-hiking-trails-ranked/" target="_blank" rel="noopener noreferrer">5 best waterfall hiking trails in Oregon</a><br>
-I mentioned this <a href="https://citybop.com/oregon/columbia-river-maritime-museum" target="_blank" rel="noopener noreferrer">web site</a> above. It contains quite a few of the sites reivewed on this web page. See the left side of the page for a list of links.</p>
+I mentioned this <a href="https://citybop.com/oregon/columbia-river-maritime-museum" target="_blank" rel="noopener noreferrer">web site</a> above. It contains quite a few of the sites reviewed on this web page. See the left side of the page for a list of links.</p><br>
 
 
 <div id="site-table"><p class="site-header-txt">The Late Purchase</p> 
 <table width="100%"><td valign="top" width="50%">
-		Not to make a local sales plug, but more than once I have watched first time visitor firends to the	Northwest end their visit wishing that had purchased so and so travel nick nack during their trip when they had the chance.<br><br>
+		Not to make a local sales plug, but more than once I have watched first time visitor friends to the	Northwest end their visit wishing that had purchased so and so travel nick nack during their trip when they had the chance.<br><br>
 
 		Now there is relief: The <a href="https://madeinoregon.com/" target="_blank" rel="noopener noreferrer">Made in Oregon</a> store specializes in things made in the state.<br><br>
 
