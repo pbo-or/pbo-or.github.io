@@ -45,7 +45,9 @@ td				{margin-left: auto; margin-right: auto; font-size: 10pt; border: 0px solid
 
 #WillametteBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 400px; height: auto; }
 
-#CeliloBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 440px; height: auto; }
+#CeliloBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 400px; height: auto; }
+
+#FernCanyonBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 940px; height: auto; }
 
 .site-header-txt	{text-align: center; font-size: 11pt; font-weight: bold; }
 
@@ -1543,7 +1545,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 		The final leg of the journey, entering into the unprotected mouth of Tillamook Bay, could provide a rough and frightening experience to passengers. Eventually Bayocean's residents asked the Army Corps of Engineers for a protective jetty to reduce the waves. The Army Corps of Engineers studied the location and suggested that two jetties be built, one on each side of the bay's mouth, at an estimated cost of $2.2 million. Half of that amount was required to come from local residents. With the multimillion-dollar price considered unaffordable, Bayocean's residents proposed and eventually had a single jetty constructed (originally built 1914-1917, extended 1931-1933). The price was a little over $800,000 with Bayocean's citizens paying half. Although the new single jetty made for a much smoother journey into the bay, the one-sided change to the coastline began a process of erosion to Bayocean's beaches, slowly narrowing them before overtaking them completely.<br><br>
 
-		In 1932, waves from a massive storm finally crossed the beach and destroyed the huge natatorium. The spit itself was further damaged by winter storms in 1939, 1942, <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLDqLcvb2auEB8_As63OsvDshlbfJoq4idX2_noDzrPbgzUvKr1usLs_oqp8_q3GkzooqhRyedZRK3fBlopHWBccNnGm-fkXu8OXorJzZYwUs7VwmuNLWpKdr_Edb_hpIczqb2v2vGVkmV/s640/aerial+of+Bayocean+Hotel+ruins+ackroyd-01751-05+%25281280x882%2529.jpg" target="_blank" rel="noopener noreferrer">1948</a>, and by 1952 what was left of Bayocean had become an island.<br><br>
+		In 1932, waves from a massive storm finally crossed the beach and destroyed the huge <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLT8QsrHTSgBa85uR8AT-vsPguBvvd6CslWTG2y9YUFAI8mA9MZOzxh_y7l3HXhkxtb7zJld2_yQlQ8vKxqCTMTq7WjfYMLcmRIGrTGrfnHO7kLAIWtOXzybuV0FZjdwIIt440NJN11UceNKDW5VYNLMahjvWbgBWTTLh-CpMNkTuDILgeHFJ9TDvavw/s2105/BOB68%20-%20duplicate%20of%20BOB20%20-Natatorium%20at%20Bayocean,%20early%20destruction..tif" target="_blank" rel="noopener noreferrer">natatorium</a>. The spit itself was further damaged by winter storms in 1939, 1942, <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLDqLcvb2auEB8_As63OsvDshlbfJoq4idX2_noDzrPbgzUvKr1usLs_oqp8_q3GkzooqhRyedZRK3fBlopHWBccNnGm-fkXu8OXorJzZYwUs7VwmuNLWpKdr_Edb_hpIczqb2v2vGVkmV/s640/aerial+of+Bayocean+Hotel+ruins+ackroyd-01751-05+%25281280x882%2529.jpg" target="_blank" rel="noopener noreferrer">1948</a>, and by 1952 what was left of Bayocean had become an island.<br><br>
 
 		Bayocean's <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgu3nG-SrR_0WUZJzsAY89-7ze5Ljf2noBLVpf7e8vtk5btzTTaqlaC1r1wexfUB9DmP187z67mdhtEsUM7Zw46r-2W5UQq2fnP2B69gwdgW1hEloTiF0VsIJek-qxrVxUk9lGyCPgPk8yVeXGa23xVBS6057DcQ-rN1iU6UXIvftHCBCZVTiw75hJtdQ/s1258/2--Administration%20Building%20(Bayocean)%20&%20Post%20Office.jpg" target="_blank" rel="noopener noreferrer">post office</a> closed in 1953. What little remained of the town was demolished during the reclamation and dike-building project of 1956.<br><br>
 
@@ -3013,36 +3015,37 @@ I mentioned this <a href="https://citybop.com/oregon/columbia-river-maritime-mus
 	<td valign="top" width="50%">
 	<a href="https://madeinoregon.com/cdn/shop/files/washington_square_location_600x600@2x.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 	By chance I saw an interesting wine here made from Marion Berries. Nicely priced and not too bad. Good find.</td>
-</table></div><br><br>
+</table></div><br>
 
-<b>More details about Fern Canyon</b><br><br>
+<p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(FernCanyonBox)">More details about <span style="color: green; font-weight: bold;">Fern Canyon</a></span></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
+<div id="FernCanyonBox" style="display: none">
+	2012 I spent some time trying to describe to a friend at work Fern Canyon just outside the Redwood National Park in CA and could not do it justice. Decided to post some photos from our 2002 &amp; 2009 trips through the area:<br><br>
 
-2012 I spent some time trying to describe to a friend at work Fern Canyon just outside of the Redwood National Park in CA and could not do it justice. Decided to post some photos from our 2002 &amp; 2009 trips through the area:<br><br>
+	<a href="images-fern-canyon-travel/photo-fern-canyon-2009a.jpg" target="_blank" rel="noopener noreferrer">Mary</a><br>
+	<a href="images-fern-canyon-travel/photo-fern-canyon-2009b.jpg" target="_blank" rel="noopener noreferrer">Max</a><br>
+	<a href="images-fern-canyon-travel/photo-fern-canyon-2009c.jpg" target="_blank" rel="noopener noreferrer">Me &amp; Mary</a><br>
+	<a href="images-fern-canyon-travel/photo-fern-canyon-2009d.jpg" target="_blank" rel="noopener noreferrer">The family</a><br><br>
 
-<a href="images-fern-canyon-travel/photo-fern-canyon-2009a.jpg" target="_blank" rel="noopener noreferrer">Mary</a><br>
-<a href="images-fern-canyon-travel/photo-fern-canyon-2009b.jpg" target="_blank" rel="noopener noreferrer">Max</a><br>
-<a href="images-fern-canyon-travel/photo-fern-canyon-2009c.jpg" target="_blank" rel="noopener noreferrer">Me &amp; Mary</a><br>
-<a href="images-fern-canyon-travel/photo-fern-canyon-2009d.jpg" target="_blank" rel="noopener noreferrer">The family</a><br><br>
+	This park is a hidden jewel at the perimeter of the Redwood National Park. It is actually co-managed at both state and federal levels as part of the Redwood National and States in Northern California. The entrance to the canyon is located right next to the beach. A couple mile drive west from Hwy 101 on a gravel road under heavy cover canopy where you have to <a href="https://adventuresofaplusk.com/wp-content/uploads/2022/12/DSC09778-1024x683.jpg" target="_blank" rel="noopener noreferrer">ford at least one small creek</a> with your car. The hike is an easy 1+ mile trail up Fern Canyon.<br><br>
 
-This park is a hidden jewel at the perimeter of the Redwood National Park. It is actually co-managed at both state and federal levels as part of the Redwood National and States in Northern California. The entrance to the canyon is located right next to the beach. A couple mile drive west from Hwy 101 on a gravel road under heavy cover canopy where you have to <a href="https://adventuresofaplusk.com/wp-content/uploads/2022/12/DSC09778-1024x683.jpg" target="_blank" rel="noopener noreferrer">ford at least one small creek</a> with your car. The hike is an easy 1+ mile trail up Fern Canyon.<br><br>
+	Watch out for the <a href="images-fern-canyon-travel/photo-fern-canyon-2002.jpg" target="_blank" rel="noopener noreferrer">wildlife</a> walking to the trailhead from the parking lot. Incredible. <br><br>
 
-Watch out for the <a href="images-fern-canyon-travel/photo-fern-canyon-2002.jpg" target="_blank" rel="noopener noreferrer">wildlife</a> walking to the trailhead from the parking lot. Incredible. <br><br>
+	<table width="100%"><td valign="top" width="55%">
+			Well worth the 2-3 hour stop over visit while heading north from CA to OR.<br><br>
 
-<table width="100%"><td valign="top" width="55%">
-		Well worth the 2-3 hour stop over visit while heading north from CA to OR.<br><br>
+			From the Hwy 101 turnoff to the last parking lot is about 7 miles. This access road has some very thick tree cover so relying on a Smartphone GPS for most of the road trip might not be reliable. The drive itself is worth a leisurely pace. Count on need for a car wash after the visit (dust).<br><br>
 
-		From the Hwy 101 turnoff to the last parking lot is about 7 miles. This access road has some very thick tree cover so relying on a Smartphone GPS for most of the road trip might not be reliable. The drive itself is worth a leisurely pace. Count on need for a car wash after the visit (dust).<br><br>
+			The canyon entrance is about 1/4 mile north of the last north beach parking lot.<br><br>
 
-		The canyon entrance is about 1/4 mile north of the last north beach parking lot.<br><br>
-
-		Make sure to go on a mid-week day to avoid any crowds.<br><br>
+			Make sure to go on a mid-week day to avoid any crowds.<br><br>
 	
-		<a href="https://www.themandagies.com/wp-content/uploads/2020/10/Fern-Canyon-Redwoods-National-Park-Northern-California-Road-Trip-The-Mandagies-58-scaled.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
-	<td valign="top" width="45%">
-	<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2_34oD5aynXgElK29QmU8reYj9q5t4v7hoFV3YRCF-sn5qfMfJH0VNkU&s=10" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
-</table>
+			<a href="https://www.themandagies.com/wp-content/uploads/2020/10/Fern-Canyon-Redwoods-National-Park-Northern-California-Road-Trip-The-Mandagies-58-scaled.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
+		<td valign="top" width="45%">
+		<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2_34oD5aynXgElK29QmU8reYj9q5t4v7hoFV3YRCF-sn5qfMfJH0VNkU&s=10" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
+	</table>
 
- <i>A late note: If you think I cherry-picked the best pics of Fern Canyon for this web page, look over a <a href="https://www.google.com/search?q=fern+canyon&sca_esv=568381026&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjo7a6ln8eBAxXFOn0KHesQDPsQ_AUoAnoECAYQBA&biw=1255&bih=936&dpr=0.9" target="_blank" rel="noopener noreferrer">Google pic search</a> of the location. Every pic is breathtaking.</i><br><br><br>
+ <i>A late note: If you think I cherry-picked the best pics of Fern Canyon for this web page, look over a <a href="https://www.google.com/search?q=fern+canyon&sca_esv=568381026&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjo7a6ln8eBAxXFOn0KHesQDPsQ_AUoAnoECAYQBA&biw=1255&bih=936&dpr=0.9" target="_blank" rel="noopener noreferrer">Google pic search</a> of the location. Every pic is breathtaking.</i>
+</div>
 
 &nbsp;<hr size="4" noshade color="#0000FF"><br>
 
