@@ -43,6 +43,8 @@ td				{margin-left: auto; margin-right: auto; font-size: 10pt; border: 0px solid
 
 #BayoceanBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 885px; height: auto; }
 
+#WillametteBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 400px; height: auto; }
+
 .site-header-txt	{text-align: center; font-size: 11pt; font-weight: bold; }
 
 .area-table		{background-color: #1ad531; }
@@ -414,13 +416,25 @@ aka Portland International Rose Test Garden</p>
 <table width="100%"><td valign="top" width="50%">
 		Area <span class="f2">A</span> - Downtown Portland <img border="0" src="images-nw/symbol-max.svg" class="static-nav-icon"><br><br>
 
-		The waterfront along the Willamette River can be very scenic especially in season when the cherry blossoms bloom.&nbsp;They bloom for 2-3 weeks between mid-March to early April.<br><br>
+		The waterfront along the <span style="background-color: #FFFF00"><a href="JavaScript:doExpand(WillametteBox)">Willamette River</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /> can be very scenic especially in season when the cherry blossoms bloom.
+		<div id="WillametteBox" style="display: none; background-color: rgb(248, 248, 186)">
+			<i><b>Don't embarass yourself with the locals...</b> here is how to pronounce "Willamette" (from Google):<br><br>
+
+			 It is pronounced wil-LAM-it (rhymes with "dammit"). Put the stress right on the middle syllable, not at the end.
+
+			<ul>
+				<li>Say it like this: wil-LAM-it (or wuh-LAM-it)</li>
+				<li>Avoid this: will-uh-MET  (stressing the last syllable like a French word is a classic giveaway that you're not from Oregon)</li>
+				<li>Do not even hint at pronouncing the last 'e'</li>
+			</ul></i>
+		</div> They bloom for 2-3 weeks between mid-March to early April.
+		
 
 		In short walks from the waterfront you can see various things. Some from this list have their own Site Boxes below:
 
 		<ul>
 			<li>Lan Su Chinese Garden (below Site Box)</li>
-			<li>Oregon Maritime Museum (in a docked steam wheeler ship on the river)</li>
+			<li>Oregon Maritime Museum (in a <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMS_RCf6HQsZpf77HJISzOigPluBSKdjbOilX2zUIzsmhp-iZ1IBOoDNs&s=10" target="_blank" rel="noopener noreferrer">docked steam wheeler ship</a> on the river)</li>
 			<li>VooDoo Doughnut (below Site Box)</li>
 			<li>The <a href="https://shanghaitunnels.com/" target="_blank" rel="noopener noreferrer">Shanghai Tunnels</a> (just behind VooDoo Doughnut). <a href="https://www.travelportland.com/culture/portland-shanghai-tunnels/" target="_blank" rel="noopener noreferrer"> Tour</a> offers a unique perspective into a different history of Portland. But the reality is this tour can't hold a candle to the same offered in Seattle.</li>
 			<li>Various bridges over the Willamette including the Tilikum Crossing (below Site Box)</li>
@@ -485,7 +499,7 @@ aka Portland International Rose Test Garden</p>
 
 		<a href="https://www.moxboardinghouse.com/portland/" target="_blank" rel="noopener noreferrer">moxboardinghouse.com</a><br><br>
 
-		A game store and game house. Worth a stop if traveling by/near. Games either new or to borrow at nice setting. Food. Right by the Timbers Soccer Stadium.<br><br>
+		A game store and game house. Worth a stop if traveling by/near. Games either new or to borrow at nice setting. Food. Right by Providence Park (the Timbers Soccer Stadium).<br><br>
 
 		By chance I heard about this on the morning local news. I was impressed.<br><br>
 
@@ -507,6 +521,7 @@ aka Portland International Rose Test Garden</p>
 
 		<ul>
 			<li>70 miles of recreational trails. The <a href="https://www.portland.gov/parks/nature/trails" target="_blank" rel="noopener noreferrer">Wildwood Trail</a> runs the length of the park with lots of zigzags. Trail maps are about 2/3 the way down this linked web page.</li>
+			<li>Some trails are in the area right above downtown going around and near various open <a href="https://images.squarespace-cdn.com/content/v1/61eb640f60360a71b6ced4e7/538b61b5-6b8c-4803-9ea9-b0c656745742/IMG_0255.jpg" target="_blank" rel="noopener noreferrer">water reservoirs</a>.</li>
 			<li><a href="https://www.travelportland.com/attractions/oregon-zoo/" target="_blank" rel="noopener noreferrer">Oregon Zoo</a> (largest zoo in the State). This zoo has several unique distinctions making a visit worth consideration. Parking and admission charges are pricey. However, the Zoo and Vietnam Memorial (next bullet) are easily accesible by elevator to the MAX tunnel station 260 feet <a href="https://assets.goaaa.com/image/upload/w_2208,c_fit,q_auto,f_auto/v1647565507/singularity-migrated-images/max-station-washington-park-portland-via-magazine_0_0.jpg.jpg" target="_blank" rel="noopener noreferrer">below ground</a>. <img border="0" src="images-nw/symbol-max.svg" class="static-nav-icon"></li>
 			<li>Close to the zoo entrance is <a href="https://cdn.wedding-spot.com/images/venues/5488/Hoyt-Arboretum-Wedding-Portland-OR-3.jpg" target="_blank" rel="noopener noreferrer">The Garden of Solace</a>, a Vietnam Veterans of Oregon Memorial.</li>
 			<li><a href="https://en.wikipedia.org/wiki/Hoyt_Arboretum" target="_blank" rel="noopener noreferrer">Hoyt Arboretum</a> is a smaller park within Forest Park includes 12 miles of trails the various resting areas [<a href="https://images.squarespace-cdn.com/content/v1/61eb640f60360a71b6ced4e7/4100dd4a-a76e-464a-b53b-aa1655a5568f/IMG_4486.jpg" target="_blank" rel="noopener noreferrer">1</a>,<a href="https://images.squarespace-cdn.com/content/v1/61eb640f60360a71b6ced4e7/9dee6572-2888-4f16-85e3-a4035b77ce3d/IMG_8418.jpg" target="_blank" rel="noopener noreferrer">2</a>] in preserved dense forest of Douglas-fir and other trees and wildlife. Arboretum <a href="https://www.hoytarboretum.org/wp-content/uploads/2020/01/Hoyt_Map_Web.pdf">map</a> (PDF). Admission is free. City paid parking applies at the Visitor Center.</li>
@@ -788,8 +803,8 @@ aka Portland International Rose Test Garden</p>
 		<a href="https://i0.wp.com/www.spintheglobeproject.com/wp-content/uploads/2017/10/IMG_1077.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 	<td valign="top" width="50%">
 	<a href="https://www.splintercat.org/PortlandHikers/140613AbiquaButteCreek05.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
-	
-	<i>At this time I cannot fully endorse this park. However, there is a rumor of the state will possibly acquire Abiqua Falls. If they ever improve the access road, we might try another visit.</i><br><br>
+		
+	<span style="background-color: #f9a8a8"><i>At this time I cannot fully endorse this park. However, there is a rumor of the state will possibly acquire Abiqua Falls. If they ever improve the access road, we might try another visit.</i></span><br><br>
 
 	If waterfalls intrigue you, we have a lot of them here. Check out the Waterfalls page link near the bottom of this page.<br><br>
 	
@@ -1065,7 +1080,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 		Established in 1812, Astoria is the oldest city in the state and was the first permanent American settlement west of the Rocky Mountains soon after the Lewis and Clark trip (see Fort Clatsop Site Box below).<br><br>
 
-		River front trolley, restaurants, a few museums, 20 minute drive to ocean beaches.<br><br>
+		River front trolley, restaurants, a few museums, some excellent <a href="https://p19-lemon8-sign-useast5.tiktokcdn-us.com/tos-useast5-v-3931-tx/ogCWEkIGAeeHP7SA2P7BriyIsALLsbHAeJEnQA~tplv-pyavlv3z7u-text-logo:QHRoZXJlYWxzaGVlbmE=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1799971200&x-signature=mXSgqZIgY3vMB%2FkYJ8oiVv8M8Mc%3D" target="_blank" rel="noopener noreferrer">river views</a> from high ground, 20 minute drive to ocean beaches.<br><br>
 
 		Astoria has a variety of Victorian houses [<a href="https://www.astoria.gov/assets/dept_3/pm/images/HistoricReview/image16.jpeg" target="_blank" rel="noopener noreferrer">1</a>,<a href="https://mir-s3-cdn-cf.behance.net/project_modules/1400/09535e21213157.562fd714dfceb.jpg" target="_blank" rel="noopener noreferrer">2</a>,<a href="https://thumbs.dreamstime.com/b/old-historical-victorian-homes-astoria-oregon-district-street-view-united-states-103791235.jpg" target="_blank" rel="noopener noreferrer">3</a>,<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0-kNyzQPBzI-jAlbCrESt-rIEd4Vr_MZnjCgmGHhe9eurE8hPhtgkGVI4&s=10" target="_blank" rel="noopener noreferrer">4</a>,<a href="https://www.pdxmonthly.com/wp-content/uploads/ink-cloudinary/1_388_3rd_k5dmok.jpg" target="_blank" rel="noopener noreferrer">5</a>,<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8PRa0orl6DETFxw7Lf5kLYCSrl9zumghiuWySGk3bh1X0XYsG02zG5611&s=10" target="_blank" rel="noopener noreferrer">6</a>], other historic homes [<a href="https://upload.wikimedia.org/wikipedia/commons/e/e3/Albert_W._Ferguson_House_-_Astoria%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" target="_blank" rel="noopener noreferrer">1</a>,<a href="https://upload.wikimedia.org/wikipedia/commons/a/a0/Martin_Foard_House_-_Astoria%2C_Oregon.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" target="_blank" rel="noopener noreferrer">2</a>,<a href=https://cf.bstatic.com/xdata/images/hotel/max1024x768/235574680.jpg?k=a0498b284c61a5a3a84bd48d673f7aee1c10b1a8709e9f4fd1cf6e745be90822&o=" target="_blank" rel="noopener noreferrer">3</a>] and just nice homes [<a href="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/b7b6ed21213157.562fde8596454.jpg" target="_blank" rel="noopener noreferrer">1</a>,<a href=https://upload.wikimedia.org/wikipedia/commons/d/d9/Norris_Staples_House_-_Astoria%2C_Oregon.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" target="_blank" rel="noopener noreferrer">2</a>,<a href=https://upload.wikimedia.org/wikipedia/commons/0/0f/Ferdinand_Fisher_House_-_Astoria%2C_Oregon.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original%22" target="_blank" rel="noopener noreferrer">3</a>] on the hill downtown. Many include views [<a href="https://cloudfront-us-east-1.images.arcpublishing.com/advancelocal/TWQPSIQMUJDHNBG7MZZAIJ3Q3M.jpg" target="_blank" rel="noopener noreferrer">1</a>,<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH4cfi9Qpf2wQlfHdJoLgroIuBEAPXG4-JwE82hkrvIsjD0A1bBARmXws&s=10" target="_blank" rel="noopener noreferrer">2</a>,<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlq852eA0qP1miE1I3Ou5Mod3KhFpWgW5EVjw8TFlK_NXWCMu6nuiFP1TJ&s=10" target="_blank" rel="noopener noreferrer">3</a>,<a href="https://images.squarespace-cdn.com/content/v1/61b72f8a523efa519546e0e5/1759496003208-WPQOVPOK0SBG47CXKCSD/1900+Victorian+house+Astoria+Oregon+-+5+-+roof.jpg" target="_blank" rel="noopener noreferrer">4</a>,<a href="https://photos.zillowstatic.com/fp/cd65f902c25e72f52e31f0d8b612bd4c-cc_ft_960.jpg" target="_blank" rel="noopener noreferrer">5</a>] of the river below.<br><br>
 
@@ -1186,7 +1201,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 		Nice place to stop for a break and coffee after driving. Located on piers on a <a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/7c/95/d5/view-from-hampton-inn.jpg?w=1200&h=-1&s=1" target="_blank" rel="noopener noreferrer"> former fish cannery dock</a> on the Columbia River.<br><br>
 
-		The walk from the outside parking lot thru the <a href="https://i.pinimg.com/originals/86/80/85/868085ae926750998f1cb42a179e6488.jpg" target="_blank" rel="noopener noreferrer"> open building</a> to the coffee shop is an interesting experience. The building is now filled with some shops, a small museum, a restaurant type pub, offices and parking.<br><br>
+		The walk from the outside parking lot thru the <a href="https://s3-media0.fl.yelpcdn.com/bphoto/BHyF8WAOOKxq5gL-3lPFUg/1000s.jpg" target="_blank" rel="noopener noreferrer"> open building</a> to the coffee shop is an interesting experience. The building is now filled with some shops, a small museum, a restaurant type pub, offices and parking.<br><br>
 
 		<a href="https://www.google.com/maps/place/Coffee+Girl/@46.2114355,-123.9191477,11.75z/data=!4m6!3m5!1s0x54937b6f23fbed31:0xec013e8e08b18b39!8m2!3d46.1971548!4d-123.7976427!16s/g/1w8w9qq_?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br></td>
 	<td valign="top" width="50%">
@@ -1204,6 +1219,8 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 	We have stayed here a couple of times during Winter coastal storms. Surprising how easy it is to fall asleep to the heavy rain and wind. An interesting experience watching a distant tanker or container ship in the dark with its navigation lights on rumbling up the river <a href="https://beautifuloregon.com/wp-content/uploads/2023/05/astoria-megler-bridge-columbia-river-oregon-coast-landscape-photography-427-239-445-1200x800.jpg" target="_blank" rel="noopener noreferrer">under the bridge</a>.<br><br>
 	
+	We have liked the gratis continental breakfast buffet in the <a href="https://images.trvl-media.com/lodging/10000000/9670000/9669700/9669630/cf69f28a.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill" target="_blank" rel="noopener noreferrer">lobby</a>. Nice ocean view while reading the morning newspaper with coffee.<br><br>
+
 	If you think you would like to view the north Oregon coast at more casual pace, staying here a night splits up long travel days.<br><br>
 
 	Access to the river front, trolley.<br><br>
@@ -1493,10 +1510,12 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 		Part of the <a href="https://backroadplanet.com/wp-content/uploads/2017/09/8f091e1bf11366b6d84f5999_rw_1920.jpg" target="_blank" rel="noopener noreferrer">Threes Capes Loop Scenic Loop</a> (Cape Meares, Cape Lookout and Cape Kiwanda). Often these 3 sites are visited during a trip north to south along the coast from Astoria down to Lincoln City.<br><br> 
 
-		<a href="https://www.google.com/maps/place/Cape+Meares+Lighthouse/@45.5340013,-124.1926934,8.83z/data=!4m6!3m5!1s0x54eb2edc8864154f:0x675bcdefc594186c!8m2!3d45.486453!4d-123.9783194!16zL20vMDM3OXRu?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br></td>
+		<a href="https://www.google.com/maps/place/Cape+Meares+Lighthouse/@45.5340013,-124.1926934,8.83z/data=!4m6!3m5!1s0x54eb2edc8864154f:0x675bcdefc594186c!8m2!3d45.486453!4d-123.9783194!16zL20vMDM3OXRu?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br></td>
 	<td valign="top" width="50%">
 	<a href="https://thumb.spokesman.com/Ok6IzSZnd1KsjacJ-h4tNGbZQzU=/2500x1875/smart/media.spokesman.com/photos/2015/04/19/trv_19Cape_Meares2.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 </table>
+
+&nbsp;<hr size="4" noshade color="#008000"><br>
 
 <table width="100%"><td valign="top" width="98%">
 	North of Cape Meares is <a href="https://b997159.assetcdn.net/2.0/997159/wp-content/uploads/2017/01/Bayocean-Spit-today-photo-by-Grants-Getaways.jpg?lossy=1&strip=1&webp=1" target="_blank" rel="noopener noreferrer">Bayocean Spit</a>. It is currently a sandy beach front between the Pacific and Tillamook Bay just south of the bay entrance. But actually there is an interesting history of this location.<br><br>
@@ -1570,7 +1589,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 		During WWII, Tillamook Naval Air Station headquartered various blimps to conduct anti-submarine patrols along the Oregon Coast. There used to be two big blimp hangars here (A & B). They were acknowledged to be among the largest wooden structures in the world. After the war, the Air Station closed.<br><br>
 
-		Fall of 1992, <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy6bGqwSxnHBLsfoBZmOpqmZa-gWY98Cl-WmlZJu5GG1yovvyZGeQ8O44&s=10" target="_blank" rel="noopener noreferrer">Blimp Hangar A burned down</a>. At the time we were renting a house about 3 miles away. Mary had just got off her late hospital shift at 11pm and arrived home to tell me about it as she could see the fire directly down the highway from the house. I immediately drove down Hwy 101 and parked to observe the raging fire. It was so hot that sitting in my pickup about a mile away, I could feel the intense heat thru the closed window.<br><br>
+		Fall of 1992, <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy6bGqwSxnHBLsfoBZmOpqmZa-gWY98Cl-WmlZJu5GG1yovvyZGeQ8O44&s=10" target="_blank" rel="noopener noreferrer">Blimp Hangar A burned down</a>. At the time we were renting a house about 3 miles away. Mary had just got off her late hospital shift at 11pm and arrived home to tell me about it as she could see the fire directly down the highway from the house. I immediately drove down Hwy 101 and parked to observe the raging fire. It was so hot that sitting in my pickup about a mile away, I could feel the intense heat through the closed window.<br><br>
 
 		Soon afterwards, the Blimp Hangar B opened the Tillamook Air Museum. An interesting visit to learn some local history. The hanger is huge and always a very cool temperature inside. Various aircraft on display.<br><br>
 
@@ -1588,7 +1607,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 	<td valign="top" width="50%">
 	<a href="https://images.squarespace-cdn.com/content/v1/538c9b1ae4b029b17b1cc5b3/1421536852551-QF5N1B0HP4XHZ34CZIUR/Facebook.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 	
-	A couple of years after the Hanger B grand opening, the Tillamook Air Museum 50's cafe was opened. Not bad food after roaming around the air museum. <img border="0" src="images-nw/symbol-coffee.svg" class="static-nav-icon"> But this assumes that you are not already full from eating ice cream during a visit at the Tillamook Creamery (above Site Box).<br><br>
+	A couple of years after the Hanger B grand opening, the Tillamook Air Museum 1950's cafe was opened. Not bad food after roaming around the air museum. <img border="0" src="images-nw/symbol-coffee.svg" class="static-nav-icon"> But this assumes that you are not already full from eating ice cream during a visit at the Tillamook Creamery (above Site Box).<br><br>
 
 	<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKdxOQwMhFawg_QDXAytIQwbARuluu1PN3vqQLsJ5muuHiXUTG5fJaCcJB&s=10" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 </table></div>
@@ -1672,7 +1691,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 		Tourist town to visit enroute to beach points south.<br><br>
 
-		Lots of classic tourist shops, eateries (and kites).<br><br>
+		Lots of classic tourist shops, eateries (and kites). Sometimes it can get busy with <a href="https://www.shearwaterinn.com/wp-content/uploads/2025/04/lincolncitypage2-2.jpg" target="_blank" rel="noopener noreferrer">traffic</a> and trying to find parking.<br><br>
 
 		While Cannon Beach is the getaway beach town for those with money, Lincoln City and Seaside are the getaways for the rest of us.<br><br>
 
@@ -1768,11 +1787,11 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 			<li>Several nice beaches and coastal viewpoints enroute to Newport.</li>
 		</ul>
 
-		<p style="text-align: center">Yaquina Bay Lighthouse<br>
+		<p style="text-align: center"><b>Yaquina Bay Lighthouse</b><br>
 		(no admission charge)<br>
 		<a href="https://d3uw6f38ocgirn.cloudfront.net/media/up/189/f9f3d704d902e16146591affb29da982_2018lighthousesyaquinabay.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p></td>
 	<td valign="top" width="50%">
-	<p style="text-align: center">Yaquina Head Lighthouse<br>
+	<p style="text-align: center"><b>Yaquina Head Lighthouse</b><br>
 	(free entrance/parking with NPS Pass) <img border="0" src="images-nw/symbol-tix.svg" class="static-nav-icon">
 	<a href="https://cloudfront-us-east-1.images.arcpublishing.com/opb/CJYD3QREWTLBTNUYSXGVP5JELU.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p>
 	
@@ -1924,7 +1943,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 	<td valign="top" width="50%">
 	No entrance fees to the adjacent Pearson Air Museum, Fort Vancouver Visitor Center.	Free entrance to the Stockade with NPS Pass<br><br>
 
-	I am a fan of the Officers Row. Picturesque walk. Includes residence of George Marshall when he was stationed there 1936-1938 prior to WWII (as the one star general in charge of the 5th Army Brigade based at Fort Vancouver). During this job he was also in charge of 35 CCC (Civilian Conservation Corps) camps in the Northwest.<br>
+	I am a fan of the Officers Row. Picturesque walk. Includes <a href="https://www.nps.gov/articles/marshallhouse.htm" target="_blank" rel="noopener noreferrer">residence</a> of George Marshall when he was stationed there 1936-1938 prior to WWII (as the one star general in charge of the 5th Army Brigade based at Fort Vancouver). During this job he was also in charge of 35 CCC (Civilian Conservation Corps) camps in the Northwest.<br>
 	<p style="text-align: center">Officers Row<br>
 	<a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/c7/65/5a/20190528-161018-largejpg.jpg?w=1200&h=1200&s=1" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p>
 
@@ -2008,9 +2027,9 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 		No admission charge. Parking is free outside peak summer permit hours (including in December). During peak summer (late may to early September 9am-6pm), a $2 per vehicle <span class="timed-use-txt">timed use permit</span> is required.<br><br>
 
-		<a href="https://www.google.com/maps/place/Multnomah+Falls/@45.6416341,-122.5527586,10z/data=!4m6!3m5!1s0x5495eb3601ec5e6b:0xc26bd1e8d3abe27!8m2!3d45.5774878!4d-122.1174536!16s/g/11ghn70t8q?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
-
 		The Falls are relatively close to the Portland Metro area so it can get crowded. This explains the newly implemented time use permits. Just finding a parking space is horrendous unless you have a timed use permit.<br><br>
+
+		<a href="https://www.google.com/maps/place/Multnomah+Falls/@45.6416341,-122.5527586,10z/data=!4m6!3m5!1s0x5495eb3601ec5e6b:0xc26bd1e8d3abe27!8m2!3d45.5774878!4d-122.1174536!16s/g/11ghn70t8q?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
 
 		<a href="https://carsonridgecabins.com/wp-content/uploads/2017/05/Multnomah-Falls.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 	<td valign="top" width="50%">
@@ -2215,7 +2234,7 @@ Unfortunately, partaking in any Hood River and Columbia River Gorge activities b
 
 		<a href="https://www.tripadvisor.com/Attraction_Review-g51889-d4513494-Reviews-Trillium_Lake-Government_Camp_Clackamas_County_Oregon.html" target="_blank" rel="noopener noreferrer">www.tripadvisor.com</a><br><br>
 
-		A nice lake a couple of miles below Timberline Lodge. Easy 2 mile hike around the lake. Views look nice.<br><br>
+		A nice lake a couple of miles below Timberline Lodge. Two miles off the main highway. Easy 2 mile hike around the lake. Views look nice.<br><br>
 
 		It is in the Mt Hood National Forest but run by a concessionaire so there is a non-waiverable entrance fee.<br><br>
 
@@ -2347,7 +2366,7 @@ Unfortunately, partaking in any Hood River and Columbia River Gorge activities b
 	These are several of the rocks I picked up at this volcanic monument site. I am sure there is even more variety present:<br>
 	<a href="images-nw/photo-east-rocks.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	* The Newberry National Volcanic Monument is probably the <b>distance limit</b> for a comfortable day round trip from Beaverton. Any further south and you should consider a place for the night or a very long day (and night time return to Beaverton).</td>
+	* The Newberry National Volcanic Monument is probably the <b>distance limit</b> for a comfortable day round trip from Beaverton. Any further south and you should consider a place for the night or a very long day (and nighttime return to Beaverton).</td>
 </table></div>
 
 
@@ -2391,7 +2410,7 @@ Traveling south of Eugene (about 100 miles south of Portland) will likely result
 
 	<a href="https://www.google.com/maps/place/Crater+Lake+National+Park/@44.1186908,-123.8770564,7.21z/data=!4m6!3m5!1s0x54c6170840e5e339:0x902bf2e1452fe3a3!8m2!3d42.9294762!4d-122.1279394!16zL20vMDE3eXk0?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
 
-	Crater Lake is doable in one day, but but you will likely get exhausted by the end of the long day (with the freeway and highway driving).</td>
+	Crater Lake is doable in one day, but you will likely get exhausted by the end of the long day (with the freeway and highway driving).</td>
 </table></div>
 
 
@@ -2621,7 +2640,7 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 
 	<a href="https://www.google.com/maps/place/Space+Needle/@46.9831228,-124.1259522,7.58z/data=!4m6!3m5!1s0x5490151f4ed5b7f9:0xdb2ba8689ed0920d!8m2!3d47.6205063!4d-122.3492774!16zL20vMDFrN3Y3?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
 
-	I have read a few articles talking about the area becoming filled with homeless camping the the base of the Needle. As a free alternative, I hear that <a href="https://www.seattle.gov/parks/allparks/kerry-park" target="_blank" rel="noopener noreferrer">Kerry Park (Franklin Place)</a> has pretty comparable views.</td>
+	I have read a few articles talking about the area becoming filled with homeless camping at the base of the Needle. As a free alternative, I hear that <a href="https://www.seattle.gov/parks/allparks/kerry-park" target="_blank" rel="noopener noreferrer">Kerry Park (Franklin Place)</a> has pretty comparable views.</td>
 </table></div>
 
 
@@ -2652,7 +2671,7 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 
 		<a href="https://qph.cf2.quoracdn.net/main-qimg-f771fd4305312d018ee072ad155d8fe1-pjlq" target="_blank" rel="noopener noreferrer">Map</a> of the ferry routes.<br><br>
 
-		The ferries are used daily for commuters who live on the islands and Port Townsend to commute to/from Seattle for their jobs. Kind of like commuting on the bus or subway in a big city. A pricey but, different kind of life style.<br><br>
+		The ferries are used daily for commuters who live on the islands and Port Townsend to commute to/from Seattle for their jobs. Kind of like commuting on the bus or subway in a big city. A pricey but, different kind of lifestyle.<br><br>
 
 		Tickets (cost varies)<br>
 		~20/car+driver plus ~$6-$11 per passenger<br><br>
@@ -2676,7 +2695,7 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 
 		I have read about a few tour boat businesses that will refund the day trip cost if you don't see any orcas that day.<br><br>
 
-		I have include numerous photos of orcas on this web page. They can be see year round in the Puget Sound, but viewing is best April-October. Puget Sound does actually have some <a href="https://static.wixstatic.com/media/7c8975_7b30834904e54a78872f5d4c3babbef1~mv2.jpg/v1/fill/w_980,h_588,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/7c8975_7b30834904e54a78872f5d4c3babbef1~mv2.jpg" target="_blank" rel="noopener noreferrer">gray whales</a> that regularly feed in the North Puget Sound area late February through April. But the orcas are the main attraction for whale watching.<br><br>
+		I have included numerous photos of orcas on this web page. They can be seen year round in the Puget Sound, but viewing is best April-October. Puget Sound does actually have some <a href="https://static.wixstatic.com/media/7c8975_7b30834904e54a78872f5d4c3babbef1~mv2.jpg/v1/fill/w_980,h_588,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/7c8975_7b30834904e54a78872f5d4c3babbef1~mv2.jpg" target="_blank" rel="noopener noreferrer">gray whales</a> that regularly feed in the North Puget Sound area late February through April. But the orcas are the main attraction for whale watching.<br><br>
 
 		There are some whale watching partial day trips available on the Oregon Coast. But that is mostly seasonal during the gray whale migrations.<br><br>
 
@@ -2713,7 +2732,7 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 
 		Interesting <a href="https://dungenessbaycottages.com/wp-content/uploads/2023/03/DJI_0037-1024x556.jpg" target="_blank" rel="noopener noreferrer">arid town</a> in the rain shadow of Olympic Mountains (the rainiest region of the country)<br><br>
 
-		Odd sensation to be driving thru lush green forests to suddenly enter a zone similar to Kansas.<br><br>
+		Odd sensation to be driving through lush green forests to suddenly enter a zone similar to Kansas.<br><br>
 
 		Very near the Dungeness National Wildlife Refuge (next Site Box).<br><br>
 
@@ -2770,7 +2789,7 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 	
 	<p>The small town of Forks is located between the National Park and the ocean to the west. This is the setting for the Twilight movies. Given the adjacent rain forest conditions, this is one of the most overcast areas of the country on a continual basis.<br><br>
 
-	About 40 miles northwest of the Olympic National Park is Cape Flattery, the furtherest northwest point in the contiguous United States. It is possible to drive to to Cape Flattery. Unfortunately, the <a href="https://d6qyz3em3b312.cloudfront.net/upload/images/media/2020/11/04/28244454799_b1ac88f435_k.2048x1024.jpg" target="_blank" rel="noopener noreferrer">Cape Flattery Lighthouse</a> is not open to the public and a $20 permit is required to enter the Makah Indian Reservation.<br><br>
+	About 40 miles northwest of the Olympic National Park is Cape Flattery, the furtherest northwest point in the contiguous United States. It is possible to drive to Cape Flattery. Unfortunately, the <a href="https://d6qyz3em3b312.cloudfront.net/upload/images/media/2020/11/04/28244454799_b1ac88f435_k.2048x1024.jpg" target="_blank" rel="noopener noreferrer">Cape Flattery Lighthouse</a> is not open to the public and a $20 permit is required to enter the Makah Indian Reservation.<br><br>
 
 	<a href="https://www.google.com/maps/place/Olympic+National+Park/@46.5618859,-125.0067717,7.08z/data=!4m6!3m5!1s0x548e8009cf0472d1:0x2087abb27d7951!8m2!3d47.8021067!4d-123.6043524!16zL20vMDE1bnJu?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a></p></td>
 </table></div>
@@ -2820,7 +2839,7 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 	<td valign="top" width="50%">
 	<a href="https://joeyisatraveler.com/wp-content/uploads/2023/06/bc949-269825973_10151635196884944_8842160295475366903_n-1024x768.webp" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 	
-	Years ago I was very impressed with the Natural History displays at this museum. I remember the entry escalator going up to the museum hanging over my head just beyond my reach was a huge grey whale. Awe inspiring first impression. But, I cannot find that display in recent museum photos.<br><br>
+	Years ago I was very impressed with the Natural History displays at this museum. I remember the entry escalator going up to the museum hanging over my head just beyond my reach was a huge grey whale. Awe-inspiring first impression. But, I cannot find that display in recent museum photos.<br><br>
 
 	<a href="https://www.google.com/maps/place/Royal+BC+Museum/@48.1244826,-124.0535081,8.83z/data=!4m6!3m5!1s0x548f74912454eed5:0x246213ff354f5ae9!8m2!3d48.4198111!4d-123.3674497!16zL20vMDRta3hz?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
 </table></div>
@@ -2852,7 +2871,7 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 
 		<a href="https://www.snoqualmiefalls.com/" target="_blank" rel="noopener noreferrer">snoqualmiefalls.com</a><br><br>
 
-		This site is about 20 miles east of downtown Seattle. Worth a stop over if heading east of Seattle. The scenic view of the <a href="https://www.wta.org/site_images/trip-reports/2016/tripreport.image.2016-01-13.5250331889/@@images/16165f69-1abc-4a3a-a708-e4df20804717.jpeg" target="_blank" rel="noopener noreferrer">falls</a> is shown in the TV mini-series, Twin Peaks.<br><br>
+		This site is about 20 miles east of downtown Seattle. Worth a stop-over if heading east of Seattle. The scenic view of the <a href="https://www.wta.org/site_images/trip-reports/2016/tripreport.image.2016-01-13.5250331889/@@images/16165f69-1abc-4a3a-a708-e4df20804717.jpeg" target="_blank" rel="noopener noreferrer">falls</a> is shown in the TV miniseries, Twin Peaks.<br><br>
 
 		There is a 1.4 mile <a href="https://wa100.dnr.wa.gov/assets/n-cascades/snoqualmie-falls/snoqualmie_falls.jpg" target="_blank" rel="noopener noreferrer">hike</a> of the local area that looks <a href="https://www.wta.org/site_images/hikes/img_5508.jpg/@@images/3c8eeb3e-6112-40be-b94c-dec75426a6bc.jpeg" target="_blank" rel="noopener noreferrer">appealing and easy</a>.<br><br>
 
@@ -2992,7 +3011,7 @@ I mentioned this <a href="https://citybop.com/oregon/columbia-river-maritime-mus
 <a href="images-fern-canyon-travel/photo-fern-canyon-2009c.jpg" target="_blank" rel="noopener noreferrer">Me &amp; Mary</a><br>
 <a href="images-fern-canyon-travel/photo-fern-canyon-2009d.jpg" target="_blank" rel="noopener noreferrer">The family</a><br><br>
 
-This park is a hidden jewel at the perimeter of the Redwood National Park. It is actually co-managed at both state and federal levels as part of the Redwood National and States in Northern California. The entrance to the canyon is located right next to the beach. A couple mile drive west from Hwy 101 on a gravel road under heavy cover canopy where you have to <a href="https://adventuresofaplusk.com/wp-content/uploads/2022/12/DSC09778-1024x683.jpg" target="_blank" rel="noopener noreferrer">ford at least one small creek</a> with your car. The hike is an easy 1+ mile trail up up Fern Canyon.<br><br>
+This park is a hidden jewel at the perimeter of the Redwood National Park. It is actually co-managed at both state and federal levels as part of the Redwood National and States in Northern California. The entrance to the canyon is located right next to the beach. A couple mile drive west from Hwy 101 on a gravel road under heavy cover canopy where you have to <a href="https://adventuresofaplusk.com/wp-content/uploads/2022/12/DSC09778-1024x683.jpg" target="_blank" rel="noopener noreferrer">ford at least one small creek</a> with your car. The hike is an easy 1+ mile trail up Fern Canyon.<br><br>
 
 Watch out for the <a href="images-fern-canyon-travel/photo-fern-canyon-2002.jpg" target="_blank" rel="noopener noreferrer">wildlife</a> walking to the trailhead from the parking lot. Incredible. <br><br>
 
@@ -3010,7 +3029,7 @@ Watch out for the <a href="images-fern-canyon-travel/photo-fern-canyon-2002.jpg"
 	<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2_34oD5aynXgElK29QmU8reYj9q5t4v7hoFV3YRCF-sn5qfMfJH0VNkU&s=10" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 </table>
 
- <i>A late note: If you think I cherry picked the best pics of Fern Canyon for this web page, look over a <a href="https://www.google.com/search?q=fern+canyon&sca_esv=568381026&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjo7a6ln8eBAxXFOn0KHesQDPsQ_AUoAnoECAYQBA&biw=1255&bih=936&dpr=0.9" target="_blank" rel="noopener noreferrer">Google pic search</a> of the location. Every pic is breathtaking.</i><br><br><br>
+ <i>A late note: If you think I cherry-picked the best pics of Fern Canyon for this web page, look over a <a href="https://www.google.com/search?q=fern+canyon&sca_esv=568381026&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjo7a6ln8eBAxXFOn0KHesQDPsQ_AUoAnoECAYQBA&biw=1255&bih=936&dpr=0.9" target="_blank" rel="noopener noreferrer">Google pic search</a> of the location. Every pic is breathtaking.</i><br><br><br>
 
 &nbsp;<hr size="4" noshade color="#0000FF"><br>
 
