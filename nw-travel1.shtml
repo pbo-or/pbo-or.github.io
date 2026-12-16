@@ -47,17 +47,15 @@ td				{margin-left: auto; margin-right: auto; font-size: 10pt; border: 0px solid
 
 #CeliloBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 400px; height: auto; }
 
-#FernCanyonBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 940px; height: auto; }
+#FernCanyonBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 10px; width: 940px; height: auto; }
 
 /* Hides the extra text initially */
 #more-text {display: none; }
 
 /* Optional basic button styling */
-#read-more-btn {background-color: blue; color: white; border: none; padding: 4px 6px 4px 6px; cursor: pointer; border-radius: 4px; font-family: Tahoma; font-size: 10pt; }
+#read-more-btn {background-color: blue; color: white; border: none; padding: 5px 6px 5px 6px; cursor: pointer; border-radius: 4px; font-family: Tahoma; font-size: 10pt; }
 
-#read-more-btn:hover {
-background-color: #4b44ac; }
-
+#read-more-btn:hover {background-color: #4b44ac; }
 
 .site-header-txt	{text-align: center; font-size: 11pt; font-weight: bold; }
 
@@ -82,7 +80,6 @@ html				{scroll-behavior: smooth; }
 .back-to-top		{position: fixed; bottom: 20px; right: 20px; z-index: 99; background-color: #00a700; padding: 12px 16px; border-radius: 6px; font-family: Tahoma; font-size: 14px; }
 
 .back-to-top:hover	{background-color: #00e100; }
-
 -->
 </style>
 
@@ -433,16 +430,17 @@ aka Portland International Rose Test Garden</p>
 <table width="100%"><td valign="top" width="50%">
 		Area <span class="f2">A</span> - Downtown Portland <img border="0" src="images-nw/symbol-max.svg" class="static-nav-icon"><br><br>
 
-		The waterfront along the <span style="background-color: #FFFF00"><a href="JavaScript:doExpand(WillametteBox)">Willamette River</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /> can be very scenic especially in season when the cherry blossoms bloom.
+		The waterfront along the <span style="background-color: #FFFF00"><a href="JavaScript:doExpand(WillametteBox)">Willamette River</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /> can be very scenic especially in season when the cherry blossoms bloom (<b>right</b>).
+
 		<div id="WillametteBox" style="display: none; background-color: rgb(248, 248, 186)">
-			<i><b>Don't embarass yourself with the locals...</b> here is how to pronounce "Willamette" (from Google):<br><br>
+			<i><b>Don't embarass yourself with the locals...</b> here is how to pronounce "Willamette" like an Oregonian (from Google):<br><br>
 
 			 It is pronounced wil-LAM-it (rhymes with "dammit"). Put the stress right on the middle syllable, not at the end.
 
 			<ul>
 				<li>Say it like this: wil-LAM-it (or wuh-LAM-it)</li>
 				<li>Avoid this: will-uh-MET  (stressing the last syllable like a French word is a classic giveaway that you're not from Oregon)</li>
-				<li>Do not even hint at pronouncing the last 'e'</li>
+				<li>Do not even hint at sounding out the last 'e' (which is silent)</li>
 			</ul></i>
 		</div> They bloom for 2-3 weeks between mid-March to early April.
 		
@@ -737,10 +735,11 @@ aka Portland International Rose Test Garden</p>
 
 		<ul>
 			<li>The Abbey site on the highest ground above and south of the town of Mount Angel so there are a few views to take in from various benches.</li>
-			<li>During our visit, we stopped a young man for directions. He was actually a seminary student from Arizona. Found out a few interesting details including: the Abbey is actually a 4 year liberal arts college focused on a Bachelor's in Philosophy (for those heading into the Catholic priesthood). Apparently every 4 years or so, they admit a new cohort of about 90 students.</li>
+			<li>During our visit, we stopped a young man for directions. He was actually a seminary student from Arizona. Found out a few interesting details including: the Abbey is actually a 4 year liberal arts college focused on a Bachelor's in Philosophy (for those heading into the Catholic priesthood). Every 4 years, they admit a new cohort of about 90 students.</li>
 			<li>Though a relatively small <a href="https://www.scienceforseminaries.org/wp-content/uploads/2021/09/Mt-Angel-top-view.jpg" target="_blank" rel="noopener noreferrer">'campus'</a>, it reminded me of West Point with older brick structures with a solid appearance.</li>
 			<li>After previously seeing some photos, I was intent on visiting the library. Free entry to the public (strict silence enforced). I was very impressed with the modern architecture. Link/photos <b>right</b>.</li>
-			<li>I found it almost surreal to wander the library and seeing an occasional <a href="https://www.collegiosantanselmo.com/wp-content/uploads/2022/10/Mount-Angel-Abbey-Library-1.jpg" target="_blank" rel="noopener noreferrer">monk</a> clad in block robe sitting studying materials at a desk. The library content has a unique focus, but I did find a couple of sections of interest to me.</li>
+			<li>I found it almost surreal to wander the library and seeing an occasional <a href="https://www.collegiosantanselmo.com/wp-content/uploads/2022/10/Mount-Angel-Abbey-Library-1.jpg" target="_blank" rel="noopener noreferrer">Benedictine monk</a> clad in block robe sitting studying materials at a desk.</li>
+			<li>The library content has a unique focus, but I did find a couple of sections of interest to me.</li>
 			<li>The Abbey itself was an impressive church structure (<b>right</b>).</li>
 			<li>In the basement of the Abbey was a small <a href="https://www.atlasobscura.com/places/mount-angel-abbey-museum" target="_blank" rel="noopener noreferrer">museum</a> with all sorts of artifacts and stuffed animals. Worth the 20 minutes to wander through.</li>
 			<li>At the north end of the campus is an interesting Abbey <a href="https://www.mountangelabbey.org/wp-content/uploads/IMG_5204-web-crop-1550359683-1600x800.jpg" target="_blank" rel="noopener noreferrer">store</a> selling various niche items (for a monastery). Akin to the gift store at the Portland Rose Garden (focused on all things roses).</li>
@@ -814,7 +813,7 @@ aka Portland International Rose Test Garden</p>
 
 		This falls is a challenge to get to. About 15 road miles from the Abbey (part gravel road). It is a more or less native park facility. We understand there is a rope guide to assist down the steep trail slope to the falls.<br><br>
 	
-		This last Fall we "tried" to visit Abiqua Falls. The gravel access road went from average to down right impossible. We finally pulled the car over and hiked the remainder of the access to the park entry (more than 2 miles). And we never made to the entry. Gave up and turned around back to the car. It was later that I discovered my bumper got damaged by the rutted gravel road. Over $1000 to recently repair!<br><br>
+		This last Fall we "tried" to visit Abiqua Falls. The gravel access road went from average to down right impossible. We finally pulled the car over and hiked the remainder of the access to the park entry (more than 2 miles). And we never made to the entry. Gave up and turned around back to the car. It was later that I discovered my bumper got damaged by the rutted gravel road. Over $1000 to repair!<br><br>
 
 		<a href="https://i0.wp.com/www.spintheglobeproject.com/wp-content/uploads/2017/10/IMG_1077.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 	<td valign="top" width="50%">
@@ -1539,7 +1538,9 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 	In 1906 a planned resort community was founded on the Tillamook Spit named Bayocean. By 1914 Bayocean had a population of 2,000. Some of the Bayocean 
 	<a href="JavaScript:doExpand(BayoceanBox)"><span style="background-color: #FFFF00">history</span></a> <img src="images-general/down-arrow.svg" class="static-icon" />...
 	<div id="BayoceanBox" style="display: none; background-color: rgb(248, 248, 186)"; >
-		<span style="text-align: left"><b>Bayocean</b> had many features uncommon for a small town of its time, including a dance hall, a <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAIe_F6kIaEkHoe2nAlC-0zlDj0jSP5bZtjWXCMCcGN0MY0cAPZjV4lJ4e&s=10" target="_blank" rel="noopener noreferrer">hotel</a> with orchestra, a 1000-seat movie theater, a shooting range, a bowling alley, tennis courts, a rail system and four miles of <a href="https://www.oregonencyclopedia.org/media/uploads/Bayocean_12th_Ave.jpg" target="_blank" rel="noopener noreferrer">paved streets</a>.<br><br>
+		<span style="text-align: left"><i>(Much of the below information is from Wikipedia)</i><br><br>
+			
+		<b>Bayocean</b> had many features uncommon for a small town of its time, including a dance hall, a <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAIe_F6kIaEkHoe2nAlC-0zlDj0jSP5bZtjWXCMCcGN0MY0cAPZjV4lJ4e&s=10" target="_blank" rel="noopener noreferrer">hotel</a> with orchestra, a 1000-seat movie theater, a shooting range, a bowling alley, tennis courts, a rail system and four miles of <a href="https://www.oregonencyclopedia.org/media/uploads/Bayocean_12th_Ave.jpg" target="_blank" rel="noopener noreferrer">paved streets</a>.<br><br>
 
 		One <a href="https://discoverourcoast.com/wp-content/uploads/sites/4/2025/04/bayocean.jpg" target="_blank" rel="noopener noreferrer">notable attraction</a> was a heated <a href="https://b997159.assetcdn.net/2.0/997159/wp-content/uploads/2017/01/Inside-the-Bayocean-Natatorium.jpg?lossy=1&strip=1&webp=1" target="_blank" rel="noopener noreferrer">natatorium</a>, complete with a wave generator and a special section for a band to play music to entertain the swimmers.<br><br>
 
@@ -1552,7 +1553,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 		<b>Demise</b><br><br>
 		<button id="read-more-btn" onclick="revealText()">Continue Reading about Bayocean</button><span id="more-text">
 
-				Despite having paved roads, Bayocean was not connected to the rest of the country until the 1920s. Most residents and tourists arrived to the town via T. B. Potter's steamship, the S.S. Bayocean, in a three-day trip from Portland.<br><br>
+		Despite having paved roads, Bayocean was not connected to the rest of the country until the 1920s. Most residents and tourists arrived to the town via T. B. Potter's steamship, the S.S. Bayocean, in a three-day trip from Portland.<br><br>
 
 		The final leg of the journey, entering into the unprotected mouth of Tillamook Bay, could provide a rough and frightening experience to passengers. Eventually Bayocean's residents asked the Army Corps of Engineers for a protective jetty to reduce the waves. The Army Corps of Engineers studied the location and suggested that two jetties be built, one on each side of the bay's mouth, at an estimated cost of $2.2 million. Half of that amount was required to come from local residents. With the multimillion-dollar price considered unaffordable, Bayocean's residents proposed and eventually had a single jetty constructed (originally built 1914-1917, extended 1931-1933). The price was a little over $800,000 with Bayocean's citizens paying half. Although the new single jetty made for a much smoother journey into the bay, the one-sided change to the coastline began a process of erosion to Bayocean's beaches, slowly narrowing them before overtaking them completely.<br><br>
 
@@ -1568,11 +1569,13 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 		
 		The site is now the location of Bayocean Peninsula County Park and virtually all traces of the town are gone. All that remains of Bayocean is a <a href="https://www.trailmeister.com/wp-content/uploads/2014/01/bayocean3.jpg" target="_blank" rel="noopener noreferrer">commemorative sign</a> at the south end of the park.<br><br>
 	
-		When I worked at Tillamook County Public Works (1994-2007) I was never able to find any evidence of remaining structures at Bayocean. However, my senior engineering technician was a teenager in the 1960's prior to starting work at the County. He started work with the County Surveyor's Office and recalls finding foundations of a few buildings at Bayocean and some old property survey pins.<br><br>
+		When I worked at Tillamook County Public Works (1994-2007) I was never able to find any evidence of remaining structures at Bayocean. However, my senior engineering technician was a teenager in the 1960's prior to starting work at the County Surveyor's Office. He recalls finding foundations of a few buildings at Bayocean and some old property survey pins.<br><br>
 
-		From the Tillamook County web site, I got a <a href="images-nw/map-bayocean-plat.jpg" target="_blank" rel="noopener noreferrer">screenshot</a> of Bayocean Spit showing the roads and tax lot maps from the early 1900's in relation to the outline of the spit today. Yellow highlight is outline of the approximate Bayocean limits from 1906. The blue circle is the recorded plat area of Bayocean.<br><br>
+		From the Tillamook County web site, I got a <a href="images-nw/map-bayocean-plat.jpg" target="_blank" rel="noopener noreferrer">screenshot</a> of Bayocean Spit showing the roads and tax lot maps from the early 1900's in relation to the outline of the spit today. Yellow highlight is outline of the approximate Bayocean limits from 1906. The blue oval is the recorded plat area of Bayocean. You can make out some lines out in the blue water area. Those are legacy plat property lines from long ago from where land used to be at.<br><br>
 	
-		<a href=https://www.google.com/maps/place/Bayocean+Peninsula+Park/@45.516335,-123.9803377,12.33z/data=!4m6!3m5!1s0x54eb2d8d5ef47115:0xa6def43f9492b19f!8m2!3d45.5196241!4d-123.9475698!16s%2Fg%2F1q5bn3jt4?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a></span></span>
+		Today there is a small community called Bayocean just south of the map screenshot blue oval on the main land. The only current connection to the Bayocean Spit is a narrow section of beach and an access road on a dike. The area that waves broke through in the 1950's isolating Bayocean from the mainland is now Cape Meares Lake.<br><br>
+
+		Bayocean <a href=https://www.google.com/maps/place/Bayocean+Peninsula+Park/@45.516335,-123.9803377,12.33z/data=!4m6!3m5!1s0x54eb2d8d5ef47115:0xa6def43f9492b19f!8m2!3d45.5196241!4d-123.9475698!16s%2Fg%2F1q5bn3jt4?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a></span></span>
 
 		
 	</div></td>
@@ -3017,7 +3020,7 @@ I mentioned this <a href="https://citybop.com/oregon/columbia-river-maritime-mus
 
 		<ul>
 			<li>One Made in Oregon store about 15 minutes south of our house at Washington Square (a large local mall)</li>
-			<li>The other store is at the Portland Airport. <i>A saving grace about PDX airport purchases: There is a city ordinance requiring airport stores to sell their items at the rates offered outside of the airport in the city. I know it at least applies to food.</i></li>
+			<li>The other store is at the Portland Airport. <i>A saving grace about PDX airport purchases: There is a local ordinance requiring airport stores to sell their items at the rates offered outside the airport in the city. It applies to both food and <u>and</u> retail/merchandise.</i></li>
 		</ul>
 
 		Either place will resolve your regret of not making that last minute purchase.
@@ -3027,7 +3030,7 @@ I mentioned this <a href="https://citybop.com/oregon/columbia-river-maritime-mus
 		</ul></td>
 	<td valign="top" width="50%">
 	<a href="https://madeinoregon.com/cdn/shop/files/washington_square_location_600x600@2x.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
-	By chance I saw an interesting wine here made from Marion Berries. Nicely priced and not too bad. Good find.</td>
+	By chance I found an interesting wine here made from Marion Berries (grown mainly in Oregon). Nicely priced and not too bad. Good find.</td>
 </table></div><br>
 
 <p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(FernCanyonBox)">More details about <span style="color: green; font-weight: bold;">Fern Canyon</a></span></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
@@ -3057,7 +3060,7 @@ I mentioned this <a href="https://citybop.com/oregon/columbia-river-maritime-mus
 		<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2_34oD5aynXgElK29QmU8reYj9q5t4v7hoFV3YRCF-sn5qfMfJH0VNkU&s=10" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 	</table>
 
- <i>A late note: If you think I cherry-picked the best pics of Fern Canyon for this web page, look over a <a href="https://www.google.com/search?q=fern+canyon&sca_esv=568381026&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjo7a6ln8eBAxXFOn0KHesQDPsQ_AUoAnoECAYQBA&biw=1255&bih=936&dpr=0.9" target="_blank" rel="noopener noreferrer">Google pic search</a> of the location. Every pic is breathtaking.</i>
+ <table width="100%"><i>A late note: If you think I cherry-picked the best pics of Fern Canyon for this web page, look over a <a href="https://www.google.com/search?q=fern+canyon&sca_esv=568381026&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjo7a6ln8eBAxXFOn0KHesQDPsQ_AUoAnoECAYQBA&biw=1255&bih=936&dpr=0.9" target="_blank" rel="noopener noreferrer">Google pic search</a> of the location. Every pic is breathtaking.</i></table>
 </div>
 
 &nbsp;<hr size="4" noshade color="#0000FF"><br>
