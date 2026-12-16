@@ -49,6 +49,16 @@ td				{margin-left: auto; margin-right: auto; font-size: 10pt; border: 0px solid
 
 #FernCanyonBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 940px; height: auto; }
 
+/* Hides the extra text initially */
+#more-text {display: none; }
+
+/* Optional basic button styling */
+#read-more-btn {background-color: blue; color: white; border: none; padding: 4px 6px 4px 6px; cursor: pointer; border-radius: 4px; font-family: Tahoma; font-size: 10pt; }
+
+#read-more-btn:hover {
+background-color: #4b44ac; }
+
+
 .site-header-txt	{text-align: center; font-size: 11pt; font-weight: bold; }
 
 .area-table		{background-color: #1ad531; }
@@ -1537,11 +1547,12 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 		In a time when many other towns did not have technological infrastructure like electricity or paved roads, Bayocean hosted a water system, a telephone system and a diesel-driven power plant.<br><br>
 
-		<b>Demise</b><br><br>
-
 		Only a few decades later however, Bayocean had become a ghost town, having had many of its attractions destroyed by "man-induced" coastal erosion. The town's unforeseen destruction is believed by many to have been caused by the residents themselves...<br><br>
 
-		Despite having paved roads, Bayocean was not connected to the rest of the country until the 1920s. Most residents and tourists arrived to the town via T. B. Potter's steamship, the S.S. Bayocean, in a three-day trip from Portland.<br><br>
+		<b>Demise</b><br><br>
+		<button id="read-more-btn" onclick="revealText()">Continue Reading about Bayocean</button><span id="more-text">
+
+				Despite having paved roads, Bayocean was not connected to the rest of the country until the 1920s. Most residents and tourists arrived to the town via T. B. Potter's steamship, the S.S. Bayocean, in a three-day trip from Portland.<br><br>
 
 		The final leg of the journey, entering into the unprotected mouth of Tillamook Bay, could provide a rough and frightening experience to passengers. Eventually Bayocean's residents asked the Army Corps of Engineers for a protective jetty to reduce the waves. The Army Corps of Engineers studied the location and suggested that two jetties be built, one on each side of the bay's mouth, at an estimated cost of $2.2 million. Half of that amount was required to come from local residents. With the multimillion-dollar price considered unaffordable, Bayocean's residents proposed and eventually had a single jetty constructed (originally built 1914-1917, extended 1931-1933). The price was a little over $800,000 with Bayocean's citizens paying half. Although the new single jetty made for a much smoother journey into the bay, the one-sided change to the coastline began a process of erosion to Bayocean's beaches, slowly narrowing them before overtaking them completely.<br><br>
 
@@ -1554,14 +1565,16 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 		Ironically, the addition of a second jetty built in the 1970s, sand began to re-accumulate on the spit.<br><br>
 		
 		<b>Today</b><br><br>
-
+		
 		The site is now the location of Bayocean Peninsula County Park and virtually all traces of the town are gone. All that remains of Bayocean is a <a href="https://www.trailmeister.com/wp-content/uploads/2014/01/bayocean3.jpg" target="_blank" rel="noopener noreferrer">commemorative sign</a> at the south end of the park.<br><br>
 	
 		When I worked at Tillamook County Public Works (1994-2007) I was never able to find any evidence of remaining structures at Bayocean. However, my senior engineering technician was a teenager in the 1960's prior to starting work at the County. He started work with the County Surveyor's Office and recalls finding foundations of a few buildings at Bayocean and some old property survey pins.<br><br>
 
 		From the Tillamook County web site, I got a <a href="images-nw/map-bayocean-plat.jpg" target="_blank" rel="noopener noreferrer">screenshot</a> of Bayocean Spit showing the roads and tax lot maps from the early 1900's in relation to the outline of the spit today. Yellow highlight is outline of the approximate Bayocean limits from 1906. The blue circle is the recorded plat area of Bayocean.<br><br>
 	
-		<a href=https://www.google.com/maps/place/Bayocean+Peninsula+Park/@45.516335,-123.9803377,12.33z/data=!4m6!3m5!1s0x54eb2d8d5ef47115:0xa6def43f9492b19f!8m2!3d45.5196241!4d-123.9475698!16s%2Fg%2F1q5bn3jt4?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a></span>
+		<a href=https://www.google.com/maps/place/Bayocean+Peninsula+Park/@45.516335,-123.9803377,12.33z/data=!4m6!3m5!1s0x54eb2d8d5ef47115:0xa6def43f9492b19f!8m2!3d45.5196241!4d-123.9475698!16s%2Fg%2F1q5bn3jt4?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a></span></span>
+
+		
 	</div></td>
 </table></div>
 
@@ -3057,6 +3070,13 @@ Fin<br><br><br><br><br><br><br><br><br><br>
 
 <script>
 	document.querySelectorAll('.single-url-img').forEach(link => {link.querySelector('img').src = link.href; });
+
+	function revealText() {
+      // 1. Show the hidden text
+      document.getElementById("more-text").style.display = "inline";
+      
+      // 2. Hide the button
+      document.getElementById("read-more-btn").style.display = "none"; }
 </script>
 
 </div></body></html>
