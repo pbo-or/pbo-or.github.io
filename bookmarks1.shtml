@@ -799,7 +799,8 @@ a:visited			{font-family: Tahoma; font-size: 10pt; text-decoration: none; color:
 		
 		<a href="jan24-storm2.shtml">Jan 2024 Storm</a> GitHub<br></td>
 	<td valign="top" width="50%">
-	<a href="index.html">Index Page</a> GitHub<br><br>
+	<a href="index.html">Index Page</a> GitHub<br>
+	<a href="test.html">Test Page</a> GitHub<br><br>
 
 	<a href="images-fern-canyon-travel/map-travel-iceland.jpg">Iceland Map</a><br>
 	<a href="images-fern-canyon-travel/map-travel-svalbard.jpg">Svalbard Map</a><br>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  .article-container {
+    max-width: 500px;
+    font-family: sans-serif;
+    line-height: 1.6;
+  }
+
+  /* Collapsed state: limits height and fades out the bottom */
+  .text-content {
+    max-height: 120px; 
+    overflow: hidden;
+    position: relative;
+    transition: max-height 0.4s ease;
+    
+    /* Fades the text itself to transparent at the bottom (works on any background!) */
+    -webkit-mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
+    mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
+  }
+
+  /* Expanded state: removes height limit and removes the fade */
+  .text-content.expanded {
+    max-height: 1000px; /* Set higher than your longest expected text */
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  .read-more-btn {
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+
+  .read-more-btn:hover {
+    background-color: #0052a3;
+  }
+</style>
+</head>
+<body>
+
+<div class="article-container">
+  <div class="text-content" id="fadeText">
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+    <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+    <p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris.</p>
+  </div>
+  
+  <button class="read-more-btn" id="readMoreBtn">Continue Reading</button>
+</div>
+
+<script>
+  const btn = document.getElementById('readMoreBtn');
+  const text = document.getElementById('fadeText');
+
+  btn.addEventListener('click', () => {
+    text.classList.add('expanded'); // Reveals the rest of the text
+    btn.style.display = 'none';     // Makes the button disappear
+  });
+</script>
+
+</body>
+</html>
