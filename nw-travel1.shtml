@@ -197,7 +197,7 @@ html				{scroll-behavior: smooth; }
 
 	Click on a photo to go to a larger online version of the same photo. To close the photo and return to this page in Edge and Firefox, click the browser navigation Back Arrow or <span style="background-color: #000000; padding: 1px 6px 2px 4px; border-radius: 6px; color: #ffffff;">Cntl</span>+<span style="background-color: #000000; padding: 1px 5px 2px 5px; border-radius: 6px; color: #ffffff;">W</span>.<br><br>
 
-	This web page uses HTML CSS coding. I have not yet figured out to make it user friendly to all Smartphones and some tablet browsers. So it is best viewed with a laptop or PC screen with a mainstream browser.
+	This web page uses HTML CSS coding. I have not yet figured out to make it user-friendly to all Smartphones and some tablet browsers. So it is best viewed with a laptop or PC screen with a mainstream browser. Using your default browser on your phone or tablet might show some unexpected results.
 </div><br>
 
 <p style="text-align: center">Supplemental information:</p>
@@ -571,7 +571,7 @@ aka Portland International Rose Test Garden</p>
 	
 		<a href="https://www.google.com/maps/place/Voodoo+Doughnut/@45.5316106,-122.699692,13.5z/data=!4m6!3m5!1s0x5495a0ba93c48b87:0x65e3f357bbd909ab!8m2!3d45.5244637!4d-122.6504645!16s%2Fg%2F1tfc69yj?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a> (Eastside Portland store)<br><br>
 
-		The closest competition to Voodoo is <a href="https://order.toasttab.com/online/blue-star-sw-jefferson-1701-sw-jefferson-st" target="_blank" rel="noopener noreferrer">Blue Star Donuts and Coffee</a>. Their flagship store is downtown just off the Max line near the Portland Timbers Soccer stadium (<a href="https://www.google.com/maps/place/Blue+Star+Donuts/@45.5201484,-122.7132089,13.25z/data=!4m6!3m5!1s0x54950a03190165b7:0x59e22bc4ca0bce31!8m2!3d45.5180645!4d-122.6915137!16s%2Fg%2F1hhgyld_f?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a>). <img border="0" src="images-nw/symbol-max.svg" class="static-nav-icon"></td>
+		The closest competition to Voodoo is <a href="https://order.toasttab.com/online/blue-star-sw-jefferson-1701-sw-jefferson-st" target="_blank" rel="noopener noreferrer">Blue Star Donuts and Coffee</a>. Their flagship store is downtown just off the Max line near the Portland Timbers Soccer stadium (Blue Sar Donuts <a href="https://www.google.com/maps/place/Blue+Star+Donuts/@45.5201484,-122.7132089,13.25z/data=!4m6!3m5!1s0x54950a03190165b7:0x59e22bc4ca0bce31!8m2!3d45.5180645!4d-122.6915137!16s%2Fg%2F1hhgyld_f?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a>). <img border="0" src="images-nw/symbol-max.svg" class="static-nav-icon"></td>
 	<td valign="top" width="50%">
 	<a href="https://d1ralsognjng37.cloudfront.net/d5191a1c-53ad-476d-9552-9fb0a4f89c66.jpeg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 </table></div>
@@ -958,7 +958,8 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 </table></div>
 
 
-<div id="site-table"><p class="site-header-txt">Evergreen Aviation and Space Museum<br></p>
+<div id="site-table"><p class="site-header-txt">Evergreen Aviation and Space Museum<br>
+<span style="font-weight: normal; font-family: Tahoma; font-size: 10pt; ">(recently renamed to the North American Aerospace Museum)</span></p>
 <table width="100%"><td valign="top" width="50%">
 		Area <span class="f2">B</span> - McMinnville. 28 miles southeast of Beaverton <img border="0" src="images-nw/symbol-coffee.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-books.svg" class="static-nav-icon"><br><br>
 
@@ -1115,7 +1116,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 	<td valign="top" width="50%">
 	<a href="https://a.travel-assets.com/findyours-php/viewfinder/images/res40/483000/483209-astoria-column.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	If it weren't for the nice neighborhood we are in now, Astoria would be a serious #2 under consideration for retirement. This <a href="https://www.nps.gov/places/youngs-river-falls.htm" target="_blank" rel="noopener noreferrer">article</a> does a decent job outlining pros and cons of Astoria for retirement.<br><br>
+	If it weren't for the nice neighborhood we are in now, Astoria would be a serious #2 under consideration for retirement.<br><br>
 	
 	<a href="https://www.google.com/maps/place/Astoria,+OR+97103/@46.1431822,-124.2080408,9.21z/data=!4m6!3m5!1s0x54937b440995fb8b:0xf7dd72f1a11b8abf!8m2!3d46.1878841!4d-123.8312534!16zL20vMHRzcw?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
 
@@ -1288,9 +1289,9 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 	The old military post housing is now a public residential area, but in a drive-thru you can see the outlines of the former officer housing and parade ground.<br><br>
 
-	In 1906 the <a href="https://www.oregonhistoryproject.org/media/uploads/Wreck-of-Peter-Iredale-1906-FSDM.jpg">Peter Iredale</a> ran aground at the beach. No loss of life, but the ship was abandoned as a loss. For over a century sands have shifted with the tides and storms. Recently in October 2023, much of the ship's steel hull was exposed. In looking at this <a href="https://www.oregonlive.com/resizer/72Hx2eove1cQ3yzr0maEI5YTTc4=/800x0/smart/cloudfront-us-east-1.images.arcpublishing.com/advancelocal/5IBRDQ5JURHOZCSSUYXZ274MXU.JPG" target="_blank" rel="noopener noreferrer">photo</a>, consider that in the 1970's I remember visiting the site to only see only a foot of the top of the bow of the ship exposed in the sand. Gives a flavor for how much the beach shifts around over time.<br><br>
+	In 1906 the <a href="https://www.oregonhistoryproject.org/media/uploads/Wreck-of-Peter-Iredale-1906-FSDM.jpg" target="_blank" rel="noopener noreferrer">Peter Iredale</a> ran aground at the beach. No loss of life, but the ship was abandoned as a loss. For over a century sands have shifted with the tides and storms. Recently in October 2023, much of the ship's steel hull was exposed. In looking at this <a href="https://www.oregonlive.com/resizer/72Hx2eove1cQ3yzr0maEI5YTTc4=/800x0/smart/cloudfront-us-east-1.images.arcpublishing.com/advancelocal/5IBRDQ5JURHOZCSSUYXZ274MXU.JPG" target="_blank" rel="noopener noreferrer">photo</a>, consider that in the 1970's I remember visiting the site to only see only a foot of the top of the bow of the ship exposed in the sand. Gives a flavor for how much the beach shifts around over time.<br><br>
 
-	<a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/db/ee/48/from-the-viewpoint.jpg?w=900&h=500&s=1" target="_blank" rel="noopener noreferrer">View</a> from the southside jetty at the exit of the Columbia River (looking to the south). Very small to see this distance, but somewhere down the visible sand beach is the wreck of the Peter Iredale.<br><br>
+	<a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/db/ee/48/from-the-viewpoint.jpg?w=900&h=500&s=1" target="_blank" rel="noopener noreferrer">View</a> from the southside jetty at the exit of the Columbia River (looking to the south). Very small to see this distance, but somewhere south down the visible sand beach about 4 miles is the wreck of the Peter Iredale.<br><br>
 
 	<a href="https://www.google.com/maps/place/Fort+Stevens+State+Park/@46.1893233,-124.019104,12.04z/data=!4m6!3m5!1s0x549365e7b416899f:0xe6d2b271686f4771!8m2!3d46.1993713!4d-123.9790652!16s/g/1n3dw4ynx?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
 </table></div>
