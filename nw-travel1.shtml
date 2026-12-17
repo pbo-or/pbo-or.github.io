@@ -186,7 +186,7 @@ html				{scroll-behavior: smooth; }
 		</blockqoute></blockquote></blockquote></blockquote>
 		
 	<blockquote>
-		&nbsp;<img src="images-general/down-arrow.svg" class="static-icon" /><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">The link before this arrow is a dropdown box. Click on the link to expand the box.</span><br>
+		&nbsp;<img src="images-general/down-arrow.svg" class="static-icon" /><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">The <span style="background-color: #FFFF00; color: blue"><b>link</b></span> before this arrow is a dropdown box. Click on the link to expand the box.</span><br>
 	</blockquote>
 	
 	Refresh browser to collapse dropdown box(es). If the dropdown box has a lot of text, collapsing the box may cause the page to shift and you may need to scroll to recover your original location.<br><br>
@@ -1997,9 +1997,11 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 			<li>Parking at all 3 sites below is covered by the NPS Pass</li>
 			<li><b>Mount St. Helens Visitor Center</b> located about 3 miles off Interstate-5 has a $5pp admission (operated by Washington State Parks). It is about 30 miles west of the main volcanic site. </li>
 			<li><b>Johnston Ridge Observatory</b> is about 52 miles East of I-5 on the Spirit Lake Hwy. Observatory admission is covered by the NPS Pass. This is the <u>most popular and used</u> center for visiting the volcano area. It is about 6 miles north of and looks right into the main volcanic site.</li>
-			<li>The <b>Windy Ridge Interpretive Center</b> (and <a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0d/4c/35/35/the-volcano-and-lake.jpg?w=1200&h=1200&s=1" target="_blank" rel="noopener noreferrer">Viewpoint</a>) is accessed from another highway north of the Spirit Lake Hwy. Since there is no visitor center at this location, there is no admission charge. This site is slightly closer to the volcano main site than Johnston Ridge but with no facilities. This site is near <span style="background-color: #FFFF00"><a href="JavaScript:doExpand(SpiritLakeBox)">Spirit Lake</a></span> <img src="images-general/down-arrow.svg" class="static-icon" />.
+			<li>The <b>Windy Ridge Interpretive Center</b> (and <a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0d/4c/35/35/the-volcano-and-lake.jpg?w=1200&h=1200&s=1" target="_blank" rel="noopener noreferrer">Viewpoint</a>) is accessed from another highway north of the Spirit Lake Hwy. Since there is no visitor center at this location, there is no admission charge. This site is slightly closer to the volcano main site than Johnston Ridge but with no facilities. This site is near
+				
+			<span style="background-color: #FFFF00"><a href="JavaScript:doExpand(SpiritLakeBox)">Spirit Lake</a></span> <img src="images-general/down-arrow.svg" class="static-icon" />.
 			<div id="SpiritLakeBox" style="display: none; background-color: rgb(248, 248, 186)"; >
-			It took some searching, but I finally found the below photo. My parents used to like visiting Spirit Lake on the immediate north side of Mount St. Helens for fishing, camping and relaxation. I personally do not remember it. However, the below photo was taken in 1965. The 3 kids in the middle of the photo are: my sister (age 3), myself (age 4) and my brother (age 10). It was taken on the south side of lake looking north with Mount St. Helens behind the photographer (one of my parents). The original lake was at an elevation of 3,406 feet.<br><br>
+			It took some searching, but I finally found the below photo. My parents used to like visiting Spirit Lake on the immediate north side of Mount St. Helens for fishing, camping and relaxation. I personally do not remember it. However, the below photo was taken in 1965. The 3 kids in the middle of the photo are: me (age 4), my sister (age 3) and my brother (age 10). It was taken on the south side of lake looking north with Mount St. Helens behind the photographer (one of my parents). The original lake was at an elevation of 3,406 feet.<br><br>
 
 			<a href="images-nw/photo-spirit-lake-1965.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
