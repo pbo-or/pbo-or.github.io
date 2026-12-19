@@ -175,8 +175,8 @@ html				{scroll-behavior: smooth; }
 
 	<blockquote>
 		<img border="0" src="images-nw/symbol-tix.svg" class="static-nav-icon"><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">Various parks charge a parking or entrance fee. But we now have 2 park passes:</span>
-		<ul><ul>
-			<li>America The Beautiful Pass for National Parks Service (NPS) and Federal Recreational Lands. Got it as part of a senior citizen life time pass. Already recouped half of the Pass cost during a recent road trip that included Crater Lake.</li>
+		<ul><ul style="list-style-type: disc">
+			<li>America The Beautiful Pass for National Parks Service (NPS) and Federal Recreational Lands. Got it as part of a senior citizen lifetime pass. Already recouped half of the Pass cost during a recent road trip that included Crater Lake.</li>
 			<li>Recently acquired a 10 year free parking pass for Oregon State Parks as part of a program offered to vets with disabilities.<br></li>
 		</ul></ul>
 	</blockquote>
