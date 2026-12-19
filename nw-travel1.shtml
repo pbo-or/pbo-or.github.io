@@ -39,7 +39,7 @@ td				{margin-left: auto; margin-right: auto; font-size: 10pt; border: 0px solid
 
 #RoseFestivalBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 400px; height: auto; }
 
-#NPSLogoBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 465px; height: auto; }
+#NPSLogoBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 465px; height: auto; }
 
 #ORStateParkLogoBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 9px 9px 9px 9px; width: 122px; height: auto; }
 
