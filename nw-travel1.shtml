@@ -53,7 +53,7 @@ td				{margin-left: auto; margin-right: auto; font-size: 10pt; border: 0px solid
 
 #FernCanyonBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 10px; width: 940px; height: auto; }
 
-#SpiritLakeBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 390px; height: auto; }
+#SpiritLakeBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437px; height: auto; }
 
 #LasherBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437x; height: auto; }
 
@@ -206,7 +206,7 @@ html				{scroll-behavior: smooth; }
 	
 	Most images on this page are uploaded directly from the Internet. If you have a less than 100% full speed Internet connection, you might see a placemark reading, "<b>XXXXXX Placemark</b>" instead of a photo. This can occur if you are trying to view the page on your phone. If you click Refresh, the missing photo should complete loading and appear. If the photo does not appear on this page, just click the <span style="color: blue; font-weight: bold;">XXXXXX Placemark</span> link and you can view the full sized photo.<br><br>
 
-	Click on a photo to go to a larger online version of the same photo. To close the photo and return to this page in Edge and Firefox, enter <span style="background-color: #000000; padding: 1px 6px 2px 4px; border-radius: 6px; color: #ffffff;">Cntl</span>+<span style="background-color: #000000; padding: 1px 5px 2px 5px; border-radius: 6px; color: #ffffff;">W</span> to close the browser tab for the photo <b>or</b> (on a Smartphone or tablet) click the browser navigation Back Arrow.<br><br>
+	Click on a photo to go to a larger online version of the same photo. To close the photo and return to this page in Edge and Firefox on a laptop or PC, enter <span style="background-color: #000000; padding: 1px 6px 2px 4px; border-radius: 6px; color: #ffffff;">Cntl</span>+<span style="background-color: #000000; padding: 1px 5px 2px 5px; border-radius: 6px; color: #ffffff;">W</span> or close the browser tab for the photo <b>OR</b> (on a Smartphone or tablet) click the browser navigation Back Arrow.<br><br>
 
 	This web page uses HTML & CSS coding. I have not yet figured out to make it user-friendly to all Smartphones and some tablet browsers. So it is best viewed with a laptop or PC screen with a mainstream browser. Using your default browser on your phone or tablet might show some unexpected results.
 </div><br>
@@ -359,7 +359,6 @@ aka Portland International Rose Test Garden</p>
 		The Rose Garden has been in existence for over 100 years. The Garden is best viewed when most roses are in bloom early June each year when 
 
 		<span style="background-color: #FFFF00"><a href="JavaScript:doExpand(RoseFestivalBox)">Rose Festival</a></span> <img src="images-general/down-arrow.svg" class="static-icon" />
-	
 		is happening in downtown Portland.<br>
 		<div id="RoseFestivalBox" style="display: none; background-color: rgb(248, 248, 186)""; >
 			<span style="text-align: left">The Rose Festival is an annual event in downtown Portland in late May and early June with various activities including:
@@ -425,7 +424,7 @@ aka Portland International Rose Test Garden</p>
 		Admission Adult $18 pp<br>
 		Senior $16 pp<br><br>
 
-		During busy seasons and holidays, <span class="timed-use-txt">timed use</span> entry tickets are required (online purchase) and recommended for other periods. <a href="https://wheatlesswanderlust.com/wp-content/uploads/2024/07/Pittock-Mansion-Portland-1024x683.jpg" target="_blank" rel="noopener noreferrer">Roaming outdoor grounds</a> and viewpoints are free.</td>
+		During busy seasons and holidays, <span class="timed-use-txt">timed use</span> entry tickets are required (online purchase) and recommended for other periods. Roaming the <a href="https://wheatlesswanderlust.com/wp-content/uploads/2024/07/Pittock-Mansion-Portland-1024x683.jpg" target="_blank" rel="noopener noreferrer">outdoor grounds</a> and viewpoints are free.</td>
 	<td valign="top" width="50%">
 	<a href="https://images.squarespace-cdn.com/content/v1/5665d770df40f3d958f69fd2/1594100853191-X29ULE3EDQCHB2N2CDFG/1+-+mansionSummer_June2019_cityGardens.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
@@ -952,7 +951,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 		<a href="https://www.powells.com/locations/powells-books-at-cedar-hills-crossing" target="_blank" rel="noopener noreferrer">powells.com/locations/powells-books-at-cedar-hills-crossing</a><br><br>
 
-		The Beaverton satellite store of the Portland main store. Still a very big selection.<br><br>
+		The Beaverton satellite store of the Portland main store. Still a very big selection. Depending on the section of the store, I would judge the Beaverton store about 1/3rd to 1/10th the size of the Portland store.<br><br>
 
 		<a href="https://images.contentstack.io/v3/assets/bltb207d0665725d072/bltbea4d489d35b270a/67c242d3938bf5bea7f9cef0/cedar_hills_1440x720.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 	<td valign="top" width="50%">
@@ -1153,7 +1152,7 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 	<span style="background-color: #FFFF00"><a href="JavaScript:doExpand(USSMissouriBox)">USS Missouri</a></span> <img src="images-general/down-arrow.svg" class="static-icon" />.<br>
 		<div id="USSMissouriBox" style="display: none; background-color: rgb(248, 248, 186)""; >
 			<span style="text-align: left">In 1998, the USS Missouri (BB-63) was taking its final voyage (pulled by tugs) to Hawaii for permanent display. After departing Bremerton, WA it made a stop in Astoria docking at the pier that cruise ships now use. I remember so desperately wanting to see the ship. The boys and I drove up to Astoria to see a line a half mile long to get on the ship. With boys aged 3 and 7, I knew there was no way I could wait in line for hours. I ended up only getting photos from a distance including from high ground above the ship.<br>
-			<a href="images-nw/photo-1998-USS-missouri-in-astoria.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></span>
+			<a href="images-nw/photo-1998-USS-missouri-in-astoria.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br></span>
 		</div><br></td>
 </table></div>
 
@@ -2019,21 +2018,17 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 		<p style="text-align: center"><b>May 1980</b><br>
 		<a href="https://www.oregonlive.com/projects/mount-st-helens/media/helens_page06_09.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p>
 		
-		A nice day trip from Beaverton. Winter 2026-27 there have been various road closures due to weather and landslides so verifying a desired route is open is a wise thing to do.<br><br>
-
-		The highway drive to the Johnston Ridge Observatory is an achievement in civil engineering and recovery after the volcano blew in 1980.<br><br>
-
-		<a href="https://www.google.com/maps/place/Mt+St+Helens/@45.9436602,-123.016516,9.46z/data=!4m6!3m5!1s0x54969956568a2691:0x69ddb4f4b6cf94c7!8m2!3d46.1914006!4d-122.1955508!16zL20vMDk0eHo?entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
-
+		When and after Mount St. Helens erupted, the Northwest was the <a href="https://images.axios.com/p5DGUyHI81cr-sQw37GekN-OhC8=/0x0:1440x1080/1920x1440/2025/05/15/1747342567752.jpg" target="_blank" rel="noopener noreferrer">center of attention</a> for a while. It was jaw dropping to be able to walk out in to your front yard to see a <a href="https://i.pinimg.com/736x/39/56/b1/3956b18354032412b9ed686c029455d9.jpg" target="_blank" rel="noopener noreferrer">volcano in action</a> some 50 miles <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgZvU71-1f60BLJpL62uYXiu6scb4LPNUGBukKHiQKBFvNIkDc0_fhD6zk&s=10" target="_blank" rel="noopener noreferrer">away</a>.<br><br>
+		
 		There are 3 different visitor sites:
 		<ul>
 			<li>Parking at all 3 sites below is covered by the NPS Pass</li>
 			<li><b>Mount St. Helens Visitor Center</b> located about 3 miles off Interstate-5 has a $5pp admission (operated by Washington State Parks). It is about 30 miles west of the main volcanic site. </li>
-			<li><b>Johnston Ridge Observatory</b> is about 52 miles East of I-5 on the Spirit Lake Hwy. Observatory admission is covered by the NPS Pass. This is the <u>most popular and used</u> center for visiting the volcano area. It is about 6 miles north of and looks right into the main volcanic site.</li>
-			<li>The <b>Windy Ridge Interpretive Center</b> (and <a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0d/4c/35/35/the-volcano-and-lake.jpg?w=1200&h=1200&s=1" target="_blank" rel="noopener noreferrer">Viewpoint</a>) is accessed from another highway north of the Spirit Lake Hwy. Since there is no visitor center at this location, there is no admission charge. This site is slightly closer to the volcano main site than Johnston Ridge but with no facilities. This site is near
-				
-			<span style="background-color: #FFFF00"><a href="JavaScript:doExpand(SpiritLakeBox)">Spirit Lake</a></span> <img src="images-general/down-arrow.svg" class="static-icon" />.
-			<div id="SpiritLakeBox" style="display: none; background-color: rgb(248, 248, 186)"; >
+			<li><b>Johnston Ridge Observatory</b> is about 52 miles East of I-5 on the Spirit Lake Hwy. Observatory admission is covered by the NPS Pass. This is the <u>most popular and visited</u> center for seeing the volcano area. It is about 6 miles north of and looks right into the volcano cone.</li>
+			<li>The <b>Windy Ridge Interpretive Center</b> (and <a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0d/4c/35/35/the-volcano-and-lake.jpg?w=1200&h=1200&s=1" target="_blank" rel="noopener noreferrer">Viewpoint</a>) is accessed from another highway north of the Spirit Lake Hwy. Since there is no visitor center at this location, there is no admission charge. This site is slightly closer to the volcano main site than Johnston Ridge but with no facilities. This site is near				
+			<span style="background-color: #FFFF00"><a href="JavaScript:doExpand(SpiritLakeBox)">Spirit Lake</a></span> <img src="images-general/down-arrow.svg" class="static-icon" />.</li>
+		</ul>	
+		<div id="SpiritLakeBox" style="display: none; background-color: rgb(248, 248, 186)"; >
 			It took some searching, but I finally found the below photo. My parents used to like visiting Spirit Lake on the immediate north side of Mount St. Helens for fishing, camping and relaxation. I personally do not remember it. However, the below photo was taken in 1965. The 3 kids in the middle of the photo are: me (age 4), my sister (age 3) and my brother (age 10). It was taken on the south side of lake looking north with Mount St. Helens behind the photographer (one of my parents). The original lake was at an elevation of 3,406 feet.<br><br>
 
 			<a href="images-nw/photo-spirit-lake-1965.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
@@ -2041,16 +2036,21 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 			When Mount St. Helens erupted, a massive debris avalanche/landslide <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAz38TnxtcTUkXK03vm3ZLCiEsK8V8CitS8qflWHqHKy-4YYRPV0jitG8&s=10" target="_blank" rel="noopener noreferrer">filled the lake</a> raising the lakebed by roughly 200+ feet.<br><br>
 			
 			Over the last 45 years since the eruption, the lake's original configuration has signficantly changed. Using the Google Maps link above, you can zoom into the current Spirit Lake on the north side of Mount St. Helens.
-		</div></li>
-		</ul></td>
+		</div></td>
 	<td valign="top" width="49%">
 	<p style="text-align: center">View from <b>Johnston Ridge Observatory</b><br><a href="https://bloximages.chicago2.vip.townnews.com/tdn.com/content/tncms/assets/v3/editorial/5/c0/5c0fcc38-c480-11ee-86a9-f72a193f3c11/623e4daadd9da.image.jpg?resize=1200%2C800" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p>
+
+	A nice day trip from Beaverton. Winter 2026-27 there have been various road closures due to weather and landslides so verifying a desired route is open is a wise thing to do.<br><br>
+
+	The highway drive to the Johnston Ridge Observatory is an achievement in civil engineering and recovery after the volcano blew in 1980.<br><br>
+
+	<a href="https://www.google.com/maps/place/Mt+St+Helens/@45.9436602,-123.016516,9.46z/data=!4m6!3m5!1s0x54969956568a2691:0x69ddb4f4b6cf94c7!8m2!3d46.1914006!4d-122.1955508!16zL20vMDk0eHo?entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
 
 	<b>Short story</b>: Mount St. Helens blew in May 1980. For summer break following my Academy plebe year (a month later), I flew into Seattle and took a bus down to Portland. During the ride south on the Interstate, I remember looking out the tinted bus windows not thinking anything unusual. When we stopped at a mid-point for a rest break, I stepped off the bus to find everything was covered in a light layer of volcanic gray ash from a month earlier. The stop was about 35 miles west of the volcano site. Seemed surreal (and unexpected).<br><br>
 
 	I still have a bottle of that ash saved somewhere in the house (that my mother mailed to me at the Academy). Very fine gritty material.<br><br>
 
-	<span style="background-color: #FFFF00"><a href="JavaScript:doExpand(LasherBox)">Another mini-story</a></span> <img src="images-general/down-arrow.svg" class="static-icon" />.
+	<span style="background-color: #FFFF00"><a href="JavaScript:doExpand(LasherBox)">Another mini-story</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /><br><br>
 	<div id="LasherBox" style="display: none; background-color: rgb(248, 248, 186)"; >
 		Richard Lasher was an amatuer photographer who worked at Boeing in Seattle. Sometime before the actual eruption (probably days prior) he took this <a href="https://upload.wikimedia.org/wikipedia/commons/9/91/MSH80_bulge_on_north_side_04-27-80.jpg" target="_blank" rel="noopener noreferrer">photo</a>. On the morning of the eruption (May 18, 1980), after waking up late, he was on his way up the mountain for more photos. He was planning on driving as far as possible then taking his Yamaha motorcycle even closer to the mountain. Then the mountain erupted at 8:32am. From a story written later, "Lasher skid to a halt as the gigantic ash cloud barreled towards him, jumping out of his Pinto to take the <a href="https://substackcdn.com/image/fetch/$s_!sY1R!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd1abc90a-83e5-4c56-b369-9a128d564912_1586x2022.jpeg" target="_blank" rel="noopener noreferrer">now-infamous photo</a>. Normally, it's a Cardinal sin for a photographer's vehicle (or camera bag) to appear in the frame. But not this time. It was too late for Lasher to turn around his car, so he jumped on his Yamaha and fled the plume of ash. By the time he unhooked his dirt bike his Pinto was on fire."<br><br>
 	
@@ -2315,13 +2315,13 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 	<td valign="top" width="50%">
 	<a href="https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/33950154.jpg?k=dcb2cd31465483242f19ef07645da791ba513935904b544384fcf1bb9019e677&o=&isSkia=true" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
+	Impressive building inside and out. No charge to wonder around the main inside lobby (on <a href="https://images.squarespace-cdn.com/content/v1/61eb640f60360a71b6ced4e7/f895191d-d261-4af1-b669-05c2fa390cce/IMG_9835.jpg" target="_blank" rel="noopener noreferrer">2 floors</a>) and outside.<br><br>
+	
 	Every time I visit Timberline, I always found the entry road from the State Highway up to the lodge to be impressive with huge light colored <a href="https://www.wta.org/site_images/trip-reports/2024/tripreport-image-2024-07-20.200240318461/@@images/image-1400-782716f188e1aab5d1e35555a06f7c3e.jpeg" target="_blank" rel="noopener noreferrer">boulders</a> along the roadway and mountain creeks off in the distance. It is like you are getting clues that you are approaching a different kind of place.<br><br>
 
 	Built in late 1930's at end of the Great Depression as part of the Works Progress Administration under President Roosevelt:<br><br>
 
 	<a href="https://katu.com/resources/media2/16x9/full/1174/center/80/f2a71c05-5855-49a2-abef-3379b2c58126-large16x9_FDRDedicatingTimberlineLodge1937.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
-	
-	Impressive building inside and out. No charge to wonder around the main inside lobby (on <a href="https://images.squarespace-cdn.com/content/v1/61eb640f60360a71b6ced4e7/f895191d-d261-4af1-b669-05c2fa390cce/IMG_9835.jpg" target="_blank" rel="noopener noreferrer">2 floors</a>) and outside.<br><br>
 
 	Given the 90 year old age of this wooden and stone building, it has seen some <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhykoRDDwL_MWjNb0ZTDS2dboR9VSGHHM98XHY1NOtpoNOouZ6CTbtuHqJwMEkVj0GjesrgXIYRPOkfDt2A8N6xUE_Je_vLqVfgP3Y1o733JxvI4FyGLhAe80oWquhWG9jXvyPU6tZFYAi/s1600/snow-entry.jpg" target="_blank" rel="noopener noreferrer">hard winters</a>. I suspect at some point it will succumb to inevitable fire. It is a <b>must see</b> site before it <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1ZYynklnjTph2yNQjGF31mYxRzjflQfxBWc-JXgkZA3TlAGdbuZE0_hs&s=10" target="_blank" rel="noopener noreferrer">disappears</a> into history.<br><br>
 
@@ -3101,10 +3101,12 @@ I mentioned this <a href="https://citybop.com/oregon/columbia-river-maritime-mus
 
 		<ul>
 			<li>Or just order online</li>
-		</ul></td>
+		</ul>
+	By chance I found an interesting <a href="https://madeinoregon.com/cdn/shop/files/3682dda20f5e99fc28dc9314b2873d77_400x@2x.jpg?v=1775512116" target="_blank" rel="noopener noreferrer">wine</a> here made from Marion Berries (grown mainly in Oregon). Nicely priced and not too bad. Good find.</td>
 	<td valign="top" width="50%">
 	<a href="https://madeinoregon.com/cdn/shop/files/washington_square_location_600x600@2x.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
-	By chance I found an interesting <a href="https://madeinoregon.com/cdn/shop/files/3682dda20f5e99fc28dc9314b2873d77_400x@2x.jpg?v=1775512116" target="_blank" rel="noopener noreferrer">wine</a> here made from Marion Berries (grown mainly in Oregon). Nicely priced and not too bad. Good find.</td>
+	There are a few other stores that sell Oregon, Washington and Portland products.
+	</td>
 </table></div><br>
 
 <p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(FernCanyonBox)">More details about <span style="color: green; font-weight: bold;">Fern Canyon</a></span></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
@@ -3143,7 +3145,7 @@ I mentioned this <a href="https://citybop.com/oregon/columbia-river-maritime-mus
 
 <a href="https://en.wikipedia.org/wiki/Cascadia_movement" target="_blank" rel="noopener noreferrer"><img border="0" src="images-nw/image-flag-cascadia.jpg" width="150" height="auto" style="border: 0px solid black; box-shadow: 8px 8px 12px #999"></a><br><br>
 
-Fin<br><br><br><br><br><br><br><br><br><br>
+Fin<br><br><br><br><br><br><br><br><br><br><br><br>
 
 <script>
 	document.querySelectorAll('.single-url-img').forEach(link => {link.querySelector('img').src = link.href; });
