@@ -37,19 +37,19 @@ td				{margin-left: auto; margin-right: auto; font-size: 10pt; border: 0px solid
 
 #TidesBox			{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 700px; height: auto; }
 
-#RoseFestivalBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 400px; height: auto; }
+#RoseFestivalBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437px; height: auto; }
 
 #NPSLogoBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 465px; height: auto; }
 
-#ORStateParkLogoBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 9px 9px 9px 9px; width: 122px; height: auto; }
-
-#WAStateParkLogoBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 150px; height: auto; }
+#USSMissouriBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437px; height: auto; }
 
 #BayoceanBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 885px; height: auto; }
 
 #WillametteBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 400px; height: auto; }
 
-#CeliloBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 400px; height: auto; }
+#SpruceGooseBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 9px 9px 9px 9px; width: 437px; height: auto; }
+
+#CeliloBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437px; height: auto; }
 
 #FernCanyonBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 10px; width: 940px; height: auto; }
 
@@ -115,7 +115,7 @@ html				{scroll-behavior: smooth; }
 <div id="Content">
 <p class="site-header-txt"><a href="https://pbo-or.github.io/nw-travel1.shtml"><span class="area-header-txt">Northwest Travel Sites</span></a></p> 
 
-<p style="text-align: center">Last update: December 19, 2026</p>
+<p style="text-align: center">Last update: December 20, 2026</p>
 
 <p style="text-align: center"><img border="0" src="images-nw/map-nw-general.jpg" width="608" height="auto" style="border: 0px solid black; box-shadow: 8px 8px 12px #999"></p><br>
 
@@ -182,25 +182,19 @@ html				{scroll-behavior: smooth; }
 	<blockquote>
 		<img border="0" src="images-nw/symbol-tix.svg" class="static-nav-icon"><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">Various parks charge a parking or entrance fee. But we now have 2 park passes:</span>
 		<ul><ul style="list-style-type: disc">
-			<li>America The Beautiful Pass for <span style="background-color: #FFFF00"><a href="JavaScript:doExpand(NPSLogoBox)">National Parks Service</a></span><img src="images-general/down-arrow.svg" class="static-icon" /> (NPS) and Federal Recreational Lands as part of a program offered to vets with disabilities. Got it as part of a senior citizen lifetime pass. Already recouped half of the Pass cost during a recent road trip that included Crater Lake.<br>
+			<li>America The Beautiful Pass for <span style="background-color: #FFFF00"><a href="JavaScript:doExpand(NPSLogoBox)">National Parks Service</a></span><img src="images-general/down-arrow.svg" class="static-icon" /> (NPS) and Federal Recreational Lands. Got it as part of a senior citizen lifetime pass. Already recouped half of the Pass cost during a recent road trip that included Crater Lake.<br>
 			<div id="NPSLogoBox" style="display: none; >
 				<span style="text-align: left"><img src="https://prod-ibis-green.s3.us-west-2.amazonaws.com/drupal9-production/public/styles/product_card/public/images/2024-12/Senior%20Lifetime_Front.png.webp?itok=4C8thWi5" style="width: 300px; height: auto;" >&nbsp;&nbsp;&nbsp;<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/US-NationalParkService-Logo.svg/1920px-US-NationalParkService-Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" style="width: 150px; height: auto;" ></span>
 			</div></li>
-			<li>Recently acquired a 10 year free parking pass for <span style="background-color: #FFFF00"><a href="JavaScript:doExpand(ORStateParkLogoBox)">Oregon State Parks</a></span><img src="images-general/down-arrow.svg" class="static-icon" /> as part of a program offered to vets with disabilities.<br>
-			<div id="ORStateParkLogoBox" style="display: none; >
-				<span style="text-align: left;><img src="https://www.fws.gov/sites/default/files/2023-02/Oregon%20State%20parks%20logo1.png" style="width: 120px; height: auto;" ></span>
-			</div></li>
+			<li>Recently acquired a 10 year free parking pass for <b>Oregon State Parks</b> as part of a program offered to vets with disabilities.</li>
 		</ul></ul>
 	</blockquote>
 
-		<blockqoute><blockquote><blockquote><blockquote>
-			Both passes apply to the entry vehicle and its occupants.<br><br>
+	<blockqoute><blockquote><blockquote><blockquote>
+		Both passes apply to the entry vehicle and its occupants.<br><br>
 
-			Not being Washington State residents, we don't qualify for any free benefits for those parks. Washington State does have a one day $10 Discover pass that can be purchased for entry and parking at all <span style="background-color: #FFFF00"><a href="JavaScript:doExpand(WAStateParkLogoBox)">Washington State Parks</a></span><img src="images-general/down-arrow.svg" class="static-icon" />.<br>
-			<div id="WAStateParkLogoBox" style="display: none; >
-				<span style="text-align: left"><img src="https://s3.us-east-1.amazonaws.com/files.galaxydigital.com/4572/agency/166100.jpg?20241026225057" style="width: 150px; height: auto;" ></span>
-			</div>			
-		</blockqoute></blockquote></blockquote></blockquote>
+		Not being Washington State residents, we don't qualify for any free benefits for those parks. Washington State does have a one day $10 Discover pass that can be purchased for entry and parking at all <b>Washington State Parks</b>.<br>
+	</blockqoute></blockquote></blockquote></blockquote>
 		
 	<blockquote>
 		&nbsp;<img src="images-general/down-arrow.svg" class="static-icon" /><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">The <span style="background-color: #FFFF00; color: blue"><b>link</b></span> before this arrow is a dropdown box. Click on the link to expand the box.</span><br>
@@ -286,23 +280,33 @@ html				{scroll-behavior: smooth; }
 
 <p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(StateParksBox)">Oregon and Washington State Parks</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
 <div id="StateParksBox" style="display: none">
-	<p style="text-align: center">Links to state parks in both Oregon and Washington. Many are mentioned below in the Site Boxes. Here I tried to create a custom map with sites, but it got too complex.<br><br> 
+<p style="text-align: left">Links to state parks in both Oregon and Washington. Many are mentioned below in the Site Boxes. Here I tried to create a custom map with sites, but it got too complex.<br><br> 
 
-	These are the best of web pages with lists and maps of the various state parks that I could find. Nothing trying to overwhelm you with information. Just providing resources to start a discussion<br><br>
+These are the best of web pages with lists and maps of the various state parks that I could find. Nothing trying to overwhelm you with information. Just providing resources to start a discussion.</p>
 
-	Oregon State Parks:<br>
+<table width="100%"><p style="text-align: center";><b>Oregon State Parks</b></p>
+			<td valign="top" width="9%" text-align="center"></td>
+		<td valign="top" width="19%" text-align="center"><img src="https://www.fws.gov/sites/default/files/2023-02/Oregon%20State%20parks%20logo1.png" style="width: 120px; height: auto;" ></td>
+	<td valign="top" width="72%"><br>
 	<a href="https://stateparks.oregon.gov/index.cfm?do=v.publications" target="_blank" rel="noopener noreferrer">Oregon State Parks Guide</a><br>
 	<a href="https://en.wikipedia.org/wiki/List_of_Oregon_state_parks" target="_blank" rel="noopener noreferrer">Wikipedia-List of Oregon state parks</a><br>
 	<a href="https://www.alltrails.com/us/oregon/state-parks" target="_blank" rel="noopener noreferrer">Best state parks in Oregon</a><br><br>
 
-	<a href="https://www.islands.com/2179159/oregon-state-parks-day-trip-from-downtown-portland/" target="_blank" rel="noopener noreferrer">8 Gorgeous Oregon State Parks Just A Day Trip Away From Downtown Portland</a><br>
-	(many of these are listed on this travel page)<br><br>
+	<a href="https://www.islands.com/2179159/oregon-state-parks-day-trip-from-downtown-portland/" target="_blank" rel="noopener noreferrer">8 Gorgeous Oregon State Parks Just A Day Trip Away From Downtown Portland</a> (many of these are listed on this travel page)<br><br></td>
+</table>
 
-	Washington State Parks:<br>
+<table width="100%"><p style="text-align: center";><b>Washington State Parks</b></p>
+			<td valign="top" width="7%" text-align="center"></td>
+		<td valign="top" width="20%"><span style="text-align: center";><img src="https://s3.us-east-1.amazonaws.com/files.galaxydigital.com/4572/agency/166100.jpg?20241026225057" style="width: 150px; height: auto;" ></span></td>
+	<td valign="top" width="75%"><br><br><br>
 	<a href="https://stateparks.com/washington_parks_and_recreation_destinations.html" target="_blank" rel="noopener noreferrer">Washington State Parks</a><br>
 	<a href="https://en.wikipedia.org/wiki/List_of_Washington_state_parks" target="_blank" rel="noopener noreferrer">Wikipedia-List of Washington state parks</a><br>
 	<a href="https://waparks.org/interactive-state-park-map/" target="_blank" rel="noopener noreferrer">State Parks of Washington</a><br>
-	<p style="text-align: center"><a href="images-nw/pdf-NW-fall-festivals.pdf" target="_blank" rel="noopener noreferrer">NW Fall Festivals</a></span> (PDF published Fall 2026)</p>
+	</td>
+</table>
+
+<!--<br>
+<p style="text-align: center"><a href="images-nw/pdf-NW-fall-festivals.pdf" target="_blank" rel="noopener noreferrer">NW Fall Festivals</a></span> (PDF published Fall 2026)</p>-->
 </div>
 
 
@@ -990,8 +994,13 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 		Recently renamed to "North American Aerospace Museum" (NAAM)<br><br>
 
-		Yes, that is the Howard Hughes Spruce Goose in the photo. Massive. I recall in early 1993 when the Spruce Goose was moved from Long Beach, CA to McMinnville in major sections (fuselage, wings, tail/rudder). The trip was over 1,000 miles over <a href="https://thatoregonlife.com/wp-content/uploads/2024/01/The-Spruce-Goose-making-its-way-to-its-new-home-in-Oregon-in-1992.-Photo-via-the-Evergreen-Aviation-And-Space-Museum-Facebook-page.jpg" target="_blank" rel="noopener noreferrer">roads</a> and on <a href="https://www.robertnovell.com/wp-content/uploads/2014/08/Oregon-City-Staging.jpg" target="_blank" rel="noopener noreferrer">barges</a>. Prior to the move the sections were shrink-wrapped. The sections were so big most power lines along the transport route had to be temporarily relocated. The entire 4.5 month voyage was subject of numerous news stories.<br><br>
-
+		Yes, that is the Howard Hughes Spruce Goose in the photo. Massive.
+		
+		<span style="background-color: #FFFF00"><a href="JavaScript:doExpand(SpruceGooseBox)">The Move</a></span> <img src="images-general/down-arrow.svg" class="static-icon" />.<br>
+		<div id="SpruceGooseBox" style="display: none; background-color: rgb(248, 248, 186)""; >
+			<span style="text-align: left">I recall in early 1993 when the Spruce Goose was moved from Long Beach, CA to McMinnville in major sections (fuselage, wings, tail/rudder). The trip was over 1,000 miles over <a href="https://thatoregonlife.com/wp-content/uploads/2024/01/The-Spruce-Goose-making-its-way-to-its-new-home-in-Oregon-in-1992.-Photo-via-the-Evergreen-Aviation-And-Space-Museum-Facebook-page.jpg" target="_blank" rel="noopener noreferrer">roads</a> and on <a href="https://www.robertnovell.com/wp-content/uploads/2014/08/Oregon-City-Staging.jpg" target="_blank" rel="noopener noreferrer">barges</a>. Prior to the move the sections were shrink-wrapped. The sections were so big most power lines along the transport route had to be temporarily relocated. The entire 4.5 month voyage was subject of numerous news stories.</span>
+		</div><br>		
+		
 		Visited the Evergreen Air and Space Museum with the boys after the Spruce Goose had arrived. They had a variety of aircraft at the time. Now they have 3 times the number of <a href="https://youngberghill.com/wp-content/uploads/2020/10/bigstock-Mcminnville-Oregon-Aug-268364620.jpg" target="_blank" rel="noopener noreferrer">aircraft</a> in 2 huge <a href="https://i0.wp.com/hobletsonthego.com/wp-content/uploads/2019/05/Evergreen-Air-Museum-61.jpg?fit=1280%2C1280&ssl=1" target="_blank" rel="noopener noreferrer">buildings</a>.<br><br>
 
 		A retired friend of mine (the former city engineer for Sherwood) is now a volunteer docent giving tours. His specialty area is the Spruce Goose. But, he knows plenty about the rest of the museum. He has offered to provide a guided tour to our guests (max of 3 persons at a time).<br><br>
@@ -1131,17 +1140,21 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 
 		I understand that some large cruise ships are starting to dock here for <a href="https://www.kreuzfahrt-praxis.de/images/staedte/astoria-oregon-1200/astoria-910-norwegian-sun-am-pier.jpg" target="_blank" rel="noopener noreferrer">short stops</a>. My guess is that a single large ship disgorging passengers for a day might overwhelm this small city of 10,000 population. Shall see how that works out. Probably the wrong time to visit Astoria during one of those big cruise ship stops.<br><br>
 	
-		This article puts a friendly spin on Astoria: <a href="https://www.beachconnection.net/news/seriously_quaint_town_international_us_travel080523.php" target="_blank" rel="noopener noreferrer">beachconnection.net</a><br><br>
-
-		In this <a href="https://themovegenie.com/oregon/livinginastoria" target="_blank" rel="noopener noreferrer">article</a>, Astoria is touted as one of the most beautiful towns to retire in the United States (in the top 10).</td>
+		This article puts a friendly spin on Astoria: <a href="https://www.beachconnection.net/news/seriously_quaint_town_international_us_travel080523.php" target="_blank" rel="noopener noreferrer">beachconnection.net</a><br><br></td>
 	<td valign="top" width="50%">
 	<a href="https://a.travel-assets.com/findyours-php/viewfinder/images/res40/483000/483209-astoria-column.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
+	In this <a href="https://themovegenie.com/oregon/livinginastoria" target="_blank" rel="noopener noreferrer">article</a>, Astoria is touted as one of the most beautiful towns to retire in the United States (in the top 10).<br><br>
+	
 	If it weren't for the nice neighborhood we are in now, Astoria would be a serious #2 under consideration for retirement.<br><br>
 	
 	<a href="https://www.google.com/maps/place/Astoria,+OR+97103/@46.1431822,-124.2080408,9.21z/data=!4m6!3m5!1s0x54937b440995fb8b:0xf7dd72f1a11b8abf!8m2!3d46.1878841!4d-123.8312534!16zL20vMHRzcw?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
 
-	In 1998, the USS Missouri (BB-63) was taking its final voyage (pulled by tugs) to Hawaii for permanent display. After departing Bremerton, WA it made a stop in Astoria docking at the pier that cruise ships now use. I remember so desperately wanting to see the ship. The boys and I drove up to Astoria to see a line a half mile long to get on the ship. With boys aged 3 and 7, I knew there was no way I could wait in line for hours. I ended up only getting <a href="images-nw/photo-1998-USS-missouri-in-astoria.jpg" target="_blank" rel="noopener noreferrer">photos</a> from a distance including from high ground above the ship.</td>
+	<span style="background-color: #FFFF00"><a href="JavaScript:doExpand(USSMissouriBox)">USS Missouri</a></span> <img src="images-general/down-arrow.svg" class="static-icon" />.<br>
+		<div id="USSMissouriBox" style="display: none; background-color: rgb(248, 248, 186)""; >
+			<span style="text-align: left">In 1998, the USS Missouri (BB-63) was taking its final voyage (pulled by tugs) to Hawaii for permanent display. After departing Bremerton, WA it made a stop in Astoria docking at the pier that cruise ships now use. I remember so desperately wanting to see the ship. The boys and I drove up to Astoria to see a line a half mile long to get on the ship. With boys aged 3 and 7, I knew there was no way I could wait in line for hours. I ended up only getting photos from a distance including from high ground above the ship.<br>
+			<a href="images-nw/photo-1998-USS-missouri-in-astoria.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></span>
+		</div><br></td>
 </table></div>
 
 
@@ -1254,10 +1267,10 @@ Many of the Portland and Beaverton sites shown on a single map: <a href="images-
 <table width="100%"><td valign="top" width="50%">
 		Right on the Columbia River in Astoria almost under the Astoria-Megler Bridge connecting Oregon to Washington. Nice <a href="https://static.spotapps.co/website_images/ab_websites/107700_website/about_us_pg_slide3.jpg" target="_blank" rel="noopener noreferrer">dining</a> nearby. Or try a more <a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/14/6d/82/74/img20180831115035-largejpg.jpg?w=1200&h=1200&s=1" target="_blank" rel="noopener noreferrer">casual</a> restaurant for local beer and food.<br><br>
 		
-		<a href="https://www.confettitravelcafe.com/wp-content/uploads/2026/07/IMG_126952-Medium.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
+		<a href="https://www.confettitravelcafe.com/wp-content/uploads/2026/07/IMG_126952-Medium.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
+	
+	<a href="https://cannerypierhotel.com/" target="_blank" rel="noopener noreferrer">cannerypierhotel.com</a></td>
 	<td valign="top" width="50%">
-	<a href="https://cannerypierhotel.com/" target="_blank" rel="noopener noreferrer">cannerypierhotel.com</a><br><br>
-
 	We have stayed here a couple of times during Winter coastal storms. Surprising how easy it is to fall asleep to the heavy rain and wind. An interesting experience watching a distant tanker or container ship in the dark with its navigation lights on rumbling up the river <a href="https://beautifuloregon.com/wp-content/uploads/2023/05/astoria-megler-bridge-columbia-river-oregon-coast-landscape-photography-427-239-445-1200x800.jpg" target="_blank" rel="noopener noreferrer">under the bridge</a>.<br><br>
 	
 	We have liked the gratis continental breakfast buffet in the <a href="https://images.trvl-media.com/lodging/10000000/9670000/9669700/9669630/cf69f28a.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill" target="_blank" rel="noopener noreferrer">lobby</a>. Nice ocean view while reading the morning newspaper with coffee.<br><br>
@@ -1662,7 +1675,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 
 <div id="site-table"><p class="site-header-txt">Munson Creek Falls State Natural Site</p> 
-<table width="100%"><td valign="top" width="45%">
+<table width="100%"><td valign="top" width="50%">
 		Area <span class="f2">C</span> - south the Tillamook Air Station about 3 miles. Then about 1.5 miles east of Hwy 101 <img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"><br><br>
 
 		<a href="https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=175" target="_blank" rel="noopener noreferrer">stateparks.oregon.gov</a><br><br>
@@ -1673,11 +1686,9 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 		
 		<a href="https://wandering-through-time-and-place.com/wp-content/uploads/2017/12/top-of-munson-creek-falls.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-		<a href="https://www.iheartpacificnorthwest.com/wp-content/uploads/2023/03/Munson-Creek-Falls-March-2023-01.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
-	<td valign="top" width="55%">
-	<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTCfPeP5SHPORMYX8GZxoqo6Zpv-BAzlCHJbm0AkpxYVU0ugzZnwWKAiE&s=10" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
-
-	<a href="https://www.google.com/maps/place/Munson+Creek+Falls+State+Natural+Site/@45.362468,-123.7796847,15z/data=!3m1!4b1!4m6!3m5!1s0x54ead4217fbbd64b:0x1ae9a5807701766e!8m2!3d45.362469!4d-123.7693635!16s%2Fm%2F04q2xy_?hl=en&entry=ttu&g_ep=EgoyMDI1MDQxNi4xIKXMDSoJLDEwMjExNjQwSAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
+		<a href="https://www.google.com/maps/place/Munson+Creek+Falls+State+Natural+Site/@45.362468,-123.7796847,15z/data=!3m1!4b1!4m6!3m5!1s0x54ead4217fbbd64b:0x1ae9a5807701766e!8m2!3d45.362469!4d-123.7693635!16s%2Fm%2F04q2xy_?hl=en&entry=ttu&g_ep=EgoyMDI1MDQxNi4xIKXMDSoJLDEwMjExNjQwSAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a></td>
+	<td valign="top" width="50%">
+	<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTCfPeP5SHPORMYX8GZxoqo6Zpv-BAzlCHJbm0AkpxYVU0ugzZnwWKAiE&s=10" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 </table></div>
 
 
@@ -1702,7 +1713,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 	<a href="https://www.google.com/maps/place/Neskowin+Beach/@45.2725744,-124.0511511,8.46z/data=!4m6!3m5!1s0x54eae95e606a02ff:0x10537c3a5b171bf4!8m2!3d45.1007983!4d-123.9858473!16s%2Fg%2F1hhgjm20_?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
 
-	Between Neskowin and Lincoln City, an aggressive hiker can do an approximate 3.1 mile hike from a remote parking area to the <a href="https://images.squarespace-cdn.com/content/v1/6226f62738f4f73d2b353e79/2f42f798-9049-4999-a62b-e9dd64287e1a/DSC09329.jpg" target="_blank" rel="noopener noreferrer">Cascade Head Lower Viewpoint</a>. This scene looks to the south from Cascade Head. I call it aggressive for the 1200+ foot elevation gain in 3.1 miles.</td>
+	Between Neskowin and Lincoln City, an aggressive hiker can do an approximate 3.1 mile hike from a remote parking area to the <a href="https://images.squarespace-cdn.com/content/v1/6226f62738f4f73d2b353e79/2f42f798-9049-4999-a62b-e9dd64287e1a/DSC09329.jpg" target="_blank" rel="noopener noreferrer">Cascade Head Lower Viewpoint</a>. This scene looks to the south from Cascade Head. I would call it aggressive for the 1200+ foot elevation gain in 3.1 miles.</td>
 </table></div>
 
 
@@ -2041,7 +2052,7 @@ Former Tillamook Naval Air Station (aka Blimp Base)</p>
 
 	<span style="background-color: #FFFF00"><a href="JavaScript:doExpand(LasherBox)">Another mini-story</a></span> <img src="images-general/down-arrow.svg" class="static-icon" />.
 	<div id="LasherBox" style="display: none; background-color: rgb(248, 248, 186)"; >
-		Richard Lasher was an amatuer photographer who worked at Boeing in Seattle. Sometime before the actual eruption (probably days prior) he took this <a href="https://upload.wikimedia.org/wikipedia/commons/9/91/MSH80_bulge_on_north_side_04-27-80.jpg" target="_blank" rel="noopener noreferrer">photo</a>. On the morning of the eruption (May 18, 1980), after waking up late, he was on his way up the mountain for more photos. He was planning on driving as far as possible then taking his Yamaha motorcycle even closer to the mountain. Then the mountain erupted at 8:32am. From a story written later, "Lasher skid to a halt as the gigantic ash cloud barreled towards him, jumping out of his Pinto to take the <a href="https://substackcdn.com/image/fetch/$s_!sY1R!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd1abc90a-83e5-4c56-b369-9a128d564912_1586x2022.jpeg" target="_blank" rel="noopener noreferrer">now-infamous photo</a>. Normally, it’s a Cardinal sin for a photographer’s vehicle (or camera bag) to appear in the frame. But not this time. It was too late for Lasher to turn around his car, so he jumped on his Yamaha and fled the plume of ash. By the time he unhooked his dirt bike his Pinto was on fire."<br><br>
+		Richard Lasher was an amatuer photographer who worked at Boeing in Seattle. Sometime before the actual eruption (probably days prior) he took this <a href="https://upload.wikimedia.org/wikipedia/commons/9/91/MSH80_bulge_on_north_side_04-27-80.jpg" target="_blank" rel="noopener noreferrer">photo</a>. On the morning of the eruption (May 18, 1980), after waking up late, he was on his way up the mountain for more photos. He was planning on driving as far as possible then taking his Yamaha motorcycle even closer to the mountain. Then the mountain erupted at 8:32am. From a story written later, "Lasher skid to a halt as the gigantic ash cloud barreled towards him, jumping out of his Pinto to take the <a href="https://substackcdn.com/image/fetch/$s_!sY1R!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd1abc90a-83e5-4c56-b369-9a128d564912_1586x2022.jpeg" target="_blank" rel="noopener noreferrer">now-infamous photo</a>. Normally, it's a Cardinal sin for a photographer's vehicle (or camera bag) to appear in the frame. But not this time. It was too late for Lasher to turn around his car, so he jumped on his Yamaha and fled the plume of ash. By the time he unhooked his dirt bike his Pinto was on fire."<br><br>
 	
 		If you look closely you can see the skid marks of his car where he came to a sudden stop.<br><br>
 	
@@ -2537,7 +2548,7 @@ Traveling south of Eugene (about 100 miles south of Portland) will likely result
 
 
 <div id="site-table"><p class="site-header-txt">Fern Canyon</p> 
-<table width="100%"><td valign="top" width="49%">
+<table width="100%"><td valign="top" width="50%">
 		Area <span class="f2">F</span> - 290 miles south of Beaverton (40 miles south of the Oregon state border) <img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-tix.svg" class="static-nav-icon"><br><br>
 
 		<a href="https://www.nps.gov/thingstodo/ferncanyon.htm" target="_blank" rel="noopener noreferrer">nps.gov/thingstodo/ferncanyon</a><br><br>
@@ -2550,10 +2561,10 @@ Traveling south of Eugene (about 100 miles south of Portland) will likely result
 
 		Bring hiking shoes you can get wet. The short hike up the canyon has changing conditions so the creek crossing points can turn into jumping to/from dry rock patches.<br><br>
 
-		<img border="0" src="images-fern-canyon-travel/photo-fern-canyon-2009b.jpg" width="440" height="auto"><br><br>
+		<a href="images-fern-canyon-travel/photo-fern-canyon-2009b.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
 		One neat experience: put your head near the ferns and hear the trickling water behind the plants. Then push against the ferns to feel the water eventually come up to the ferns vertical surface.<td>
-	<td valign="top" width="49%">
+	<td valign="top" width="50%">
 	Free entrance with NPS Pass. I heard recently from someone who went down there that the park is now so popular that the state now has a <span class="timed-use-txt">timed use permit</span> reservation system for visitors. The secret is out on this place!<br><br>
 
 	These 2 maps show the route from Hwy 101 to the park entrance:
@@ -2563,10 +2574,10 @@ Traveling south of Eugene (about 100 miles south of Portland) will likely result
 		<li><a href="https://www.google.com/maps/dir/41.3211935,-124.0392194/41.4004724,-124.0656121/@41.3510852,-124.036575,12.54z/data=!4m2!4m1!3e0?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a> This map starts focused on the central Redwoods National Park. Zoom out to see the area in context of CA and OR.</li>
 	</ul>
 	
-	The park was used for a <a href="https://s.hdnux.com/photos/60/64/06/12796320/4/ratio16x9_1920.jpg" target="_blank" rel="noopener noreferrer">scene</a> in The Lost World (2nd Jurassic Park movie).<br><br>
+	The park was used for a <a href="https://s.hdnux.com/photos/60/64/06/12796320/4/ratio16x9_1920.jpg" target="_blank" rel="noopener noreferrer">scene</a> in The Lost World (2nd Jurassic Park movie). Scene looks impressive, but in reality there is no roam for huge dinosours to easily move in the narrow Fern Canyon. The limits of AI.<br><br>
 	
-	<img border="0" src="images-fern-canyon-travel/photo-fern-canyon-2009e.jpg" width="440" height="auto"><br><br>
-
+	<a href="images-fern-canyon-travel/photo-fern-canyon-2009e.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
+	
 	I think just the 7 mile drive from Hwy 101 to the beach is an experience in itself. About two thirds of the way to the park, we took a mid-day photo of Max under the forest tree canopy (<b>above</b>). So dark I had to use the camera flash.<br><br>
 
 	More comments about and photos of Fern Canyon at bottom of this page.</td>
@@ -2881,7 +2892,7 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 	
 	<p>The small town of Forks is located between the National Park and the ocean to the west. This is the setting for the Twilight movies. Given the adjacent rain forest conditions, this is one of the most overcast areas of the country on a continual basis.<br><br>
 
-	About 40 miles northwest of the Olympic National Park is Cape Flattery, the furtherest northwest point in the contiguous United States. It is possible to drive to Cape Flattery. Unfortunately, the <a href="https://d6qyz3em3b312.cloudfront.net/upload/images/media/2020/11/04/28244454799_b1ac88f435_k.2048x1024.jpg" target="_blank" rel="noopener noreferrer">Cape Flattery Lighthouse</a> is not open to the public and a $20 permit is required to enter the Makah Indian Reservation.<br><br>
+	About 35 miles northwest of the Olympic National Park is Cape Flattery, the furtherest northwest point in the contiguous United States. It is possible to drive to Cape Flattery. Unfortunately, the <a href="https://d6qyz3em3b312.cloudfront.net/upload/images/media/2020/11/04/28244454799_b1ac88f435_k.2048x1024.jpg" target="_blank" rel="noopener noreferrer">Cape Flattery Lighthouse</a> is not open to the public and a $20 permit is required to enter the Makah Indian Reservation.<br><br>
 
 	<a href="https://www.google.com/maps/place/Olympic+National+Park/@46.5618859,-125.0067717,7.08z/data=!4m6!3m5!1s0x548e8009cf0472d1:0x2087abb27d7951!8m2!3d47.8021067!4d-123.6043524!16zL20vMDE1bnJu?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a></p></td>
 </table></div>
