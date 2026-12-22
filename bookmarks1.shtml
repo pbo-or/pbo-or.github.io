@@ -205,7 +205,7 @@ a:visited			{font-family: Tahoma; font-size: 10pt; text-decoration: none; color:
 		</div></td>
 
 	<td align="center" valign="top" width="170">
-	<div id="box"><b>Web Sites</b><br><br>
+	<div id="box"><b>News+ Sites</b><br><br>
 		<a href="http://mail.google.com/mail">Gmail</a><br><br>
 		<a href="https://www.cnn.com/">CNN</a><br>
 		<a href="https://theweek.com/">The Week</a><br><br>
@@ -214,6 +214,7 @@ a:visited			{font-family: Tahoma; font-size: 10pt; text-decoration: none; color:
 		<a href="https://www.usnews.com/">US News & WR</a><br>
 		<a href="https://apnews.com/">AP News</a><br>
 		<a href="https://www.kadaza.com/news">News Site</a><br>
+		<a href="https://newsmap.ijmacd.com/?edition=US_en">NewsMap</a><br>
 		<a href="https://forecast.weather.gov/MapClick.php?lat=45.4966&lon=-122.7775&unit=0&lg=english&FcstType=graphical">Local Weather.gov</a><br><br>
 		<a href="https://www.oregonlottery.org/games/">Lottery</a><br>
 		<a href="https://www.usamega.com/powerball/statistics/5/2/2">Powerball Freq</a><br>
