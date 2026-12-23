@@ -59,6 +59,8 @@ img				{max-width: 100%; max-height: 100%; object-fit: contain; /* 4. Constrain 
 
 #LasherBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437x; height: auto; }
 
+#AshBox			{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437px; height: auto; }
+
 /* Hides the extra text initially */
 #more-text 		{display: none; }
 
@@ -2208,8 +2210,20 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 
 		<b>Short story</b>: Mount St. Helens blew in May 1980. For summer break following my Academy plebe year (a month later), I flew into Seattle and took a bus down to Portland. During the ride south on the Interstate, I remember looking out the tinted bus windows not thinking anything unusual. When we stopped at a mid-point for a rest break, I stepped off the bus to find everything was covered in a light layer of volcanic gray ash from a month earlier. The stop was about 35 miles west of the volcano site. Seemed surreal (and unexpected).<br><br>
 
-		I still have a bottle of that ash saved somewhere in the house (that my mother mailed to me at the Academy). Very fine gritty material.<br><br>
-
+		I still have a bottle of that ash saved somewhere in the house (that my mother mailed to me at the Academy). Very fine gritty material. <span style="background-color: #FFFF00"><a href="JavaScript:doExpand(AshBox)"><br>
+		Found it!</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /><br>
+		<div id="AshBox" style="display: none; background-color: rgb(248, 248, 186)"; >
+		<table width="100%">
+				<td valign="top" width="57%">
+				After digging through boxes, I found that bottle of ash that my mom mailed to me. I remember showing it off to other cadets. Everyone wanted to touch the ash. The positive attention felt like a little bit of relief from that period of Plebe Year.<br><br>
+			
+				Unfortunately, it was so fine that just opening the vitamin bottle cap exposed the ash to every nearby surface. It was almost impossible clean up.<br><br>
+			
+				After my best effort to get rid of the lingering dust grit, I recapped the bottle and sealed it with tap to avoid it accidentlly opening. Before I took the photo (<b>right</b>), I had to clean the bottle of exterior of fingerprints from 46 years ago.</td>
+			<td valign="top" width="43%">
+			<a href="images-nw/image-ash.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br></td>
+		</table>			
+		</div><br><br>
 		<span style="background-color: #FFFF00"><a href="JavaScript:doExpand(LasherBox)">Another mini-story</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /><br><br>
 		<div id="LasherBox" style="display: none; background-color: rgb(248, 248, 186)"; >
 			Richard Lasher was an amatuer photographer who worked at Boeing in Seattle. Sometime before the actual eruption (probably days prior) he took this <a href="https://upload.wikimedia.org/wikipedia/commons/9/91/MSH80_bulge_on_north_side_04-27-80.jpg" target="_blank" rel="noopener noreferrer">photo</a>. On the morning of the eruption (May 18, 1980), after waking up late, he was on his way up the mountain for more photos. He was planning on driving as far as possible then taking his Yamaha motorcycle even closer to the mountain. Then the mountain erupted at 8:32am. From a story written later, "Lasher skid to a halt as the gigantic ash cloud barreled towards him, jumping out of his Pinto to take the <a href="https://substackcdn.com/image/fetch/$s_!sY1R!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd1abc90a-83e5-4c56-b369-9a128d564912_1586x2022.jpeg" target="_blank" rel="noopener noreferrer">now-infamous photo</a>. Normally, it's a Cardinal sin for a photographer's vehicle (or camera bag) to appear in the frame. But not this time. It was too late for Lasher to turn around his car, so he jumped on his Yamaha and fled the plume of ash. By the time he unhooked his dirt bike his Pinto was on fire."<br><br>
@@ -2264,7 +2278,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 		<p style="text-align: center"><b>Rooster Rock</b><br>
 		<a href="https://www.nps.gov/common/uploads/cropped_image/primary/BF70A694-ECA8-907C-7AD51B39E439FCB8.jpg?width=1600&quality=90&mode=crop" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p>
 
-		Near Vista House is Rooster Rock (<b>above</b>). In 1805 as Lewis and Clark were paddling down the Columbia River toward the Pacific. This is the point where they noticed that there was a tidal influence on the river meaning they were getting close to the ocean (some 120 river miles away).<br><br>
+		Near Vista House is Rooster Rock (<b>above</b>). In 1805 as Lewis and Clark were paddling down the Columbia River toward the Pacific, this is the point where they noticed that there was a tidal influence on the river. Thus meaning they were getting close to the ocean (some 120 river miles away).<br><br>
 	
 		The nearby beach is known for being <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv3QUgVXrCdf4v-yya1ANyWjTaRfYHvy9cGY4M9X_KLTZXGkADwvjwvOeK&s=10" target="_blank" rel="noopener noreferrer">clothing optional</a>.</p>
 
@@ -2510,7 +2524,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 
 		<a href="https://katu.com/resources/media2/16x9/full/1174/center/80/f2a71c05-5855-49a2-abef-3379b2c58126-large16x9_FDRDedicatingTimberlineLodge1937.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-		Given the 90 year old age of this wooden and stone building, it has seen some <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhykoRDDwL_MWjNb0ZTDS2dboR9VSGHHM98XHY1NOtpoNOouZ6CTbtuHqJwMEkVj0GjesrgXIYRPOkfDt2A8N6xUE_Je_vLqVfgP3Y1o733JxvI4FyGLhAe80oWquhWG9jXvyPU6tZFYAi/s1600/snow-entry.jpg" target="_blank" rel="noopener noreferrer">hard winters</a>. I suspect at some point it will succumb to inevitable fire. It is a <b>must see</b> site before it <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1ZYynklnjTph2yNQjGF31mYxRzjflQfxBWc-JXgkZA3TlAGdbuZE0_hs&s=10" target="_blank" rel="noopener noreferrer">disappears</a> into history.<br><br>
+		Given the 90-year-old age of this wooden and stone building, it has seen some <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhykoRDDwL_MWjNb0ZTDS2dboR9VSGHHM98XHY1NOtpoNOouZ6CTbtuHqJwMEkVj0GjesrgXIYRPOkfDt2A8N6xUE_Je_vLqVfgP3Y1o733JxvI4FyGLhAe80oWquhWG9jXvyPU6tZFYAi/s1600/snow-entry.jpg" target="_blank" rel="noopener noreferrer">hard winters</a>. I suspect at some point it will succumb to inevitable fire. It is a <b>must see</b> site before it <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1ZYynklnjTph2yNQjGF31mYxRzjflQfxBWc-JXgkZA3TlAGdbuZE0_hs&s=10" target="_blank" rel="noopener noreferrer">disappears</a> into history.<br><br>
 
 		<a href="https://www.google.com/maps/place/Timberline+Lodge/@45.5615035,-122.6873927,9.13z/data=!4m9!3m8!1s0x54be1eaaa37312a3:0x6738b4912b8ca4f2!5m2!4m1!1i2!8m2!3d45.3311281!4d-121.7110064!16zL20vMGR3Xzg2?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
 	</div>
