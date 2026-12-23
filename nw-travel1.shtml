@@ -73,7 +73,7 @@ img				{max-width: 100%; max-height: 100%; object-fit: contain; /* 4. Constrain 
 
 .area-header-txt	{font-size: 11pt; font-weight: bold; }
 
-.timed-use-txt		{background-color: #f75151; color: black; font-weight: bold; }
+.timed-use-txt		{background-color: #f88383; color: black; font-weight: bold; }
 
 .static-icon		{width: 12px; height: 12px; }
 
@@ -384,7 +384,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 
 
 <div id="SiteBox-Combined"><div id="SubSiteTitleBox-Full"><p class="SiteBoxTitle-Full-txt">Portland Rose Garden<br>
-		<span style="font-weight: normal; font-family: Tahoma; font-size: 10pt; ">(aka Portland International Rose Test Garden)</span></p></div>
+	<span style="font-weight: normal; font-family: Tahoma; font-size: 10pt; ">(aka Portland International Rose Test Garden)</span></p></div>
 	<div id="SubSiteBox-Left"; class="top-align-box"; >
 		Area <span class="f2">A</span> - Portland West Hills <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"><br><br>
 
@@ -401,9 +401,9 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="https://www.portland.gov/sites/default/files/styles/2_1_1600w/public/2020-04/international-rose-test-garden.jpg?itok=Vgm5tgty" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	The small on-site Rose Garden store is a definite niche store. Everything rose related.<br><br>
+		The small on-site Rose Garden store is a definite niche store. Everything rose related.<br><br>
 
-	<a href="https://www.google.com/maps/place/International+Rose+Test+Garden/@45.5331159,-122.7440989,12.33z/ata=!4m6!3m5!1s0x5495098a88c9aa7d:0x91fbfe94968fdfc6!8m2!3d45.5189524!4d-122.7052687!16zL20vMDI3amtm?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
+		<a href="https://www.google.com/maps/place/International+Rose+Test+Garden/@45.5331159,-122.7440989,12.33z/ata=!4m6!3m5!1s0x5495098a88c9aa7d:0x91fbfe94968fdfc6!8m2!3d45.5189524!4d-122.7052687!16zL20vMDI3amtm?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
 	</div>
 </div>
 
@@ -521,7 +521,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 			<ul>
 				<li><a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIM_7gRn3ejf3e2E4d97L5rz6RY67dfoOYVtNZiojI4IhYuwIsvSjT4vg&s=10" target="_blank" rel="noopener noreferrer">City Fair</a> along the Willamette River waterfront: carnival rides, fair food and living entertainment with opening night fireworks</li>
 				<li><a href="https://thumbs.dreamstime.com/b/float-spirit-mountain-casino-grand-floral-parade-traditional-annual-rose-festival-portland-oregon-sponsor-festival-72862832.jpg" target="_blank" rel="noopener noreferrer">Grand Floral Parade</a> on a Saturday morning through parts of Portland</li>
-				<li>Fleet Week</li>
+				<li>Fleet Week (<b>below</b>)</li>
 				<li>Other activities</li>
 			</ul></span>
 		</div>
@@ -593,7 +593,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="https://cdn11.bigcommerce.com/s-7eepw5u9z2/product_images/uploaded_images/mox-portland-gallery.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	<a href="https://www.google.com/maps/place/Mox+Boarding+House/@45.5190433,-122.7049851,13.92z/	data=!3m1!5s0x549509f61faf63ab:0xf56f2c15da39b721!4m6!3m5!1s0x54950bc588b59197:0x4e3df2ae5cea44ea!8m2!3d45.5228943!4d-122.6909013!16s/g/11h5rys6zq?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
+		<a href="https://www.google.com/maps/place/Mox+Boarding+House/@45.5190433,-122.7049851,13.92z/	data=!3m1!5s0x549509f61faf63ab:0xf56f2c15da39b721!4m6!3m5!1s0x54950bc588b59197:0x4e3df2ae5cea44ea!8m2!3d45.5228943!4d-122.6909013!16s/g/11h5rys6zq?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
 	</div>
 </div>
 
@@ -695,15 +695,15 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		Parking $5+<br><br>
 
-	Separate admission for submarine tour: Senior (63+) $8.50<br><br>
+		Separate admission for submarine tour: Senior (63+) $8.50<br><br>
 
-	Submarine technical tours by reservation. Adult $20 (last time checked). This technical tour has a max tour size of 6 and lasts 3 hours!<br><br>
+		Submarine technical tours by reservation. Adult $20 (last time checked). This technical tour has a max tour size of 6 and lasts 3 hours!<br><br>
 		
-	<a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/12/6a/38/omsi-from-the-river.jpg?w=1200&h=-1&s=1" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
+		<a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/12/6a/38/omsi-from-the-river.jpg?w=1200&h=-1&s=1" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	The <b>above</b> pic of the OMSI submarine docked in the Willamette River was taken from the Tilikum Crossing Bridge looking north (next Site Box).<br><br>
+		The <b>above</b> pic of the OMSI submarine docked in the Willamette River was taken from the Tilikum Crossing Bridge looking north (next Site Box).<br><br>
 
-	<a href="https://www.google.com/maps/place/OMSI/@45.5305259,-122.6979505,12.92z/data=!4m6!3m5!1s0x54950a72e8b112d1:0xd074694827faf84c!8m2!3d45.5083931!4d-122.6660355!16zL20vMDFzam1y?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
+		<a href="https://www.google.com/maps/place/OMSI/@45.5305259,-122.6979505,12.92z/data=!4m6!3m5!1s0x54950a72e8b112d1:0xd074694827faf84c!8m2!3d45.5083931!4d-122.6660355!16zL20vMDFzam1y?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
 	</div>
 </div>
 
@@ -846,13 +846,13 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="https://www.atomic-ranch.com/wp-content/uploads/2021/12/9541040204_d9f9e8dfdc_k.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	<a href="https://sdra.com/wp-content/uploads/2017/08/mt-angel-abbey-bell-tower-01.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
+		<a href="https://sdra.com/wp-content/uploads/2017/08/mt-angel-abbey-bell-tower-01.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	<a href="https://www.mountangelabbey.org/library/the-aalto-architecture/" target="_blank" rel="noopener noreferrer">mountangelabbey.org/library</a><br><br>
+		<a href="https://www.mountangelabbey.org/library/the-aalto-architecture/" target="_blank" rel="noopener noreferrer">mountangelabbey.org/library</a><br><br>
 
-	<a href="https://www.islands.com/1911635/hidden-oregon-monastery-breathtaking-masterpiece-alvar-aalto-library-modern-architecture-free-visit/" target="_blank" rel="noopener noreferrer">Oregon's Free-To-Visit Architectural Masterpiece Is A Famous, Striking Library Hidden In A Monastery</a><br><br>
+		<a href="https://www.islands.com/1911635/hidden-oregon-monastery-breathtaking-masterpiece-alvar-aalto-library-modern-architecture-free-visit/" target="_blank" rel="noopener noreferrer">Oregon's Free-To-Visit Architectural Masterpiece Is A Famous, Striking Library Hidden In A Monastery</a><br><br>
 
-	<a href="https://www.google.com/maps/place/Mount+Angel+Abbey/@45.0586134,-122.7723087,14.08z/data=!4m6!3m5!1s0x54bfe19e6cc33fed:0x10257e4e6666d82e!8m2!3d45.0571024!4d-122.7748125!16s%2Fg%2F11kqw5s_vy?entry=ttu&g_ep=EgoyMDI1MDgyNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a>
+		<a href="https://www.google.com/maps/place/Mount+Angel+Abbey/@45.0586134,-122.7723087,14.08z/data=!4m6!3m5!1s0x54bfe19e6cc33fed:0x10257e4e6666d82e!8m2!3d45.0571024!4d-122.7748125!16s%2Fg%2F11kqw5s_vy?entry=ttu&g_ep=EgoyMDI1MDgyNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a>
 	</div>
 </div>
 
@@ -920,11 +920,11 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="https://www.splintercat.org/PortlandHikers/140613AbiquaButteCreek05.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 		
-	<span style="background-color: #f9a8a8"><i>At this time I cannot fully endorse this park. However, there is a rumor of the state will possibly acquire Abiqua Falls. If they ever improve the access road, we might try another visit.</i></span><br><br>
+		<span style="background-color: #f9a8a8"><i>At this time I cannot fully endorse this park. However, there is a rumor of the state will possibly acquire Abiqua Falls. If they ever improve the access road, we might try another visit.</i></span><br><br>
 
-	If waterfalls intrigue you, we have a lot of them here. Check out the Waterfalls page link near the bottom of this page.<br><br>
+		If waterfalls intrigue you, we have a lot of them here. Check out the Waterfalls page link near the bottom of this page.<br><br>
 	
-	<a href="https://www.google.com/maps/place/Abiqua+Falls/@45.1500561,-122.8042925,9.75z/data=!4m6!3m5!1s0x54bfe9059749242b:0xccf8e862bd6baa65!8m2!3d44.9265111!4d-122.5667521!16s%2Fg%2F1tj32vxg?hl=en&entry=ttu&g_ep=EgoyMDI1MDUyMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a>
+		<a href="https://www.google.com/maps/place/Abiqua+Falls/@45.1500561,-122.8042925,9.75z/data=!4m6!3m5!1s0x54bfe9059749242b:0xccf8e862bd6baa65!8m2!3d44.9265111!4d-122.5667521!16s%2Fg%2F1tj32vxg?hl=en&entry=ttu&g_ep=EgoyMDI1MDUyMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a>
 	</div>
 </div>
 
@@ -946,11 +946,11 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="https://wvva.objects.liquidweb.services/photos/1187-salem_silverfallshike2_calebwallace-720x1000.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	Probably best to visit during the week. Our son recently went there during a weekend to find the park packed with people.<br><br>
+		Probably best to visit during the week. Our son recently went there during a weekend to find the park packed with people.<br><br>
 
-	Free parking with State Park Pass<br><br>
+		Free parking with State Park Pass<br><br>
 	
-	<a href="https://www.google.com/maps/place/Silver+Falls+State+Park/@45.418786,-123.7517267,8.54z/data=!4m6!3m5!1s0x54bfedda86d4a279:0x3d55c036fa2ccf71!8m2!3d44.8652189!4d-122.6262228!16s/m/0268vc1?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
+		<a href="https://www.google.com/maps/place/Silver+Falls+State+Park/@45.418786,-123.7517267,8.54z/data=!4m6!3m5!1s0x54bfedda86d4a279:0x3d55c036fa2ccf71!8m2!3d44.8652189!4d-122.6262228!16s/m/0268vc1?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
 	</div>
 </div>
 
@@ -1027,7 +1027,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 
 		<a href="https://www.powells.com/locations/powells-books-at-cedar-hills-crossing" target="_blank" rel="noopener noreferrer">powells.com/locations/powells-books-at-cedar-hills-crossing</a><br><br>
 
-		The Beaverton satellite store of the Portland main store. Still a very big selection. Depending on the section of the store, I would judge the Beaverton store about 1/3rd to 1/10th the size of the Portland store.<br><br>
+		The Beaverton satellite store of the Portland main store. Still a very big selection. Depending on the section of the store, I would judge the Beaverton store about a 1/3rd to 1/10th the size of the Portland store.<br><br>
 
 		<a href="https://images.contentstack.io/v3/assets/bltb207d0665725d072/bltbea4d489d35b270a/67c242d3938bf5bea7f9cef0/cedar_hills_1440x720.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a>
 	</div>
@@ -1089,9 +1089,9 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="https://newsregister.com/pub/photo/thumb/080817-evergreenBW_fitbox_800x600.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	If you want to see everything available, you could probably spend an entire day roaming around this place (including lunch at the cafeteria). During my most recent visit, I found the cafe food selection decent.<br><br>
+		If you want to see everything available, you could probably spend an entire day roaming around this place (including lunch at the cafeteria). During my most recent visit, I found the cafe food selection decent.<br><br>
 
-	There is a route down to McMinnville that goes through wine country.
+		There is a route down to McMinnville that goes through wine country.
 	</div>
 </div>
 
@@ -1161,6 +1161,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 <h2 id="Coast"> </h2>
 <div id="SiteBoxTitle-Full" class="SiteBoxTitle-Full">
 <p><span class="area-header-txt">OREGON COAST</span> - Area <span class="f1">C</span> - 50+ miles west of Beaverton (the rough order of the below Site Boxes is north to south)</p></div>
+
 
 <div id="SiteBox-Combined"><div id="SubSiteTitleBox-Full"><p class="SiteBoxTitle-Full-txt">North Oregon Coastal Loop Trips</p></div>
 	<div id="SubSiteBox-Left"; class="top-align-box"; >
@@ -1423,13 +1424,13 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="https://stateparks.oregon.gov/index.cfm?do=image.get&name=IMG_9569034026.JPG&park=129&fit=cover&w=1200&h=600" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	The old military post housing is now a public residential area, but in a drive-thru you can see the outlines of the former officer housing and parade ground.<br><br>
+		The old military post housing is now a public residential area, but in a drive-thru you can see the outlines of the former officer housing and parade ground.<br><br>
 
-	In 1906 the <a href="https://www.oregonhistoryproject.org/media/uploads/Wreck-of-Peter-Iredale-1906-FSDM.jpg" target="_blank" rel="noopener noreferrer">Peter Iredale</a> ran aground at the beach. No loss of life, but the ship was abandoned as a loss. For over a century sands have shifted with the tides and storms. Recently in October 2023, much of the ship's steel hull was exposed. In looking at this <a href="https://www.oregonlive.com/resizer/72Hx2eove1cQ3yzr0maEI5YTTc4=/800x0/smart/cloudfront-us-east-1.images.arcpublishing.com/advancelocal/5IBRDQ5JURHOZCSSUYXZ274MXU.JPG" target="_blank" rel="noopener noreferrer">photo</a>, consider that in the 1970's I remember visiting the site to only see a foot of the top of the bow of the ship exposed in the sand. Gives a flavor for how much the beach shifts around over time.<br><br>
+		In 1906 the <a href="https://www.oregonhistoryproject.org/media/uploads/Wreck-of-Peter-Iredale-1906-FSDM.jpg" target="_blank" rel="noopener noreferrer">Peter Iredale</a> ran aground at the beach. No loss of life, but the ship was abandoned as a loss. For over a century sands have shifted with the tides and storms. Recently in October 2023, much of the ship's steel hull was exposed. In looking at this <a href="https://www.oregonlive.com/resizer/72Hx2eove1cQ3yzr0maEI5YTTc4=/800x0/smart/cloudfront-us-east-1.images.arcpublishing.com/advancelocal/5IBRDQ5JURHOZCSSUYXZ274MXU.JPG" target="_blank" rel="noopener noreferrer">photo</a>, consider that in the 1970's I remember visiting the site to only see a foot of the top of the bow of the ship exposed in the sand. Gives a flavor for how much the beach shifts around over time.<br><br>
 
-	<a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/db/ee/48/from-the-viewpoint.jpg?w=900&h=500&s=1" target="_blank" rel="noopener noreferrer">View</a> from the southside jetty at the exit of the Columbia River (looking to the south). Very small to see this distance, but somewhere south down the visible sand beach about 4 miles is the wreck of the Peter Iredale.<br><br>
+		<a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/db/ee/48/from-the-viewpoint.jpg?w=900&h=500&s=1" target="_blank" rel="noopener noreferrer">View</a> from the southside jetty at the exit of the Columbia River (looking to the south). Very small to see this distance, but somewhere south down the visible sand beach about 4 miles is the wreck of the Peter Iredale.<br><br>
 
-	<a href="https://www.google.com/maps/place/Fort+Stevens+State+Park/@46.1893233,-124.019104,12.04z/data=!4m6!3m5!1s0x549365e7b416899f:0xe6d2b271686f4771!8m2!3d46.1993713!4d-123.9790652!16s/g/1n3dw4ynx?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
+		<a href="https://www.google.com/maps/place/Fort+Stevens+State+Park/@46.1893233,-124.019104,12.04z/data=!4m6!3m5!1s0x549365e7b416899f:0xe6d2b271686f4771!8m2!3d46.1993713!4d-123.9790652!16s/g/1n3dw4ynx?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
 	</div>
 </div>
 
@@ -1566,13 +1567,13 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="https://www.historic-structures.com/or/seaside/images/tlh007.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	<b>Above</b> you can see the old Tillamook Rock Light (a former deactivated lighthouse) about 2 miles offshore. Nicknamed &quot;Terrible Tilly&quot; due to big storms and poor access.<br><br>
+		<b>Above</b> you can see the old Tillamook Rock Light (a former deactivated lighthouse) about 2 miles offshore. Nicknamed &quot;Terrible Tilly&quot; due to big storms and poor access.<br><br>
 	
-	It operated as a lighthouse from 1881 to 1957. Then as a Columbarium from 1980-1999. Currently the site sits within the Oregon Islands National Wildlife Refuge used by sea lions and seabirds. It is private property and has no public access.<br><br>
+		It operated as a lighthouse from 1881 to 1957. Then as a Columbarium from 1980-1999. Currently the site sits within the Oregon Islands National Wildlife Refuge used by sea lions and seabirds. It is private property and has no public access.<br><br>
 
-	<a href="https://s3-media0.fl.yelpcdn.com/bphoto/xir3b2wOjRlghr8p7WtGmQ/1000s.jpg" target="_blank" rel="noopener noreferrer">Tillamook Rock Lighthouse</a> from Indian Beach.<br><br>
+		<a href="https://s3-media0.fl.yelpcdn.com/bphoto/xir3b2wOjRlghr8p7WtGmQ/1000s.jpg" target="_blank" rel="noopener noreferrer">Tillamook Rock Lighthouse</a> from Indian Beach.<br><br>
 
-	<a href="https://www.google.com/maps/place/Ecola+State+Park/@45.8587068,-124.1530938,10.58z/data=!4m6!3m5!1s0x5494a44336cd1c75:0x8384fe84d0320cee!8m2!3d45.9406267!4d-123.9857551!16s%2Fg%2F11bw7ckqx5?entry=ttu&g_ep=EgoyMDI2MTExNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a>
+		<a href="https://www.google.com/maps/place/Ecola+State+Park/@45.8587068,-124.1530938,10.58z/data=!4m6!3m5!1s0x5494a44336cd1c75:0x8384fe84d0320cee!8m2!3d45.9406267!4d-123.9857551!16s%2Fg%2F11bw7ckqx5?entry=ttu&g_ep=EgoyMDI2MTExNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a>
 	</div>
 </div>
 
@@ -1791,9 +1792,9 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="https://images.squarespace-cdn.com/content/v1/538c9b1ae4b029b17b1cc5b3/1421536852551-QF5N1B0HP4XHZ34CZIUR/Facebook.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 	
-	A couple of years after the Hanger B grand opening, the Tillamook Air Museum 1950's cafe was opened. Not bad food after roaming around the air museum. <img border="0" src="images-nw/symbol-coffee.svg" class="static-nav-icon"> But this assumes that you are not already full from eating ice cream during a visit at the Tillamook Creamery (above Site Box).<br><br>
+		A couple of years after the Hanger B grand opening, the Tillamook Air Museum 1950's cafe was opened. Not bad food after roaming around the air museum. <img border="0" src="images-nw/symbol-coffee.svg" class="static-nav-icon"> But this assumes that you are not already full from eating ice cream during a visit at the Tillamook Creamery (above Site Box).<br><br>
 
-	<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKdxOQwMhFawg_QDXAytIQwbARuluu1PN3vqQLsJ5muuHiXUTG5fJaCcJB&s=10" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a>
+		<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKdxOQwMhFawg_QDXAytIQwbARuluu1PN3vqQLsJ5muuHiXUTG5fJaCcJB&s=10" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a>
 	</div>
 </div>
 
@@ -1853,21 +1854,20 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 		
 		<a href="https://myhikes.org/trails/gods-thumb" target="_blank" rel="noopener noreferrer">myhikes.org/trails/gods-thumb</a> (including a map of the 1.6 mile trail)<br><br>
 
-		No admission or parking fee at the entry trail head<br><br>
+		No admission or parking fee at the entry trail head<br>
 		
 		<p style="text-align: center">Trail to the viewpoint<br>
-	
-		<a href="https://images.squarespace-cdn.com/content/v1/6226f62738f4f73d2b353e79/a647eaac-4078-4ec1-9f07-e22ae0fa0892/IMG_5278.JPG" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p>
+			<a href="https://images.squarespace-cdn.com/content/v1/6226f62738f4f73d2b353e79/a647eaac-4078-4ec1-9f07-e22ae0fa0892/IMG_5278.JPG" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p>
 	</div>
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<p style="text-align: center">View to the north<br>
-	<a href="https://static.wixstatic.com/media/35f303_f6807a780e7e460b85c62fdba650f30d~mv2.jpg/v1/fill/w_980,h_652,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/35f303_f6807a780e7e460b85c62fdba650f30d~mv2.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p>
+		<a href="https://static.wixstatic.com/media/35f303_f6807a780e7e460b85c62fdba650f30d~mv2.jpg/v1/fill/w_980,h_652,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/35f303_f6807a780e7e460b85c62fdba650f30d~mv2.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p>
 
-	In the <b>above</b> photo, the prominent head sticking out in the ocean in the distance is Cascade Head (mentioned in the Neskowin Site Box)<br><br>
+		In the <b>above</b> photo, the prominent head sticking out in the ocean in the distance is Cascade Head (mentioned in the Neskowin Site Box)<br><br>
 
-	Some descriptions of the trail mention wet, muddy areas to traverse if it has rained recently.<br><br>
+		Some descriptions of the trail mention wet, muddy areas to traverse if it has rained recently.<br><br>
 
-	<a href="https://www.google.com/maps/place/The+Knoll+Open+Space+Trailhead/@45.0111016,-124.0113887,12.33z/data=!4m6!3m5!1s0x54eaed336259bd4d:0x8717af00672f47bc!8m2!3d45.0108678!4d-123.9976814!16s%2Fg%2F11fxw8kh75?entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a> (trail head start)
+		<a href="https://www.google.com/maps/place/The+Knoll+Open+Space+Trailhead/@45.0111016,-124.0113887,12.33z/data=!4m6!3m5!1s0x54eaed336259bd4d:0x8717af00672f47bc!8m2!3d45.0108678!4d-123.9976814!16s%2Fg%2F11fxw8kh75?entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a> (trail head start)
 	</div>
 </div>
 
@@ -2012,14 +2012,14 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 
 		No admission charge<br><br>
 
-		<a href="https://images.contentstack.io/v3/assets/blt00454ccee8f8fe6b/blt3da8920732acf41e/61810cba8544150f29ab10be/US_Yachats_US_Header.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
-		
-		The beaches near the town of Yachats are very picturesque. Worth of a brief stop if even only to stretch your legs.
+		<a href="https://images.contentstack.io/v3/assets/blt00454ccee8f8fe6b/blt3da8920732acf41e/61810cba8544150f29ab10be/US_Yachats_US_Header.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a>
 	</div>
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="https://beautifuloregon.com/wp-content/uploads/2024/01/yahchats-oregon-coast-landscape-photography-122-143-192.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
+		
+		The beaches near the town of Yachats are very picturesque. Worth of a brief stop if even only to stretch your legs.<br><br>
 	
-	<a href="https://www.google.com/maps/place/Yachats+State+Recreation+Area/@45.0143185,-124.3614187,8.25z/data=!4m6!3m5!1s0x54c1eb522d174ef7:0x642a53443fe7ae1c!8m2!3d44.310463!4d-124.107411!16s/m/02q3bhf?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
+		<a href="https://www.google.com/maps/place/Yachats+State+Recreation+Area/@45.0143185,-124.3614187,8.25z/data=!4m6!3m5!1s0x54c1eb522d174ef7:0x642a53443fe7ae1c!8m2!3d44.310463!4d-124.107411!16s/m/02q3bhf?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
 	</div>
 </div>
 
@@ -2105,11 +2105,11 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="https://live.staticflickr.com/838/43176781142_4cfbda5288_b.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 	
-	People bring their own dune buggies or take tour rides.<br><br>
+		People bring their own dune buggies or take tour rides.<br><br>
 
-	The group dune tour rides are run by private businesses. Prices range from expensive to Expensive.<br><br>
+		The group dune tour rides are run by private businesses. Prices range from expensive to Expensive.<br><br>
 
-	<a href="https://www.google.com/maps/place/Oregon+Dunes+National+Recreation+Area+Siuslaw+National+Forest/@44.9336896,-124.2681716,7.96z/data=!4m6!3m5!1s0x54c3c6aa240bff39:0x7590e9c9e0b4eef4!8m2!3d43.7035323!4d-124.1059618!16zL20vMDVqbmJq?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
+		<a href="https://www.google.com/maps/place/Oregon+Dunes+National+Recreation+Area+Siuslaw+National+Forest/@44.9336896,-124.2681716,7.96z/data=!4m6!3m5!1s0x54c3c6aa240bff39:0x7590e9c9e0b4eef4!8m2!3d43.7035323!4d-124.1059618!16zL20vMDVqbmJq?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
 	</div>
 </div> -->
 
@@ -2261,11 +2261,13 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	</div>
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<p style="text-align: center"><b>Rooster Rock</b><br>
-	<a href="https://www.nps.gov/common/uploads/cropped_image/primary/BF70A694-ECA8-907C-7AD51B39E439FCB8.jpg?width=1600&quality=90&mode=crop" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p>
-	Near Vista House is Rooster Rock (<b>above</b>). In 1805 as Lewis and Clark were paddling down the Columbia River toward the Pacific. This is the point where they noticed that there was a tidal influence on the river meaning they were getting close to the ocean (some 120 river miles away).<br><br>
+		<a href="https://www.nps.gov/common/uploads/cropped_image/primary/BF70A694-ECA8-907C-7AD51B39E439FCB8.jpg?width=1600&quality=90&mode=crop" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p>
+
+		Near Vista House is Rooster Rock (<b>above</b>). In 1805 as Lewis and Clark were paddling down the Columbia River toward the Pacific. This is the point where they noticed that there was a tidal influence on the river meaning they were getting close to the ocean (some 120 river miles away).<br><br>
 	
-	The nearby beach is known for being <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv3QUgVXrCdf4v-yya1ANyWjTaRfYHvy9cGY4M9X_KLTZXGkADwvjwvOeK&s=10" target="_blank" rel="noopener noreferrer">clothing optional</a>.</p>
-	<a href="https://www.google.com/maps/place/Vista+House+at+Crown+Point/@45.5699883,-122.6903876,10.58z/data=!4m6!3m5!1s0x549595d331b13b2d:0x4c72a4fe3cf86bdb!8m2!3d45.5395694!4d-122.2443611!16s/m/06_5319?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
+		The nearby beach is known for being <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv3QUgVXrCdf4v-yya1ANyWjTaRfYHvy9cGY4M9X_KLTZXGkADwvjwvOeK&s=10" target="_blank" rel="noopener noreferrer">clothing optional</a>.</p>
+
+		<a href="https://www.google.com/maps/place/Vista+House+at+Crown+Point/@45.5699883,-122.6903876,10.58z/data=!4m6!3m5!1s0x549595d331b13b2d:0x4c72a4fe3cf86bdb!8m2!3d45.5395694!4d-122.2443611!16s/m/06_5319?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
 	</div>
 </div>
 
@@ -2368,15 +2370,15 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="https://kitejungle.com/wp-content/uploads/2022/05/Lyle-Sandbar.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	Hood River is a small town along the Columbia River. It is the southward turning point on the Mount Hood Loop drive. There are various things to view/do including:
+		Hood River is a small town along the Columbia River. It is the southward turning point on the Mount Hood Loop drive. There are various things to view/do including:
 
-	<ul>
-		<li>Wind surfing and kite boarding on the Columbia. Worth it to stop and view the fun with binoculars.</li>
-		<li>Downtown includes shops, cafes, pubs, coffee houses.</li>
-		<li>Fruit stands and outlets selling the local produce (in season). Good food to munch on as you continue the loop trip southward to Mount Hood.</li>
-		<li>Mary has taken the Mount Hood Historic Railroad one-hour trip. She liked it to see parts of the Hood River Valley that you can't see from a car.</li>
-		<li>The Hood River area offers numerous wineries and <a href="https://www.google.com/search?q=vineyards+in+hood+river&sca_esv=528c5c4bd4df70c5&udm=local&biw=1365&bih=876&sxsrf=AKL5yDh1b65HwRc1LP2cTSSSzd0cdiHQIw%3A1796690267528&ei=W1EXa-bfH6290PEPrJHq2AE&ved=2ahUKEwim-arpyMKYAxWtHjQIHayIGhsQ4dUDegQIBhAP&uact=5&oq=vineyards+in+hood+river&gs_lp=EhZnd3Mtd2l6LW1vZGVsZXNzLWxvY2FsIhd2aW5leWFyZHMgaW4gaG9vZCByaXZlcjIEEAAYHjIEEAAYHjIGEAAYBRgeSK4YUIIGWO4VcAF4AJABAJgBP6AB4QOqAQE5uAEDyAEA-AEBmAIKoAL9A8ICChAAGIAEGIoFGEPCAgUQABiABMICBhAAGAcYHsICBhAAGAgYHsICBRAAGO8FwgIIEAAYCBgHGB7CAggQABgFGAcYHsICCBAAGIkFGKIEwgIIEAAYgAQYogTCAgsQABiABBiKBRiGA5gDAIgGAZIHAjEwoAePK7IHATm4B_gDwgcFMC44LjLIBxOACAE&sclient=gws-wiz-modeless-local" target="_blank" rel="noopener noreferrer">vineyards</a> to visit.</li>
-	</ul>
+		<ul>
+			<li>Wind surfing and kite boarding on the Columbia. Worth it to stop and view the fun with binoculars.</li>
+			<li>Downtown includes shops, cafes, pubs, coffee houses.</li>
+			<li>Fruit stands and outlets selling the local produce (in season). Good food to munch on as you continue the loop trip southward to Mount Hood.</li>
+			<li>Mary has taken the Mount Hood Historic Railroad one-hour trip. She liked it to see parts of the Hood River Valley that you can't see from a car.</li>
+			<li>The Hood River area offers numerous wineries and <a href="https://www.google.com/search?q=vineyards+in+hood+river&sca_esv=528c5c4bd4df70c5&udm=local&biw=1365&bih=876&sxsrf=AKL5yDh1b65HwRc1LP2cTSSSzd0cdiHQIw%3A1796690267528&ei=W1EXa-bfH6290PEPrJHq2AE&ved=2ahUKEwim-arpyMKYAxWtHjQIHayIGhsQ4dUDegQIBhAP&uact=5&oq=vineyards+in+hood+river&gs_lp=EhZnd3Mtd2l6LW1vZGVsZXNzLWxvY2FsIhd2aW5leWFyZHMgaW4gaG9vZCByaXZlcjIEEAAYHjIEEAAYHjIGEAAYBRgeSK4YUIIGWO4VcAF4AJABAJgBP6AB4QOqAQE5uAEDyAEA-AEBmAIKoAL9A8ICChAAGIAEGIoFGEPCAgUQABiABMICBhAAGAcYHsICBhAAGAgYHsICBRAAGO8FwgIIEAAYCBgHGB7CAggQABgFGAcYHsICCBAAGIkFGKIEwgIIEAAYgAQYogTCAgsQABiABBiKBRiGA5gDAIgGAZIHAjEwoAePK7IHATm4B_gDwgcFMC44LjLIBxOACAE&sclient=gws-wiz-modeless-local" target="_blank" rel="noopener noreferrer">vineyards</a> to visit.</li>
+		</ul>
 	</div>
 </div>
 
@@ -2451,7 +2453,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="https://behindtheviewfinder.com/content/images/2026/03/tamanawas1.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ><br></a>
 	
-	<a href="https://www.google.com/maps/place/Tamanawas+Falls+Trailhead/@45.4910759,-121.7053493,10.46z/data=!4m6!3m5!1s0x54be03a16bba0bf5:0x9a61009fcac8a860!8m2!3d45.3971787!4d-121.5715891!16s%2Fg%2F1tfrx6fg?entry=ttu&g_ep=EgoyMDI1MTAyOS4yIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a>
+		<a href="https://www.google.com/maps/place/Tamanawas+Falls+Trailhead/@45.4910759,-121.7053493,10.46z/data=!4m6!3m5!1s0x54be03a16bba0bf5:0x9a61009fcac8a860!8m2!3d45.3971787!4d-121.5715891!16s%2Fg%2F1tfrx6fg?entry=ttu&g_ep=EgoyMDI1MTAyOS4yIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a>
 	</div>
 </div>
 
@@ -2529,7 +2531,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 		<a href="https://www.google.com/maps/place/Trillium+Lake+Day+Use/Picnic+Area/@45.3760312,-122.3921056,9.5z/data=!4m6!3m5!1s0x54be186825aa9cd7:0x3febef90a6908058!8m2!3d45.2670897!4d-121.738463!16s/g/1hc6crk72?entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
 	</div>
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
-		<a href="https://i0.wp.com/johncarroutdoors.com/wp-content/uploads/2025/11/5005362.jpg?resize=1024%2C683&ssl=1" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a>
+		<a href="https://images.locationscout.net/2026/06/trillium-lake-usa-zn50.webp?h=1400&q=80" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a>
 	</div>
 </div>
 
@@ -2626,11 +2628,11 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="https://res.cloudinary.com/sagacity/image/upload/v1436993282/0815-tumalo-falls_qqjhtu.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	Short hikes from parking lot for views of some of the Falls.<br><br>
+		Short hikes from parking lot for views of some of the Falls.<br><br>
 
-	Free entrance with NPS Pass (part of the Deschutes National Forest)<br><br>
+		Free entrance with NPS Pass (part of the Deschutes National Forest)<br><br>
 
-	<a href="https://www.google.com/maps/place/Tumalo+Falls/@44.9619712,-123.9568708,7.58z/data=!4m6!3m5!1s0x54b8b10ed248cd3f:0x25fba35d1e66310f!8m2!3d44.0339557!4d-121.5668789!16s/m/0jk_w2g?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
+		<a href="https://www.google.com/maps/place/Tumalo+Falls/@44.9619712,-123.9568708,7.58z/data=!4m6!3m5!1s0x54b8b10ed248cd3f:0x25fba35d1e66310f!8m2!3d44.0339557!4d-121.5668789!16s/m/0jk_w2g?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
 	</div>
 </div>
 
@@ -2662,10 +2664,10 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="https://sos.oregon.gov/blue-book/explore/PublishingImages/Newberrypage318.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	These are several of the rocks I picked up at this volcanic monument site. I am sure there is even more variety present:<br>
-	<a href="images-nw/photo-east-rocks.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
+		These are several of the rocks I picked up at this volcanic monument site. I am sure there is even more variety present:<br>
+		<a href="images-nw/photo-east-rocks.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	* The Newberry National Volcanic Monument is probably the <b>distance limit</b> for a comfortable day round trip from Beaverton. Any further south and you should consider a place for the night or a very long day (and nighttime return to Beaverton).
+		* The Newberry National Volcanic Monument is probably the <b>distance limit</b> for a comfortable day round trip from Beaverton. Any further south and you should consider a place for the night or a very long day (and nighttime return to Beaverton).
 	</div>
 </div>
 
@@ -2696,21 +2698,21 @@ Traveling south of Eugene (about 100 miles south of Portland) will likely result
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="images-nw/photo-2024-crater-lake.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-	The site is inaccessible and closed during the Winter due to accumulated snow. It reopens late Spring when the roads can finally be cleared for the public.<br><br>
+		The site is inaccessible and closed during the Winter due to accumulated snow. It reopens late Spring when the roads can finally be cleared for the public.<br><br>
 
-	<b>Above</b> photo was taken during our June 2024 road trip to Eastern OR. They had just opened the park after clearing snow from the entry roads.<br><br>
+		<b>Above</b> photo was taken during our June 2024 road trip to Eastern OR. They had just opened the park after clearing snow from the entry roads.<br><br>
 
-	A <a href="images-nw/photo-south-crater-lake-mmp-1998.jpg" target="_blank" rel="noopener noreferrer">1998 photo</a> of Mary and the boys at Crater Lake<br><br>
+		A <a href="images-nw/photo-south-crater-lake-mmp-1998.jpg" target="_blank" rel="noopener noreferrer">1998 photo</a> of Mary and the boys at Crater Lake<br><br>
 
-	On a return trip from Crater Lake, <a href="https://www.thetravel.com/waldo-lake-oregon-dead-ringer-for-crater-lake-national-park/" target="_blank" rel="noopener noreferrer">Waldo Lake</a> might be worth stopping by to compare the 2 lakes.<br><br>
+		On a return trip from Crater Lake, <a href="https://www.thetravel.com/waldo-lake-oregon-dead-ringer-for-crater-lake-national-park/" target="_blank" rel="noopener noreferrer">Waldo Lake</a> might be worth stopping by to compare the 2 lakes.<br><br>
 
-	<a href="https://www.kuhl.com/borninthemountains/things-to-do-crater-lake-national-park" target="_blank" rel="noopener noreferrer">Best things To Do At Crater Lake</a><br><br>
+		<a href="https://www.kuhl.com/borninthemountains/things-to-do-crater-lake-national-park" target="_blank" rel="noopener noreferrer">Best things To Do At Crater Lake</a><br><br>
 
-	Free entrance with NPS Pass<br><br>
+		Free entrance with NPS Pass<br><br>
 
-	<a href="https://www.google.com/maps/place/Crater+Lake+National+Park/@44.1186908,-123.8770564,7.21z/data=!4m6!3m5!1s0x54c6170840e5e339:0x902bf2e1452fe3a3!8m2!3d42.9294762!4d-122.1279394!16zL20vMDE3eXk0?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
+		<a href="https://www.google.com/maps/place/Crater+Lake+National+Park/@44.1186908,-123.8770564,7.21z/data=!4m6!3m5!1s0x54c6170840e5e339:0x902bf2e1452fe3a3!8m2!3d42.9294762!4d-122.1279394!16zL20vMDE3eXk0?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
 
-	Crater Lake is doable in one day, but you will likely get exhausted by the end of the long day (with the freeway and highway driving).
+		Crater Lake is doable in one day, but you will likely get exhausted by the end of the long day (with the freeway and highway driving).
 	</div>
 </div>
 
@@ -2772,20 +2774,20 @@ Traveling south of Eugene (about 100 miles south of Portland) will likely result
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		Free entrance with NPS Pass. I heard recently from someone who went down there that the park is now so popular that the state now has a <span class="timed-use-txt">timed use permit</span> reservation system for visitors. The secret is out on this place!<br><br>
 
-	These 2 maps show the route from Hwy 101 to the park entrance:
+		These 2 maps show the route from Hwy 101 to the park entrance:
 
-	<ul>
-		<li><a href="images-nw/map-south-fern-canyon.jpg" target="_blank" rel="noopener noreferrer">National Park Service map</a> (partial)<a href=""></li>
-		<li><a href="https://www.google.com/maps/dir/41.3211935,-124.0392194/41.4004724,-124.0656121/@41.3510852,-124.036575,12.54z/data=!4m2!4m1!3e0?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a> This map starts focused on the central Redwoods National Park. Zoom out to see the area in context of CA and OR.</li>
-	</ul>
+		<ul>
+			<li><a href="images-nw/map-south-fern-canyon.jpg" target="_blank" rel="noopener noreferrer">National Park Service map</a> (partial)<a href=""></li>
+			<li><a href="https://www.google.com/maps/dir/41.3211935,-124.0392194/41.4004724,-124.0656121/@41.3510852,-124.036575,12.54z/data=!4m2!4m1!3e0?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a> This map starts focused on the central Redwoods National Park. Zoom out to see the area in context of CA and OR.</li>
+		</ul>
 	
-	The park was used for a <a href="https://s.hdnux.com/photos/60/64/06/12796320/4/ratio16x9_1920.jpg" target="_blank" rel="noopener noreferrer">scene</a> in The Lost World (2nd Jurassic Park movie). Scene looks impressive, but in reality there is no roam for huge dinosours to easily move in the narrow Fern Canyon. The limits of AI.<br><br>
+		The park was used for a <a href="https://s.hdnux.com/photos/60/64/06/12796320/4/ratio16x9_1920.jpg" target="_blank" rel="noopener noreferrer">scene</a> in The Lost World (2nd Jurassic Park movie). Scene looks impressive, but in reality there is no roam for huge dinosours to easily move in the narrow Fern Canyon. The limits of AI.<br><br>
 	
-	<a href="images-fern-canyon-travel/photo-fern-canyon-2009e.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
+		<a href="images-fern-canyon-travel/photo-fern-canyon-2009e.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 	
-	I think just the 7 mile drive from Hwy 101 to the beach is an experience in itself. About two thirds of the way to the park, we took a mid-day photo of Max under the forest tree canopy (<b>above</b>). So dark I had to use the camera flash.<br><br>
+		I think just the 7 mile drive from Hwy 101 to the beach is an experience in itself. About two thirds of the way to the park, we took a mid-day photo of Max under the forest tree canopy (<b>above</b>). So dark I had to use the camera flash.<br><br>
 
-	More comments about and photos of Fern Canyon at bottom of this page.
+		More comments about and photos of Fern Canyon at bottom of this page.
 	</div>
 </div>
 
@@ -2807,7 +2809,7 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 			<li>Port Townsend</li>
 			<li>Seattle</li>
 			<li>Victoria, British Columbia</li>
-			<li>Various islands accessed by ferries. Some are rural or trail oriented. Some hold larger cities. Bainbridge Island is an upscale residential area.</li>
+			<li>Various islands accessed by ferries. Some are rural or trail oriented. Some hold larger cities. Bainbridge Island opposite Seattle is an <a href="https://ssl.cdn-redfin.com/photo/1/mbphotov3/351/genMid.2527351_0.jpg" target="_blank" rel="noopener noreferrer">upscale residential</a> area.</li>
 			<li>Whale watching (primarily, but not limited to orcas)</li>
 			<li>The area is home to 2 large naval bases (Naval Submarine Base Bangor and Naval Air Station Whidbey Island) along with US Coast Guard facilities.</li>
 			<li>Whidbey Island includes 8 different state parks.</li>
@@ -2936,7 +2938,7 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 </div>
 
 
-<div id="SiteBox-Combined"><div id="SubSiteTitleBox-Full"><p class="SiteBoxTitle-Full-txt">>Space Needle in Seattle</p></div>
+<div id="SiteBox-Combined"><div id="SubSiteTitleBox-Full"><p class="SiteBoxTitle-Full-txt">Space Needle in Seattle</p></div>
 	<div id="SubSiteBox-Left"; class="top-align-box"; >
 		Area <span class="f2">G</span> - 150 miles north of Beaverton <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"><br><br>
 
@@ -2993,13 +2995,13 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 
 		<a href="https://qph.cf2.quoracdn.net/main-qimg-f771fd4305312d018ee072ad155d8fe1-pjlq" target="_blank" rel="noopener noreferrer">Map</a> of the ferry routes.<br><br>
 
-		The ferries are used daily for commuters who live on the islands and Port Townsend to commute to/from Seattle for their jobs. Kind of like commuting on the bus or subway in a big city. A pricey but, different kind of lifestyle.<br><br>
+		The ferries are used daily for residents who live on the islands and Port Townsend to <a href="https://www.kitsapsun.com/gcdn/presto/2022/02/18/PBKS/d6de61f6-3e2b-4a19-9a28-2dc4299c0283-walkway.jpg?crop=2992,2244,x400,y0" target="_blank" rel="noopener noreferrer">commute</a> to/from Seattle for their jobs. Kind of like commuting on the bus or subway in a big city. A pricey but, different kind of lifestyle.<br><br>
 
 		Tickets (cost varies)<br>
 		~20/car+driver plus ~$6-$11 per passenger<br><br>
 		Unfortunately these are costs <u>per</u> trip... not a daily pass!<br><br>
 	
-	The ferry from Port Angeles to Victoria, BC is different experience. Most of the Sound ferries are smaller commuting ships. The one to Victoria is a <a href="https://visitorinvictoria.ca/wp-content/uploads/2015/01/BC-Ferries.jpg" target="_blank" rel="noopener noreferrer">large ocean going vessel</a>. You can feel the effects of tidal influences and weather. It is a 20 mile trip across the Straight of Juan de Fuca.
+		The ferry from Port Angeles to Victoria, BC is different experience. Most of the Sound ferries are smaller commuting ships. The one to Victoria is a <a href="https://visitorinvictoria.ca/wp-content/uploads/2015/01/BC-Ferries.jpg" target="_blank" rel="noopener noreferrer">large ocean going vessel</a>. You can feel the effects of tidal influences and weather. It is a 20 mile trip across the Straight of Juan de Fuca.
 	</div>
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="https://petfriendlytravel.com/wp-content/uploads/2018/04/WashingtonStateFerries.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a>
@@ -3182,9 +3184,9 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="https://joeyisatraveler.com/wp-content/uploads/2023/06/bc949-269825973_10151635196884944_8842160295475366903_n-1024x768.webp" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 	
-	Years ago I was very impressed with the Natural History displays at this museum. I remember the entry escalator going up to the museum hanging over my head just beyond my reach was a huge blue whale. Awe-inspiring first impression. But, I cannot find that display in recent museum photos.<br><br>
+		Years ago I was very impressed with the Natural History displays at this museum. I remember the entry escalator going up to the museum hanging over my head just beyond my reach was a huge blue whale. Awe-inspiring first impression. But, I cannot find that display in recent museum photos.<br><br>
 
-	<a href="https://www.google.com/maps/place/Royal+BC+Museum/@48.1244826,-124.0535081,8.83z/data=!4m6!3m5!1s0x548f74912454eed5:0x246213ff354f5ae9!8m2!3d48.4198111!4d-123.3674497!16zL20vMDRta3hz?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
+		<a href="https://www.google.com/maps/place/Royal+BC+Museum/@48.1244826,-124.0535081,8.83z/data=!4m6!3m5!1s0x548f74912454eed5:0x246213ff354f5ae9!8m2!3d48.4198111!4d-123.3674497!16zL20vMDRta3hz?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
 	</div>
 </div>
 
@@ -3335,10 +3337,7 @@ A few interesting articles... I found these well after putting together this pag
 I mentioned this <a href="https://citybop.com/oregon/columbia-river-maritime-museum" target="_blank" rel="noopener noreferrer">web site</a> above. It contains quite a few of the sites reviewed on this web page. See the left side of the page for a list of links.</p><br>
 
 
-<div id="SiteBox-Combined">
-	<div id="SubSiteTitleBox-Full">
-		<p class="SiteBoxTitle-Full-txt">The Late Purchase</p>
-	</div>
+<div id="SiteBox-Combined"><div id="SubSiteTitleBox-Full"><p class="SiteBoxTitle-Full-txt">The Late Purchase</p></div>
 	<div id="SubSiteBox-Left"; class="top-align-box"; >
 		Not to make a local sales plug, but more than once I have watched first time visitor friends to the	Northwest end their visit wishing that had purchased so and so travel nick nack during their trip when they had the chance.<br><br>
 
@@ -3392,9 +3391,9 @@ I mentioned this <a href="https://citybop.com/oregon/columbia-river-maritime-mus
 		<a href="https://www.themandagies.com/wp-content/uploads/2020/10/Fern-Canyon-Redwoods-National-Park-Northern-California-Road-Trip-The-Mandagies-58-scaled.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 	<td valign="top" width="50%">
 	<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2_34oD5aynXgElK29QmU8reYj9q5t4v7hoFV3YRCF-sn5qfMfJH0VNkU&s=10" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
-</table>
+	</table>
 
- <table width="100%"><i>A late note: If you think I cherry-picked the best pics of Fern Canyon for this web page, look over a <a href="https://www.google.com/search?q=fern+canyon&sca_esv=568381026&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjo7a6ln8eBAxXFOn0KHesQDPsQ_AUoAnoECAYQBA&biw=1255&bih=936&dpr=0.9" target="_blank" rel="noopener noreferrer">Google pic search</a> of the location. Every pic is breathtaking.</i></table>
+	<table width="100%"><i>A late note: If you think I cherry-picked the best pics of Fern Canyon for this web page, look over a <a href="https://www.google.com/search?q=fern+canyon&sca_esv=568381026&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjo7a6ln8eBAxXFOn0KHesQDPsQ_AUoAnoECAYQBA&biw=1255&bih=936&dpr=0.9" target="_blank" rel="noopener noreferrer">Google pic search</a> of the location. Every pic is breathtaking.</i></table>
 </div>
 
 &nbsp;<hr size="8" noshade color="#0000FF" width="85%"><br>
