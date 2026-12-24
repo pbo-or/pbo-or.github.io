@@ -130,7 +130,7 @@ mask-image: linear-gradient(to bottom, black 80%, transparent 100%); }
 /* Set higher than your longest expected text */
 -webkit-mask-image: none; mask-image: none; }
 
-.read-more-btn			{margin-top: 10px; padding: 8px 14px; background-color: #0000ff; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 13px; }
+.read-more-btn			{margin-top: 10px; padding: 9px 14px; background-color: #0000ff; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 13px; }
 
 .read-more-btn:hover	{background-color: #3552f7; }
 
@@ -160,6 +160,7 @@ mask-image: linear-gradient(to bottom, black 80%, transparent 100%); }
 <a href="#top" class="back-to-top" aria-label="Back to top">↑ Top</a>
 
 <div id="Content">
+<br>
 <p class="site-header-txt"><a href="https://pbo-or.github.io/nw-travel1.shtml"><span class="area-header-txt">Northwest Travel Sites</span></a></p> 
 
 <p style="text-align: center">Last update: December 23, 2026</p>
@@ -973,14 +974,13 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 </div>
 
 
-<div id="SiteBox-Combined"><div id="SubSiteTitleBox-Full"><p class="SiteBoxTitle-Full-txt">Northwest Bridges</p></div>
+<div id="SiteBox-Combined"><div id="SubSiteTitleBox-Full"><p class="SiteBoxTitle-Full-txt">Northwest Bridges<br>
+	<span style="font-weight: normal; font-family: Tahoma; font-size: 10pt; ">(These bridges are throughout most of Oregon and the Northwest)</span></p></div>
 	<div id="SubSiteBox-Left"; class="top-align-box"; >
-		These bridges are throughout most of Oregon and the Northwest.<br><br>
-	
 		This web page is a decent collection of covered bridges in the Eugene area (about 100 miles south of Beaverton):<br><br>
-
+	
 		<a href="https://bestofthenorthwest.com/12-covered-bridges-to-tour-in-autumn/" target="_blank" rel="noopener noreferrer">12 Covered Bridges to Tour in Autumn</a><br><br>
-
+	
 		<img border="0" src="https://assets.simpleviewinc.com/simpleview/image/upload/c_fill,f_jpg,g_xy_center,h_809,q_65,w_639,x_599,y_316/v1/clients/lanecounty-redesign/Pengra_Covered_Bridge_a3782a52-4a38-4996-93b1-c0f0150c64be.jpg" class="responsive-img">
 	</div>
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
@@ -1092,7 +1092,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 		
 		<span style="background-color: #FFFF00"><a href="JavaScript:doExpand(SpruceGooseBox)">The Move</a></span> <img src="images-general/down-arrow.svg" class="static-icon" />.<br>
 		<div id="SpruceGooseBox" style="display: none; background-color: rgb(248, 248, 186)""; >
-			<span style="text-align: left">I recall in early 1993 when the Spruce Goose was moved from Long Beach, CA to McMinnville in major sections (fuselage, wings, tail/rudder). The trip was over 1,000 miles over <a href="https://thatoregonlife.com/wp-content/uploads/2024/01/The-Spruce-Goose-making-its-way-to-its-new-home-in-Oregon-in-1992.-Photo-via-the-Evergreen-Aviation-And-Space-Museum-Facebook-page.jpg" target="_blank" rel="noopener noreferrer">roads</a> and on <a href="https://www.robertnovell.com/wp-content/uploads/2014/08/Oregon-City-Staging.jpg" target="_blank" rel="noopener noreferrer">barges</a>. Prior to the move the sections were shrink-wrapped. The sections were so big most power lines along the transport route had to be temporarily relocated. The entire 4.5 month voyage was subject of numerous news stories.</span>
+			<span style="text-align: left">I recall in early 1993 when the Spruce Goose was moved from Long Beach, CA to McMinnville in major sections (fuselage, wings, tail/rudder). Prior to the move the sections were shrink-wrapped. The trip was over 1,000 miles over <a href="https://thatoregonlife.com/wp-content/uploads/2024/01/The-Spruce-Goose-making-its-way-to-its-new-home-in-Oregon-in-1992.-Photo-via-the-Evergreen-Aviation-And-Space-Museum-Facebook-page.jpg" target="_blank" rel="noopener noreferrer">roads</a> and on <a href="https://www.robertnovell.com/wp-content/uploads/2014/08/Oregon-City-Staging.jpg" target="_blank" rel="noopener noreferrer">barges</a>. The sections were so big most power lines along the transport route had to be temporarily relocated. The entire 4.5 month voyage was subject of numerous news stories.</span>
 		</div><br>		
 		
 		Visited the Evergreen Air and Space Museum with the boys after the Spruce Goose had arrived. They had a variety of aircraft at the time. Now they have 3 times the number of <a href="https://youngberghill.com/wp-content/uploads/2020/10/bigstock-Mcminnville-Oregon-Aug-268364620.jpg" target="_blank" rel="noopener noreferrer">aircraft</a> in 2 huge <a href="https://i0.wp.com/hobletsonthego.com/wp-content/uploads/2019/05/Evergreen-Air-Museum-61.jpg?fit=1280%2C1280&ssl=1" target="_blank" rel="noopener noreferrer">buildings</a>.<br><br>
@@ -1762,7 +1762,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 		</div>
 				</div>
 
-				<button class="read-more-btn" id="readMoreBtn">Continue Reading</button>
+				<button class="read-more-btn" id="readMoreBtn">Continue Reading about Bayocean</button>
 			</div>
 			
 						
@@ -3421,17 +3421,17 @@ I mentioned this <a href="https://citybop.com/oregon/columbia-river-maritime-mus
 	
 	<table width="100%">
 	<td valign="top" width="50%">
-		Well worth the 2-3 hour stop over visit while heading north from CA to OR.<br><br>
+			Well worth the 2-3 hour stop over visit while heading north from CA to OR.<br><br>
 
-		From the Hwy 101 turnoff to the last parking lot is about 7 miles. This access road has some very thick tree cover so relying on a Smartphone GPS for most of the road trip might not be reliable. The drive itself is worth a leisurely pace. Count on need for a car wash after the visit (dust).<br><br>
+			From the Hwy 101 turnoff to the last parking lot is about 7 miles. This access road has some very thick tree cover so relying on a Smartphone GPS for most of the road trip might not be reliable. The drive itself is worth a leisurely pace. Count on need for a car wash after the visit (dust).<br><br>
 
-		The canyon entrance is about 1/4 mile north of the last north beach parking lot.<br><br>
+			The canyon entrance is about 1/4 mile north of the last north beach parking lot.<br><br>
 
-		Make sure to go on a mid-week day to avoid any crowds.<br><br>
+			Make sure to go on a mid-week day to avoid any crowds.<br><br>
 	
-		<a href="https://www.themandagies.com/wp-content/uploads/2020/10/Fern-Canyon-Redwoods-National-Park-Northern-California-Road-Trip-The-Mandagies-58-scaled.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
-	<td valign="top" width="50%">
-	<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2_34oD5aynXgElK29QmU8reYj9q5t4v7hoFV3YRCF-sn5qfMfJH0VNkU&s=10" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
+			<a href="https://www.themandagies.com/wp-content/uploads/2020/10/Fern-Canyon-Redwoods-National-Park-Northern-California-Road-Trip-The-Mandagies-58-scaled.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
+		<td valign="top" width="50%">
+		<a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2_34oD5aynXgElK29QmU8reYj9q5t4v7hoFV3YRCF-sn5qfMfJH0VNkU&s=10" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 	</table>
 
 	<table width="100%"><i>A late note: If you think I cherry-picked the best pics of Fern Canyon for this web page, look over a <a href="https://www.google.com/search?q=fern+canyon&sca_esv=568381026&tbm=isch&source=lnms&sa=X&ved=2ahUKEwjo7a6ln8eBAxXFOn0KHesQDPsQ_AUoAnoECAYQBA&biw=1255&bih=936&dpr=0.9" target="_blank" rel="noopener noreferrer">Google pic search</a> of the location. Every pic is breathtaking.</i></table>
@@ -3469,7 +3469,5 @@ Fin<br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 	btn.style.display = 'none';         // Makes the button disappear
 	});
 </script>
-
-<button id="read-more-btn" onclick="revealText()">Continue Reading about Bayocean</button><span id="more-text"></span>
 
 </div></body></html>
