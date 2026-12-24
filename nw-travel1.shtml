@@ -27,21 +27,21 @@ img				{max-width: 100%; max-height: 100%; object-fit: contain; /* 4. Constrain 
 
 #NAVBox			{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 768px; height: auto; }
 
-#WeatherBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 8px; width: 812px; height: auto; }
+#WeatherBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 8px; width: 768px; height: auto; }
 
-#TravelBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 8px; width: 700px; height: auto; }
+#ResourcesBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 8px; width: 600px; height: auto; }
 
-#TravelOptionsBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 8px; width: 700px; height: auto; }
+#TravelChoicesBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 8px; width: 600px; height: auto; }
 
-#MAXBox			{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 768px; height: auto; }
+#MAXBox			{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 600px; height: auto; }
 
-#StateParksBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 768px; height: auto; }
+#StateParksBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 650px; height: auto; }
 
 #TidesBox			{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 700px; height: auto; }
 
 #RoseFestivalBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437px; height: auto; }
 
-#NPSLogoBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 465px; height: auto; }
+#NPSPassBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 465px; height: auto; }
 
 #USSMissouriBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437px; height: auto; }
 
@@ -81,58 +81,54 @@ img				{max-width: 100%; max-height: 100%; object-fit: contain; /* 4. Constrain 
 
 html				{scroll-behavior: smooth; }
 
-.back-to-top		{position: fixed; bottom: 20px; right: 20px; z-index: 99; background-color: #00a700; padding: 12px 16px; border-radius: 6px; font-family: Tahoma; font-size: 14px; }
+.back-to-top				{position: fixed; bottom: 20px; right: 20px; z-index: 99; background-color: #00a700; padding: 12px 16px; border-radius: 6px; font-family: Tahoma; font-size: 14px; }
 
-.back-to-top:hover	{background-color: #00e100; }
+.back-to-top:hover			{background-color: #00e100; }
 
+#SiteBoxTitle-Full			{border-radius: 10px; text-align: left; border: 0px solid #0066FF; padding: 8px; width: 924px; }
 
+#SiteBox-Combined			{border-radius: 10px; text-align: left; border: 1px solid #0066FF; padding: 0px; width: 938px; }
 
-#SiteBoxTitle-Full		{border-radius: 10px; text-align: left; border: 0px solid #0066FF; padding: 8px; width: 924px; }
-
-#SiteBox-Combined		{border-radius: 10px; text-align: left; border: 1px solid #0066FF; padding: 0px; width: 938px; }
-
-#SubSiteTitleBox-Full	{border-radius: 10px; margin-left: auto; margin-right: auto; text-align: center; border: 0px solid #0066FF; padding: 8px; width: 924px; }
+#SubSiteTitleBox-Full		{border-radius: 10px; margin-left: auto; margin-right: auto; text-align: center; border: 0px solid #0066FF; padding: 8px; width: 924px; }
 
 #SubSiteBox-Left, #SubSiteBox-Right	{border-radius: 10px; margin-left: auto; margin-right: auto; text-align: left; border: 0px solid #0066FF; padding: 8px; width: 450px; display: inline-block; }
 
-#SubSiteBox-Full		{border-radius: 10px; margin-left: auto; margin-right: auto; text-align: left; border: 0px solid #0066FF; padding: 8px; width: 924px; }
+#SubSiteBox-Full			{border-radius: 10px; margin-left: auto; margin-right: auto; text-align: left; border: 0px solid #0066FF; padding: 8px; width: 924px; }
 
-.SiteBoxTitle-Full		{background-color: #1ad531; }
+.SiteBoxTitle-Full			{background-color: #1ad531; }
 
-.site-header-txt		{text-align: center; font-size: 11pt; font-weight: bold; }
+.site-header-txt			{text-align: center; font-size: 11pt; font-weight: bold; }
 
-.SiteBoxTitle-Full-txt	{ }
+.SiteBox-Combined-txt		{font-size: 11pt; }
 
-.SiteBox-Combined-txt	{font-size: 11pt; }
-
-.SiteBoxTitle-Full-txt	{font-size: 11pt; font-weight: bold; text-align: center; }
+.SiteBoxTitle-Full-txt		{font-size: 11pt; font-weight: bold; text-align: center; }
 
 .SubSiteTitleBox-Full-txt	{font-size: 11pt; font-weight: bold; }
 
-.SubSiteBox-Left-txt	{font-size: 11pt; }
+.SubSiteBox-Left-txt		{font-size: 11pt; }
 
-.SubSiteBox-Right-txt	{font-size: 11pt; }
+.SubSiteBox-Right-txt		{font-size: 11pt; }
 
 
 /*  Continue Reading button with faded text... */
-.article-container		{max-width: 920px; font-family: Tahoma; }
+.article-container			{max-width: 920px; font-family: Tahoma; }
 
 /* Collapsed state: limits height and fades out the bottom */
-.text-content			{max-height: 342px; overflow: hidden; position: relative; transition: max-height 0.4s ease;
+.text-content				{max-height: 342px; overflow: hidden; position: relative; transition: max-height 0.4s ease;
     
 /* Fades the text itself to transparent at the bottom (works on any background!) */
 -webkit-mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
 mask-image: linear-gradient(to bottom, black 80%, transparent 100%); }
 
 /* Expanded state: removes height limit and removes the fade */
-.text-content.expanded	{max-height: 1000px; 
+.text-content.expanded		{max-height: 1000px;
 
 /* Set higher than your longest expected text */
 -webkit-mask-image: none; mask-image: none; }
 
-.read-more-btn			{margin-top: 10px; padding: 9px 14px; background-color: #0000ff; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 13px; }
+.read-more-btn				{margin-top: 10px; padding: 9px 14px; background-color: #0000ff; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 13px; }
 
-.read-more-btn:hover	{background-color: #3552f7; }
+.read-more-btn:hover		{background-color: #3552f7; }
 
 -->
 </style>
@@ -163,7 +159,7 @@ mask-image: linear-gradient(to bottom, black 80%, transparent 100%); }
 <br>
 <p class="site-header-txt"><a href="https://pbo-or.github.io/nw-travel1.shtml"><span class="area-header-txt">Northwest Travel Sites</span></a></p> 
 
-<p style="text-align: center">Last update: December 23, 2026</p>
+<p style="text-align: center">Last update: December 24, 2026</p>
 
 <p style="text-align: center"><img border="0" src="images-nw/map-nw-general.jpg" width="608" height="auto" style="border: 0px solid black; box-shadow: 8px 8px 12px #999"></p><br>
 
@@ -231,8 +227,8 @@ mask-image: linear-gradient(to bottom, black 80%, transparent 100%); }
 	<blockquote>
 		<img border="0" src="images-nw/symbol-tix.svg" class="static-nav-icon"><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">Various parks charge a parking or entrance fee. But we now have 2 park passes:</span>
 		<ul><ul style="list-style-type: disc">
-			<li>America The Beautiful Pass for <span style="background-color: #FFFF00"><a href="JavaScript:doExpand(NPSLogoBox)">National Parks Service</a></span><img src="images-general/down-arrow.svg" class="static-icon" /> (NPS) and Federal Recreational Lands. Got it as part of a senior citizen lifetime pass. Provides free parking for the owner of the pass and free entry for up to three others in the car. Already recouped half of the Pass cost during a recent road trip that included Crater Lake.<br>
-			<div id="NPSLogoBox" style="display: none; >
+			<li>America The Beautiful Pass for <span style="background-color: #FFFF00"><a href="JavaScript:doExpand(NPSPassBox)">National Parks Service</a></span><img src="images-general/down-arrow.svg" class="static-icon" /> (NPS) and Federal Recreational Lands. Got it as part of a senior citizen lifetime pass. Provides free parking for the owner of the pass and free entry for up to three others in the car. Already recouped half of the Pass cost during a recent road trip that included Crater Lake.<br>
+			<div id="NPSPassBox" style="display: none"; >
 				<span style="text-align: left"><img src="https://prod-ibis-green.s3.us-west-2.amazonaws.com/drupal9-production/public/styles/product_card/public/images/2024-12/Senior%20Lifetime_Front.png.webp?itok=4C8thWi5" style="width: 300px; height: auto;" >&nbsp;&nbsp;&nbsp;<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/US-NationalParkService-Logo.svg/1920px-US-NationalParkService-Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" style="width: 150px; height: auto;" ></span>
 			</div></li>
 			<li>Recently acquired a 10 year free parking pass for <b>Oregon State Parks</b> as part of a program offered to vets with disabilities.</li>
@@ -273,27 +269,26 @@ mask-image: linear-gradient(to bottom, black 80%, transparent 100%); }
 </div>
 
 
-<p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(TravelBox)">Area Resources</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
-<div id="TravelBox" style="display: none">
+<p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(ResourcesBox)">Area Resources</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
+<div id="ResourcesBox" style="display: none">
 	Travel Oregon Visitor Guide: <a href="https://issuu.com/traveloregon2019/docs/2023tovg" target="_blank" rel="noopener noreferrer">issuu.com/traveloregon2019/docs/2023tovg</a><br>
 	Includes many of the locations mentioned below and lots more.<br><br>
 
 	Oregon Scenic Byways: <a href="https://issuu.com/traveloregon2019/docs/scenicbywaysguide_english" target="_blank" rel="noopener noreferrer">issuu.com/traveloregon2019</a><br>
 	Travel corridors and routes to see sites.<br><br>
 
-	A site that reaffirms many of my entries below:<br>
-	<a href="https://smalltownwashington.com/best-day-trips-from-portland-oregon/" target="_blank" rel="noopener noreferrer">smalltownwashington.com/best-day-trips-from-portland-oregon</a><br><br>
+	A site that reaffirms many of my entries below: <a href="https://smalltownwashington.com/best-day-trips-from-portland-oregon/" target="_blank" rel="noopener noreferrer">smalltownwashington.com/best-day-trips-from-portland-oregon</a><br><br>
 
-	After I worked up the below list of Portland sites, I found this web page. Again reaffirms many of my site choices:<br>
+	After I worked up the below list of Portland sites, I found this web page. Again reaffirms many of my site choices: 
 	<a href="https://citybop.com/things-to-do-in-portland-oregon" target="_blank" rel="noopener noreferrer">citybop.com/things-to-do-in-portland-oregon</a>. On this page scroll down to see <b>Oregon Trips</b> in the left sidebar. These selections coincide with many of the sites on this Travel web page.<br><br>
 
-	I thought this map with some exaggerated relief really helped define the topography in the Northwest:<br>
+	I thought this map with some exaggerated relief really helped define the topography in the Northwest: 
 	<a href="images-nw/map-relief.JPG" class="responsive-img" target="_blank" rel="noopener noreferrer">NW Relief Map</a><br>
 </div>
 
 
-<p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(TravelOptionsBox)">Travel Choices... more than one option</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
-<div id="TravelOptionsBox" style="display: none">
+<p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(TravelChoicesBox)">Travel Choices... more than one option</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
+<div id="TravelChoicesBox" style="display: none">
 	<b>For options of traveling around the area, there are various choices:</b><br>
 
 		<ul>
@@ -337,8 +332,8 @@ These are the best of web pages with lists and maps of the various state parks t
 
 <table width="100%"><p style="text-align: center";><b>Oregon State Parks</b></p>
 			<td valign="top" width="9%" text-align="center"></td>
-		<td valign="top" width="19%" text-align="center"><img src="https://www.fws.gov/sites/default/files/2023-02/Oregon%20State%20parks%20logo1.png" style="width: 120px; height: auto;" ></td>
-	<td valign="top" width="72%"><br>
+		<td valign="top" width="25%" text-align="center"><img src="https://www.fws.gov/sites/default/files/2023-02/Oregon%20State%20parks%20logo1.png" style="width: 120px; height: auto;" ></td>
+	<td valign="top" width="66%"><br>
 	<a href="https://stateparks.oregon.gov/index.cfm?do=v.publications" target="_blank" rel="noopener noreferrer">Oregon State Parks Guide</a><br>
 	<a href="https://en.wikipedia.org/wiki/List_of_Oregon_state_parks" target="_blank" rel="noopener noreferrer">Wikipedia-List of Oregon state parks</a><br>
 	<a href="https://www.alltrails.com/us/oregon/state-parks" target="_blank" rel="noopener noreferrer">Best state parks in Oregon</a><br><br>
@@ -347,9 +342,9 @@ These are the best of web pages with lists and maps of the various state parks t
 </table>
 
 <table width="100%"><p style="text-align: center";><b>Washington State Parks</b></p>
-			<td valign="top" width="7%" text-align="center"></td>
-		<td valign="top" width="20%"><span style="text-align: center";><img src="https://s3.us-east-1.amazonaws.com/files.galaxydigital.com/4572/agency/166100.jpg?20241026225057" style="width: 150px; height: auto;" ></span></td>
-	<td valign="top" width="75%"><br><br><br>
+			<td valign="top" width="9%" text-align="center"></td>
+		<td valign="top" width="25%"><span style="text-align: center";><img src="https://s3.us-east-1.amazonaws.com/files.galaxydigital.com/4572/agency/166100.jpg?20241026225057" style="width: 150px; height: auto;" ></span></td>
+	<td valign="top" width="66%"><br><br><br>
 	<a href="https://stateparks.com/washington_parks_and_recreation_destinations.html" target="_blank" rel="noopener noreferrer">Washington State Parks</a><br>
 	<a href="https://en.wikipedia.org/wiki/List_of_Washington_state_parks" target="_blank" rel="noopener noreferrer">Wikipedia-List of Washington state parks</a><br>
 	<a href="https://waparks.org/interactive-state-park-map/" target="_blank" rel="noopener noreferrer">State Parks of Washington</a><br>
@@ -517,7 +512,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 
 		Recently PDX has received kudos for being rated as the best airport in the country by the Washington Post. This is clearly due to the recent airport remodel. Refreshing experience during arrival or departure.<br><br>
 
-		<a href="https://www.google.com/maps/place/Portland+International+Airport/@45.5372092,-122.8088936,11.04z/data=!4m6!3m5!1s0x5495a0aa74dc20d1:0x5bda7693380e5c3d!8m2!3d45.5852698!4d-122.5917184!16zL20vMDEzd2pt?hl=en&entry=ttu&g_ep=EgoyMDI1MDYyOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a> (this link is provided for reference of where the airport is in relation to the city). Our home is about 11 miles southwest of the airport just outside of Beaverton.<br><br>
+		<a href="https://www.google.com/maps/place/Portland+International+Airport/@45.5372092,-122.8088936,11.04z/data=!4m6!3m5!1s0x5495a0aa74dc20d1:0x5bda7693380e5c3d!8m2!3d45.5852698!4d-122.5917184!16zL20vMDEzd2pt?hl=en&entry=ttu&g_ep=EgoyMDI1MDYyOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a> This link is provided for reference of where the airport is in relation to the city). Our home is about 11 miles southwest of the airport just outside of Beaverton.<br><br>
 
 		When traveling from PDX to Beaverton, as you approach downtown on the I-84 freeway, you will see a long standing Portland landmark... the <a href="https://listingsprod.blob.core.windows.net/ourlistings-usa/2e7a5a3a-3c59-4dcf-9c90-4bc116eedd28/b3e2c3c1-dbd5-4cb2-8065-9f7418fa3116-w" target="_blank" rel="noopener noreferrer">White Stag</a> sign was originally installed in 1940. Over the last 80+ years, the original sign has gone through several changes. Best viewed at night when <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK7EQhw-4-yDUWWu4bIgOhQVv7MdANFb3bFLZmPNXXewwSWN8NN1VICvI&s=10" target="_blank" rel="noopener noreferrer">lit up</a>.
 	</div>
@@ -1157,7 +1152,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	</div>
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		Hillsboro: <a href="https://www.google.com/maps/place/Hillsboro+Downtown+Station/@45.5231742,-122.9764116,12.92z/data=!4m6!3m5!1s0x54951b7eb6d234e5:0x92b5a1c69a7e4d36!8m2!3d45.5199199!4d-122.9856063!16s%2Fg%2F11kp9nbxcr?entry=ttu&g_ep=EgoyMDI1MDkxMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a><br>
-		<a href="https://tualatinvalley.org/wp-content/uploads/2023/10/downtown-station-hillsboro.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
+		<a href="https://cloudfront-us-east-1.images.arcpublishing.com/advancelocal/BQMFBIGA2VCOPB6HBTITUW3KPY.JPG" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 	
 		Another option is sushi track. 2 decent local places we have been to:
 
@@ -1254,7 +1249,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 		<a href="https://www.google.com/maps/place/Astoria,+OR+97103/@46.1431822,-124.2080408,9.21z/data=!4m6!3m5!1s0x54937b440995fb8b:0xf7dd72f1a11b8abf!8m2!3d46.1878841!4d-123.8312534!16zL20vMHRzcw?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
 
 		<span style="background-color: #FFFF00"><a href="JavaScript:doExpand(USSMissouriBox)">USS Missouri</a></span> <img src="images-general/down-arrow.svg" class="static-icon" />.<br>
-		<div id="USSMissouriBox"; style="display: none; background-color: rgb(248, 248, 186); >
+		<div id="USSMissouriBox" style="display: none; background-color: rgb(248, 248, 186);">
 			<span style="text-align: left">In 1998, the USS Missouri (BB-63) was taking its final voyage (pulled by tugs) to Hawaii for permanent display. After departing Bremerton, WA it made a stop in Astoria docking at the pier that cruise ships now use. I remember so desperately wanting to see the ship. The boys and I drove up to Astoria to see a line a half mile long to get on the ship. With boys aged 3 and 7, I knew there was no way I could wait in line for hours. I ended up only getting photos from a distance including from high ground above the ship.<br>
 			<a href="images-nw/photo-1998-USS-missouri-in-astoria.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br></span>
 		</div><br>
