@@ -114,7 +114,7 @@ html				{scroll-behavior: smooth; }
 .SubSiteBox-Right-txt	{font-size: 11pt; }
 
 
-/*  Continue Reading button with faded text */
+/*  Continue Reading button with faded text... */
 .article-container		{max-width: 920px; font-family: Tahoma; }
 
 /* Collapsed state: limits height and fades out the bottom */
@@ -162,7 +162,7 @@ mask-image: linear-gradient(to bottom, black 80%, transparent 100%); }
 <div id="Content">
 <p class="site-header-txt"><a href="https://pbo-or.github.io/nw-travel1.shtml"><span class="area-header-txt">Northwest Travel Sites</span></a></p> 
 
-<p style="text-align: center">Last update: December 22, 2026</p>
+<p style="text-align: center">Last update: December 23, 2026</p>
 
 <p style="text-align: center"><img border="0" src="images-nw/map-nw-general.jpg" width="608" height="auto" style="border: 0px solid black; box-shadow: 8px 8px 12px #999"></p><br>
 
@@ -258,7 +258,7 @@ mask-image: linear-gradient(to bottom, black 80%, transparent 100%); }
 
 	Click on a photo to go to a larger online version of the same photo. To close the photo and return to this page in Edge and Firefox on a laptop or PC, enter <span style="background-color: #000000; padding: 1px 6px 2px 4px; border-radius: 6px; color: #ffffff;">Cntl</span>+<span style="background-color: #000000; padding: 1px 5px 2px 5px; border-radius: 6px; color: #ffffff;">W</span> or close the browser tab for the photo <b>OR</b> (on a Smartphone or tablet) click the browser navigation Back Arrow.<br><br>
 
-	This web page uses HTML & CSS coding. I have not yet figured out to make it user-friendly to all Smartphones and some tablet browsers. So it is best viewed with a laptop or PC screen with a mainstream browser. Using your default browser on your phone or tablet might show some unexpected results.
+	This web page uses HTML & CSS coding. I have not yet figured out to make it user-friendly to all Smartphones and some tablet browsers. So it is best viewed with a laptop or PC screen with a mainstream browser. Using your default browser on your phone or tablet might show some unexpected results (such as having to reduce the size of very large opened photos to properly view them).
 </div><br>
 
 <p style="text-align: center">Supplemental information:</p>
@@ -469,7 +469,39 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 
 		<a href="https://www.google.com/maps/place/Pittock+Mansion/@45.5532168,-122.7575121,12.04z/data=!4m6!3m5!1s0x549509920bd06f53:0xbfea2f6e1ea1c0fa!8m2!3d45.5252061!4d-122.7162689!16zL20vMDI5bXFt?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
 
+		Pittock Mansion is mentioned in the Forest Park site box below.<br><br>
+
 		An interesting note: Mary is a docent for Pittock Mansion giving architecture tours.
+	</div>
+</div>
+
+
+<div id="SiteBox-Combined"><div id="SubSiteTitleBox-Full"><p class="SiteBoxTitle-Full-txt">Forest Park</p></div>
+	<div id="SubSiteBox-Left"; class="top-align-box"; >
+		Area <span class="f2">A</span> - Portland West Hills - 4 miles east of Beaverton <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon"><br><br>
+
+		Within the City of Portland, this is one of the largest city parks in the country. About 8 miles long in the West Hills above Portland.<br><br>
+
+		Local features include:
+
+		<ul>
+			<li>70 miles of recreational trails. The <a href="https://www.portland.gov/parks/nature/trails" target="_blank" rel="noopener noreferrer">Wildwood Trail</a> runs the length of the park with lots of zigzags. Trail maps are about 2/3 the way down this linked web page.</li>
+			<li>Some trails are in the area right above downtown going around and near various open <a href="https://images.squarespace-cdn.com/content/v1/61eb640f60360a71b6ced4e7/538b61b5-6b8c-4803-9ea9-b0c656745742/IMG_0255.jpg" target="_blank" rel="noopener noreferrer">water reservoirs</a>.</li>
+			<li><a href="https://www.travelportland.com/attractions/oregon-zoo/" target="_blank" rel="noopener noreferrer">Oregon Zoo</a> (largest zoo in the State). This zoo has several unique distinctions making a visit worth consideration. Parking and admission charges are pricey. However, the Zoo and Vietnam Memorial (next bullet) are easily accesible by elevator to the MAX tunnel station 260 feet <a href="https://assets.goaaa.com/image/upload/w_2208,c_fit,q_auto,f_auto/v1647565507/singularity-migrated-images/max-station-washington-park-portland-via-magazine_0_0.jpg.jpg" target="_blank" rel="noopener noreferrer">below ground</a>. <img border="0" src="images-nw/symbol-max.svg" class="static-nav-icon"></li>
+			<li>Close to the zoo entrance is <a href="https://cdn.wedding-spot.com/images/venues/5488/Hoyt-Arboretum-Wedding-Portland-OR-3.jpg" target="_blank" rel="noopener noreferrer">The Garden of Solace</a>, a Vietnam Veterans of Oregon Memorial.</li>
+			<li><a href="https://en.wikipedia.org/wiki/Hoyt_Arboretum" target="_blank" rel="noopener noreferrer">Hoyt Arboretum</a> is a smaller park within Forest Park includes 12 miles of trails the various resting areas [<a href="https://images.squarespace-cdn.com/content/v1/61eb640f60360a71b6ced4e7/4100dd4a-a76e-464a-b53b-aa1655a5568f/IMG_4486.jpg" target="_blank" rel="noopener noreferrer">1</a>,<a href="https://images.squarespace-cdn.com/content/v1/61eb640f60360a71b6ced4e7/9dee6572-2888-4f16-85e3-a4035b77ce3d/IMG_8418.jpg" target="_blank" rel="noopener noreferrer">2</a>] in preserved dense forest of Douglas-fir and other trees and wildlife. Arboretum <a href="https://www.hoytarboretum.org/wp-content/uploads/2020/01/Hoyt_Map_Web.pdf">map</a> (PDF). Admission is free. City paid parking applies at the Visitor Center.</li>
+			<li>The <a href="https://www.atlasobscura.com/places/the-witches-castle-portland-oregon" target="_blank" rel="noopener noreferrer">Witch's Castle</a>.</li>
+			<li>Various city <a href="https://bucketeer-d57e4b8a-9958-49c4-a7a0-a1659858cb32.s3.amazonaws.com/public/brightspot-inline/26/1b/36e26c05bbd7ceaef0381b22638a/bmm-7580.jpg" target="_blank" rel="noopener noreferrer">viewpoints</a><br></li>
+		</ul>
+	</div>
+	<div id="SubSiteBox-Right"; class="top-align-box"; >
+		<a href="https://traveloregon.com/wp-content/uploads/2022/11/2022NovOut_ForestPark_Balch.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
+
+		Trail access to the above Pittock Mansion, International Rose Test Garden, Japanese Garden.<br><br>
+
+		In 2026 the claymation movie <a href="https://www.datocms-assets.com/153672/1778539405-ww_pruecurtis_still_16x9_2560x1440px_72dpi_rgb.jpg" target="_blank" rel="noopener noreferrer">Wildwood</a> came out to theaters. The movie includes multiple Portland and Oregon sites like Forest Park, downtown Portland, Pittock Mansion, Cannon Beach and others.<br><br>
+
+		<a href="https://www.google.com/maps/place/Forest+Park,+Portland,+OR/@45.5669557,-122.8310655,13z/data=!3m1!4b1!4m6!3m5!1s0x549508625bfff2bb:0x756139b66bc75974!8m2!3d45.582969!4d-122.7994574!16zL20vMGR6Y2M4?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
 	</div>
 </div>
 
@@ -610,36 +642,6 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 		<a href="https://cdn11.bigcommerce.com/s-7eepw5u9z2/product_images/uploaded_images/mox-portland-gallery.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
 		<a href="https://www.google.com/maps/place/Mox+Boarding+House/@45.5190433,-122.7049851,13.92z/	data=!3m1!5s0x549509f61faf63ab:0xf56f2c15da39b721!4m6!3m5!1s0x54950bc588b59197:0x4e3df2ae5cea44ea!8m2!3d45.5228943!4d-122.6909013!16s/g/11h5rys6zq?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
-	</div>
-</div>
-
-
-<div id="SiteBox-Combined"><div id="SubSiteTitleBox-Full"><p class="SiteBoxTitle-Full-txt">Forest Park</p></div>
-	<div id="SubSiteBox-Left"; class="top-align-box"; >
-		Area <span class="f2">A</span> - Portland West Hills - 4 miles east of Beaverton <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon"><br><br>
-
-		Within the City of Portland, this is one of the largest city parks in the country. About 8 miles long in the West Hills above Portland.<br><br>
-
-		Local features include:
-
-		<ul>
-			<li>70 miles of recreational trails. The <a href="https://www.portland.gov/parks/nature/trails" target="_blank" rel="noopener noreferrer">Wildwood Trail</a> runs the length of the park with lots of zigzags. Trail maps are about 2/3 the way down this linked web page.</li>
-			<li>Some trails are in the area right above downtown going around and near various open <a href="https://images.squarespace-cdn.com/content/v1/61eb640f60360a71b6ced4e7/538b61b5-6b8c-4803-9ea9-b0c656745742/IMG_0255.jpg" target="_blank" rel="noopener noreferrer">water reservoirs</a>.</li>
-			<li><a href="https://www.travelportland.com/attractions/oregon-zoo/" target="_blank" rel="noopener noreferrer">Oregon Zoo</a> (largest zoo in the State). This zoo has several unique distinctions making a visit worth consideration. Parking and admission charges are pricey. However, the Zoo and Vietnam Memorial (next bullet) are easily accesible by elevator to the MAX tunnel station 260 feet <a href="https://assets.goaaa.com/image/upload/w_2208,c_fit,q_auto,f_auto/v1647565507/singularity-migrated-images/max-station-washington-park-portland-via-magazine_0_0.jpg.jpg" target="_blank" rel="noopener noreferrer">below ground</a>. <img border="0" src="images-nw/symbol-max.svg" class="static-nav-icon"></li>
-			<li>Close to the zoo entrance is <a href="https://cdn.wedding-spot.com/images/venues/5488/Hoyt-Arboretum-Wedding-Portland-OR-3.jpg" target="_blank" rel="noopener noreferrer">The Garden of Solace</a>, a Vietnam Veterans of Oregon Memorial.</li>
-			<li><a href="https://en.wikipedia.org/wiki/Hoyt_Arboretum" target="_blank" rel="noopener noreferrer">Hoyt Arboretum</a> is a smaller park within Forest Park includes 12 miles of trails the various resting areas [<a href="https://images.squarespace-cdn.com/content/v1/61eb640f60360a71b6ced4e7/4100dd4a-a76e-464a-b53b-aa1655a5568f/IMG_4486.jpg" target="_blank" rel="noopener noreferrer">1</a>,<a href="https://images.squarespace-cdn.com/content/v1/61eb640f60360a71b6ced4e7/9dee6572-2888-4f16-85e3-a4035b77ce3d/IMG_8418.jpg" target="_blank" rel="noopener noreferrer">2</a>] in preserved dense forest of Douglas-fir and other trees and wildlife. Arboretum <a href="https://www.hoytarboretum.org/wp-content/uploads/2020/01/Hoyt_Map_Web.pdf">map</a> (PDF). Admission is free. City paid parking applies at the Visitor Center.</li>
-			<li>The <a href="https://www.atlasobscura.com/places/the-witches-castle-portland-oregon" target="_blank" rel="noopener noreferrer">Witch's Castle</a>.</li>
-			<li>Various city <a href="https://bucketeer-d57e4b8a-9958-49c4-a7a0-a1659858cb32.s3.amazonaws.com/public/brightspot-inline/26/1b/36e26c05bbd7ceaef0381b22638a/bmm-7580.jpg" target="_blank" rel="noopener noreferrer">viewpoints</a><br></li>
-		</ul>
-	</div>
-	<div id="SubSiteBox-Right"; class="top-align-box"; >
-		<a href="https://images.squarespace-cdn.com/content/v1/57ab97d4bebafb5f25bea357/1559338031984-I2S5WC5YQKFY9E9IAG7U/FP_04.jpg?format=1000w" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
-
-		Trail access to the above Pittock Mansion, International Rose Test Garden, Japanese Garden.<br><br>
-
-		In 2026 the claymation movie <a href="https://www.datocms-assets.com/153672/1778539405-ww_pruecurtis_still_16x9_2560x1440px_72dpi_rgb.jpg" target="_blank" rel="noopener noreferrer">Wildwood</a> came out to theaters. The movie includes multiple Portland and Oregon sites like Forest Park, downtown Portland, Pittock Mansion, Cannon Beach and others.<br><br>
-
-		<a href="https://www.google.com/maps/place/Forest+Park,+Portland,+OR/@45.5669557,-122.8310655,13z/data=!3m1!4b1!4m6!3m5!1s0x549508625bfff2bb:0x756139b66bc75974!8m2!3d45.582969!4d-122.7994574!16zL20vMGR6Y2M4?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
 	</div>
 </div>
 
@@ -2289,7 +2291,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 
 		<a href="https://vistahouse.com" target="_blank" rel="noopener noreferrer">vistahouse.com</a><br><br>
 
-		View of the Columbia River Gorge<br><br>
+		Crown Point sets about 700 feet above the Columbia River with East and West views of the Columbia River Gorge.<br><br>
 
 		The building itself is only open very limited hours.<br><br>
 
