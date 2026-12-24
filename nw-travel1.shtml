@@ -109,7 +109,6 @@ html				{scroll-behavior: smooth; }
 
 .SubSiteBox-Right-txt		{font-size: 11pt; }
 
-
 /*  Continue Reading button with faded text... */
 .article-container			{max-width: 920px; font-family: Tahoma; }
 
@@ -279,7 +278,7 @@ mask-image: linear-gradient(to bottom, black 80%, transparent 100%); }
 
 	A site that reaffirms many of my entries below: <a href="https://smalltownwashington.com/best-day-trips-from-portland-oregon/" target="_blank" rel="noopener noreferrer">smalltownwashington.com/best-day-trips-from-portland-oregon</a><br><br>
 
-	After I worked up the below list of Portland sites, I found this web page. Again reaffirms many of my site choices: 
+	<i>After</i> I worked up the below list of Portland sites, I found this web page. Reaffirms many of my site choices: 
 	<a href="https://citybop.com/things-to-do-in-portland-oregon" target="_blank" rel="noopener noreferrer">citybop.com/things-to-do-in-portland-oregon</a>. On this page scroll down to see <b>Oregon Trips</b> in the left sidebar. These selections coincide with many of the sites on this Travel web page.<br><br>
 
 	I thought this map with some exaggerated relief really helped define the topography in the Northwest: 
@@ -481,7 +480,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 		Local features include:
 
 		<ul>
-			<li>70 miles of recreational trails. The <a href="https://www.portland.gov/parks/nature/trails" target="_blank" rel="noopener noreferrer">Wildwood Trail</a> runs the length of the park with lots of zigzags. Trail maps are about 2/3 the way down this linked web page.</li>
+			<li>70 miles of recreational trails. The <a href="www.portland.gov/parks/documents/forest-park-trails-map/download" target="_blank" rel="noopener noreferrer">Wildwood Trail</a> runs the length of the park with lots of zigzags. Trail maps are about 2/3 the way down this linked PDF.</li>
 			<li>Some trails are in the area right above downtown going around and near various open <a href="https://images.squarespace-cdn.com/content/v1/61eb640f60360a71b6ced4e7/538b61b5-6b8c-4803-9ea9-b0c656745742/IMG_0255.jpg" target="_blank" rel="noopener noreferrer">water reservoirs</a>.</li>
 			<li><a href="https://www.travelportland.com/attractions/oregon-zoo/" target="_blank" rel="noopener noreferrer">Oregon Zoo</a> (largest zoo in the State). This zoo has several unique distinctions making a visit worth consideration. Parking and admission charges are pricey. However, the Zoo and Vietnam Memorial (next bullet) are easily accesible by elevator to the MAX tunnel station 260 feet <a href="https://assets.goaaa.com/image/upload/w_2208,c_fit,q_auto,f_auto/v1647565507/singularity-migrated-images/max-station-washington-park-portland-via-magazine_0_0.jpg.jpg" target="_blank" rel="noopener noreferrer">below ground</a>. <img border="0" src="images-nw/symbol-max.svg" class="static-nav-icon"></li>
 			<li>Close to the zoo entrance is <a href="https://cdn.wedding-spot.com/images/venues/5488/Hoyt-Arboretum-Wedding-Portland-OR-3.jpg" target="_blank" rel="noopener noreferrer">The Garden of Solace</a>, a Vietnam Veterans of Oregon Memorial.</li>
@@ -848,7 +847,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 			<li>After previously seeing some photos, I was intent on visiting the library. Free entry to the public (strict silence enforced). I was very impressed with the modern architecture. Link/photos <b>right</b>.</li>
 			<li>I found it almost surreal to wander the library and seeing an occasional <a href="https://www.collegiosantanselmo.com/wp-content/uploads/2022/10/Mount-Angel-Abbey-Library-1.jpg" target="_blank" rel="noopener noreferrer">Benedictine monk</a> clad in block robe sitting studying materials at a desk.</li>
 			<li>The library content has a unique focus, but I did find a couple of sections of interest to me.</li>
-			<li>The Abbey itself was an impressive church structure (<b>right</b>).</li>
+			<li>The Abbey itself is an impressive church structure (<b>right</b>).</li>
 			<li>In the basement of the Abbey was a small <a href="https://www.atlasobscura.com/places/mount-angel-abbey-museum" target="_blank" rel="noopener noreferrer">museum</a> with all sorts of artifacts and stuffed animals. Worth the 20 minutes to wander through.</li>
 			<li>At the north end of the campus is an interesting Abbey <a href="https://www.mountangelabbey.org/wp-content/uploads/IMG_5204-web-crop-1550359683-1600x800.jpg" target="_blank" rel="noopener noreferrer">store</a> selling various niche items (for a monastery). Akin to the gift store at the Portland Rose Garden (focused on all things roses).</li>
 			<li>In the same building is a nice <a href="https://bestofthenorthwest.com/wp-content/uploads/2019/02/Screen-Shot-2019-02-19-at-1.18.04-PM.png" target="_blank" rel="noopener noreferrer">coffee shop</a> with various tables to sit at. The coffee smelled impressive. <img border="0" src="images-nw/symbol-coffee.svg" class="static-nav-icon"></li>
@@ -879,7 +878,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 
 		<a href="https://www.thecraftsmanbungalow.com/frank-lloyd-wright-gordon-house/" target="_blank" rel="noopener noreferrer">thecraftsmanbungalow.com/frank-lloyd-wright-gordon-house</a><br><br>
 
-		The only Frank Lloyd Wright house in Oregon.<br><br>
+		The only Frank Lloyd Wright house in Oregon. FLW Usonian houses were <a href="https://upload.wikimedia.org/wikipedia/commons/1/13/Gordon_House.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" target="_blank" rel="noopener noreferrer">designed</a> to be an affordable, <a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/0b/7d/8f/front-view-of-frank-loyd.jpg?w=1200&h=1200&s=1" target="_blank" rel="noopener noreferrer">organic architectural</a> style. But, I have read that most Usonian homes by Wright never reached the threshold of 'affordable' for average households.<br><br>
 
 		It was originally built in Wilsonville overlooking the Willamette River about 21 miles to the north of its current location. When new owners bought the house from the original owners, they wanted to tear it down to build their own house on the parcel. Luckily, a conversancy group got involved to save and move the house in 4 major sections to Silverton in 2001. Since then it has been refurbished and looks <a href="https://media.podpage.com/podcasts/12838055713794/tinymce/ac842f70-f7d7-470d-83b2-d0d4c7ca26eb.jpg" target="_blank" rel="noopener noreferrer">impressive</a>.<br><br>
 
@@ -1511,26 +1510,26 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 		
 		<a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/18/4e/3b/caption.jpg?w=1200&h=1200&s=1" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 	
-		When I review web sites about Seaside, I am struck by the number of extensive references to areas and sites <u>around</u> Seaside (that I have mentioned elsewhere on this web page).<br><br>
-	
-		<a href="https://www.google.com/maps/place/Seaside+Beach+Oregon/@45.9186498,-123.39639,8.88z/data=!4m6!3m5!1s0x5494a1bb7ebe6c3b:0x41db894896f19593!8m2!3d45.9931529!4d-123.930876!16s%2Fg%2F11c1nqgyyt?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a>
-	</div>
-	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		Things to see/do in Seaside include:<br>
 
 		<ul>
-			<li>The Turnaround (<b>left</b> and <b>below</b>). This is the symbolic end of the Lewis and Clark Trail. If Seaside is only a brief coastal stop heading south, driving to The Turnaround is worth 10-15 minute drive away from Hwy 101. View of the beach. In the middle of the turnaround is a bronze monument depicting Meriwether Lewis and William Clark. It commemorates their 4,000 mile, 18 month journey.</li> 
+			<li>The Turnaround (<b>above</b> and <b>right</b>). This is the symbolic end of the Lewis and Clark Trail. If Seaside is only a brief coastal stop heading south, driving to The Turnaround is worth 10-15 minute drive away from Hwy 101. View of the beach. In the middle of the turnaround is a bronze monument depicting Meriwether Lewis and William Clark. It commemorates their 4,000 mile, 18 month journey.</li> 
 	
 			<li><a href="https://kessiworld.com/wp-content/uploads/2022/04/Kessiworld-Promenade-2.jpeg" target="_blank" rel="noopener noreferrer">The Promenade</a> is the 1.5 mile concrete walkway adjacent to the beach. See the beach, but don't get the sand that comes with walking on the beach.</li>
-		
+		</ul>
+	</div>
+	<div id="SubSiteBox-Right"; class="top-align-box"; >
+		<ul>
 			<li>The town is known for various classic tourist activities such as shops, arcades, ice cream spots, restaurants and the Seaside Aquarium.</li>
-		
+			<li>In the next below Cannon Beach site box, you will find Bruce's Candy Kitchen, a nostalgic respectable candy store. However, Seaside has it own heavy competition at <a href="https://www.seasidecandyman.com/" target="_blank" rel="noopener noreferrer">Seaside Candyman</a>. They have a <a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/46/80/87/salt-water-taffy.jpg?w=1200&h=1200&s=1" target="_blank" rel="noopener noreferrer">huge selection</a> of salt water taffy and a lot of sugar specialites to fill you up. Tough decision to chose.</li>
 			<li>At the south side of Seaside is <a href="https://www.oceanviewresort.com/wp-content/themes/ocean_view_resort/images/resort-beach.jpg" target="_blank" rel="noopener noreferrer">Tillamook Head</a>, a major promontory 1,000 to 1,200 feet above the Pacific Ocean. It is located within Ecola State Park (next 2 Site Boxes). There is a 12+ mile <a href="https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESvgEBxCJF1ydfyWuHWGosaLyV_tDMTVtkURlvy7vb7n5CJ3px-AX_iDQWyo289koAMdBlMC0oucPhGe8jwHN30qT_TzEQdrwH5Z0YpfO0AeGKN1i_dOM0qzTELStndyG_VozKpRH0qyRCFZ9-JiEAcdbnpt7gWe8OW-MYrnH22C5PmbhhZ1OcEqMa5YHmJGMffxVuozAcKG5c89Y0WQld7kb8wJH0o55v4Gya85VlqmRl5yoY77eIt8b46iSeCepR&ved=2ahUKEwjUl9f-5rKYAxUrEzQIHRoYLYAQFnoECBwQAQ&uoh=2&usg=AOvVaw2lqVVTYDhNRc91Fz-zBH4t" target="_blank" rel="noopener noreferrer">trail</a> connecting Seaside to Cannon Beach. Probably too long for most (or even a day trip to the beach), but it is broken into shorter segments for day hikes.</li>
-		
 			<li>En route to Tillamook Head parking area is Seaside Cove. It is a small beach area with a small parking lot. It provides a decent <a href="https://www.beachconnection.net/news/seas_cove_purp.jpg" target="_blank" rel="noopener noreferrer"> view of the ocean and back north to Seaside</a>.</li>
 		</ul>
+		When I review web sites about Seaside, I am struck by the number of extensive references to areas and sites <u>around</u> Seaside (that I have mentioned elsewhere on this web page).<br><br>
 		
-		<a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/07/eb/a2/6a/beach-in-the-early-morning.jpg?w=1000&h=-1&s=1" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a>
+		<a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/07/eb/a2/6a/beach-in-the-early-morning.jpg?w=1000&h=-1&s=1" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
+		
+		<a href="https://www.google.com/maps/place/Seaside+Beach+Oregon/@45.9186498,-123.39639,8.88z/data=!4m6!3m5!1s0x5494a1bb7ebe6c3b:0x41db894896f19593!8m2!3d45.9931529!4d-123.930876!16s%2Fg%2F11c1nqgyyt?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a>
 	</div>
 </div>
 
@@ -3445,7 +3444,7 @@ I mentioned this <a href="https://citybop.com/oregon/columbia-river-maritime-mus
 Fin<br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 
 
-
+</div>
 
 <script>
 	document.querySelectorAll('.single-url-img').forEach(link => {link.querySelector('img').src = link.href; });
@@ -3465,4 +3464,4 @@ Fin<br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 	});
 </script>
 
-</div></body></html>
+</body></html>
