@@ -114,7 +114,7 @@ html				{scroll-behavior: smooth; }
 
 /* Collapsed state: limits height and fades out the bottom */
 .text-content				{max-height: 342px; overflow: hidden; position: relative; transition: max-height 0.4s ease;
-    
+
 /* Fades the text itself to transparent at the bottom (works on any background!) */
 -webkit-mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
 mask-image: linear-gradient(to bottom, black 80%, transparent 100%); }
@@ -657,7 +657,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	
 		<a href="https://www.google.com/maps/place/Voodoo+Doughnut/@45.5316106,-122.699692,13.5z/data=!4m6!3m5!1s0x5495a0ba93c48b87:0x65e3f357bbd909ab!8m2!3d45.5244637!4d-122.6504645!16s%2Fg%2F1tfc69yj?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a> (Eastside Portland store)<br><br>
 
-		The closest competition to Voodoo (and better donuts) is <a href="https://order.toasttab.com/online/blue-star-sw-jefferson-1701-sw-jefferson-st" target="_blank" rel="noopener noreferrer">Blue Star Donuts and Coffee</a>. Their flagship store is downtown just off the MAX line near Providence Park (Blue Star Donuts <a href="https://www.google.com/maps/place/Blue+Star+Donuts/@45.5201484,-122.7132089,13.25z/data=!4m6!3m5!1s0x54950a03190165b7:0x59e22bc4ca0bce31!8m2!3d45.5180645!4d-122.6915137!16s%2Fg%2F1hhgyld_f?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a>). <img border="0" src="images-nw/symbol-max.svg" class="static-nav-icon">
+		The closest competition to Voodoo (and better donuts) is <a href="https://order.toasttab.com/online/blue-star-sw-jefferson-1701-sw-jefferson-st" target="_blank" rel="noopener noreferrer">Blue Star Donuts and Coffee</a>. Their flagship store is downtown just off the MAX line near Providence Park. <a href="https://www.google.com/maps/place/Blue+Star+Donuts/@45.5201484,-122.7132089,13.25z/data=!4m6!3m5!1s0x54950a03190165b7:0x59e22bc4ca0bce31!8m2!3d45.5180645!4d-122.6915137!16s%2Fg%2F1hhgyld_f?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a> (Blue Star Donuts). <img border="0" src="images-nw/symbol-max.svg" class="static-nav-icon">
 	</div>
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="https://d1ralsognjng37.cloudfront.net/d5191a1c-53ad-476d-9552-9fb0a4f89c66.jpeg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a>
@@ -1086,7 +1086,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 		
 		<span style="background-color: #FFFF00"><a href="JavaScript:doExpand(SpruceGooseBox)">The Move</a></span> <img src="images-general/down-arrow.svg" class="static-icon" />.<br>
 		<div id="SpruceGooseBox" style="display: none; background-color: rgb(248, 248, 186)""; >
-			<span style="text-align: left">I recall in early 1993 when the Spruce Goose was moved from Long Beach, CA to McMinnville in major sections (fuselage, wings, tail/rudder). Prior to the move the sections were shrink-wrapped. The trip was over 1,000 miles over <a href="https://thatoregonlife.com/wp-content/uploads/2024/01/The-Spruce-Goose-making-its-way-to-its-new-home-in-Oregon-in-1992.-Photo-via-the-Evergreen-Aviation-And-Space-Museum-Facebook-page.jpg" target="_blank" rel="noopener noreferrer">roads</a> and on <a href="https://www.robertnovell.com/wp-content/uploads/2014/08/Oregon-City-Staging.jpg" target="_blank" rel="noopener noreferrer">barges</a>. The sections were so big most power lines along the transport route had to be temporarily relocated. The entire 4.5 month voyage was subject of numerous news stories.</span>
+			<span style="text-align: left">I recall in early 1993 when the Spruce Goose was moved from Long Beach, CA to McMinnville in <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa_UBvyl8K6XTt6dW5dwMwJKw02OrriOnymZolPLX_sUBzoQGi841SyXTv&s=10" target="_blank" rel="noopener noreferrer">major sections</a> (fuselage, wings, tail/rudder). Prior to the move the sections were shrink-wrapped. The trip was over 1,000 miles over <a href="https://thatoregonlife.com/wp-content/uploads/2024/01/The-Spruce-Goose-making-its-way-to-its-new-home-in-Oregon-in-1992.-Photo-via-the-Evergreen-Aviation-And-Space-Museum-Facebook-page.jpg" target="_blank" rel="noopener noreferrer">roads</a> and on <a href="https://www.robertnovell.com/wp-content/uploads/2014/08/Oregon-City-Staging.jpg" target="_blank" rel="noopener noreferrer">barges</a>. The sections were so big most power lines along the transport route had to be temporarily relocated. The entire 4.5 month voyage was subject of numerous <a href="https://www.statesmanjournal.com/gcdn/authoring/authoring-images/2025/02/25/PSAL/80308555007-statesman-journal-1993-02-26-page-35.jpg" target="_blank" rel="noopener noreferrer">news stories</a>.</span>
 		</div><br>		
 		
 		Visited the Evergreen Air and Space Museum with the boys after the Spruce Goose had arrived. They had a variety of aircraft at the time. Now they have 3 times the number of <a href="https://youngberghill.com/wp-content/uploads/2020/10/bigstock-Mcminnville-Oregon-Aug-268364620.jpg" target="_blank" rel="noopener noreferrer">aircraft</a> in 2 huge <a href="https://i0.wp.com/hobletsonthego.com/wp-content/uploads/2019/05/Evergreen-Air-Museum-61.jpg?fit=1280%2C1280&ssl=1" target="_blank" rel="noopener noreferrer">buildings</a>.<br><br>
@@ -1767,14 +1767,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 
 			Bayocean <a href=https://www.google.com/maps/place/Bayocean+Peninsula+Park/@45.516335,-123.9803377,12.33z/data=!4m6!3m5!1s0x54eb2d8d5ef47115:0xa6def43f9492b19f!8m2!3d45.5196241!4d-123.9475698!16s%2Fg%2F1q5bn3jt4?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a></span>
 		</div>
-				</div>
-
-				<button class="read-more-btn" id="readMoreBtn">Continue Reading about Bayocean</button>
-			</div>
-			
-						
-			
-			
+	</div><button class="read-more-btn" id="readMoreBtn">Continue Reading about Bayocean</button></div>
 	</div>
 </div>
 
@@ -2671,16 +2664,16 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 
 		About 30 minutes west of Bend<br><br>
 
-		<a href="https://www.oregonlive.com/resizer/kTpM7mmZeRP0VNNCVwTMdOoDVKk=/800x0/smart/cloudfront-us-east-1.images.arcpublishing.com/advancelocal/G4MCHORKMJHRXPBNAEJXOWZIKE.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a>
-	</div>
-	<div id="SubSiteBox-Right"; class="top-align-box"; >
-		<a href="https://www.freshoffthegrid.com/wp-content/uploads/Tumalo-Falls-lead.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
+		<a href="https://www.oregonlive.com/resizer/kTpM7mmZeRP0VNNCVwTMdOoDVKk=/800x0/smart/cloudfront-us-east-1.images.arcpublishing.com/advancelocal/G4MCHORKMJHRXPBNAEJXOWZIKE.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
 		Short hikes from parking lot for views of some of the Falls.<br><br>
 
 		Free entrance with NPS Pass (part of the Deschutes National Forest)<br><br>
 
 		<a href="https://www.google.com/maps/place/Tumalo+Falls/@44.9619712,-123.9568708,7.58z/data=!4m6!3m5!1s0x54b8b10ed248cd3f:0x25fba35d1e66310f!8m2!3d44.0339557!4d-121.5668789!16s/m/0jk_w2g?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a>
+	</div>
+	<div id="SubSiteBox-Right"; class="top-align-box"; >
+		<a href="https://www.freshoffthegrid.com/wp-content/uploads/Tumalo-Falls-lead.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a>
 	</div>
 </div>
 
