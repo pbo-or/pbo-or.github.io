@@ -39,17 +39,21 @@ img				{max-width: 100%; max-height: 100%; object-fit: contain; /* 4. Constrain 
 
 #TidesBox			{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 700px; height: auto; }
 
+#NPSPassBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 465px; height: auto; }
+
+#WillametteBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 400px; height: auto; }
+
 #RoseFestivalBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437px; height: auto; }
 
-#NPSPassBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 465px; height: auto; }
+#SpruceGooseBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 9px 9px 9px 9px; width: 437px; height: auto; }
 
 #USSMissouriBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 900px; height: auto; }
 
 #BayoceanBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 885px; height: auto; }
 
-#WillametteBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 400px; height: auto; }
+#HangerABox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437px; height: auto; }
 
-#SpruceGooseBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 9px 9px 9px 9px; width: 437px; height: auto; }
+#AshBox			{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437px; height: auto; }
 
 #CeliloBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437px; height: auto; }
 
@@ -58,8 +62,6 @@ img				{max-width: 100%; max-height: 100%; object-fit: contain; /* 4. Constrain 
 #SpiritLakeBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437px; height: auto; }
 
 #LasherBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437x; height: auto; }
-
-#AshBox			{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437px; height: auto; }
 
 .area-table		{background-color: #1ad531; }
 
@@ -244,16 +246,14 @@ mask-image: linear-gradient(to bottom, black 80%, transparent 100%); }
 		&nbsp;<img src="images-general/down-arrow.svg" class="static-icon" /><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">The <span style="background-color: #FFFF00; color: blue"><b>link</b></span> before this arrow is a dropdown box. Click on the link to expand the box.</span><br>
 	</blockquote>
 
-	Refresh browser to collapse dropdown box(es). If the dropdown box has a lot of text, collapsing the box may cause the page to shift and you may need to scroll to recover your original location.<br><br>
-	
-	I found a few online articles that compliment content on this web page. Sometimes the content either expires or is locked at the source. So, for simple viewing and access to the content, I converted them to simple PDF documents.<br><br> 
+	Refresh browser to collapse dropdown box(es). If the dropdown box has a lot of text, collapsing the box may cause the page to shift and you may need to scroll to recover your original location. I would just recommend clicking your browser Refresh <img src="images-nw/symbol-refresh1.svg" class="static-icon" /> button <span style="color: rgb(0, 115, 0); font-weight: bold;"><i>twice</i></span> to avoid the next reported web page challenge...<br><br>
 	
 	Most images on this page are uploaded directly from the Internet. If you have a less than 100% full speed Internet connection, you might see a placemark reading, "<b>XXXXXX Placemark</b>" instead of a photo. This can occur if you are trying to view the page on your phone. If you click Refresh, the missing photo should complete loading and appear. If the photo does not appear on this page, just click the <span style="color: blue; font-weight: bold;">XXXXXX Placemark</span> link and you can view the full sized photo.<br><br>
 	
-	The above Placemark also sometimes appears when you Refresh to collapse a dropbox. If it does happen, just click Refresh again.<br><br>
-
 	Click on a photo to go to a larger online version of the same photo. To close the photo and return to this page in Edge and Firefox on a laptop or PC, enter <span style="background-color: #000000; padding: 1px 6px 2px 4px; border-radius: 6px; color: #ffffff;">Cntl</span>+<span style="background-color: #000000; padding: 1px 5px 2px 5px; border-radius: 6px; color: #ffffff;">W</span> or close the browser tab for the photo <b>OR</b> (on a Smartphone or tablet) click the browser navigation Back Arrow.<br><br>
 
+	I found a few online articles that compliment content on this web page. Sometimes the content either expires or is locked at the source. So, for simple viewing and access to the content, I converted them to simple PDF documents.<br><br> 
+	
 	This web page uses HTML & CSS coding. I have not yet figured out to make it user-friendly to all Smartphones and some tablet browsers. So it is best viewed with a laptop or PC screen with a mainstream browser. Using your default browser on your phone or tablet might show some unexpected results (such as having to reduce the size of very large opened photos to properly view them).
 </div><br>
 
@@ -511,7 +511,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 
 		Recently PDX has received kudos for being rated as the best airport in the country by the Washington Post. This is clearly due to the recent airport remodel. Refreshing experience during arrival or departure.<br><br>
 
-		<a href="https://www.google.com/maps/place/Portland+International+Airport/@45.5372092,-122.8088936,11.04z/data=!4m6!3m5!1s0x5495a0aa74dc20d1:0x5bda7693380e5c3d!8m2!3d45.5852698!4d-122.5917184!16zL20vMDEzd2pt?hl=en&entry=ttu&g_ep=EgoyMDI1MDYyOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a> This link is provided for reference of where the airport is in relation to the city). Our home is about 11 miles southwest of the airport just outside of Beaverton.<br><br>
+		<a href="https://www.google.com/maps/place/Portland+International+Airport/@45.5372092,-122.8088936,11.04z/data=!4m6!3m5!1s0x5495a0aa74dc20d1:0x5bda7693380e5c3d!8m2!3d45.5852698!4d-122.5917184!16zL20vMDEzd2pt?hl=en&entry=ttu&g_ep=EgoyMDI1MDYyOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a> This link is provided for reference of where the airport is in relation to the city. Our home is about 11 miles southwest of the airport just outside of Beaverton.<br><br>
 
 		When traveling from PDX to Beaverton, as you approach downtown on the I-84 freeway, you will see a long standing Portland landmark... the <a href="https://listingsprod.blob.core.windows.net/ourlistings-usa/2e7a5a3a-3c59-4dcf-9c90-4bc116eedd28/b3e2c3c1-dbd5-4cb2-8065-9f7418fa3116-w" target="_blank" rel="noopener noreferrer">White Stag</a> sign was originally installed in 1940. Over the last 80+ years, the original sign has gone through several changes. Best viewed at night when <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK7EQhw-4-yDUWWu4bIgOhQVv7MdANFb3bFLZmPNXXewwSWN8NN1VICvI&s=10" target="_blank" rel="noopener noreferrer">lit up</a>.
 	</div>
@@ -610,7 +610,8 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 
 		Admission Adult $18 pp<br>
 		Seniors (62+) $17 pp<br>
-		During events and certain times of the year, admission is often a canned food donation.<br>
+		During events and certain times of the year, admission is often a canned food donation.<br><br>
+
 		Through the Washington County Cooperative Library Services, we can get an 'Adventure Pass' that admits two peple.<br><br> 
 
 		<a href="https://www.google.com/maps/place/Lan+Su+Chinese+Garden/@45.5134613,-122.7096976,12.92z/data=!4m6!3m5!1s0x5495a0aa781994ff:0x4c17e809751b3969!8m2!3d45.5256321!4d-122.6729955!16zL20vMDQxaGwx?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br>
@@ -657,7 +658,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	
 		<a href="https://www.google.com/maps/place/Voodoo+Doughnut/@45.5316106,-122.699692,13.5z/data=!4m6!3m5!1s0x5495a0ba93c48b87:0x65e3f357bbd909ab!8m2!3d45.5244637!4d-122.6504645!16s%2Fg%2F1tfc69yj?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a> (Eastside Portland store)<br><br>
 
-		The closest competition to Voodoo (and better donuts) is <a href="https://order.toasttab.com/online/blue-star-sw-jefferson-1701-sw-jefferson-st" target="_blank" rel="noopener noreferrer">Blue Star Donuts and Coffee</a>. Their flagship store is downtown just off the MAX line near Providence Park. <a href="https://www.google.com/maps/place/Blue+Star+Donuts/@45.5201484,-122.7132089,13.25z/data=!4m6!3m5!1s0x54950a03190165b7:0x59e22bc4ca0bce31!8m2!3d45.5180645!4d-122.6915137!16s%2Fg%2F1hhgyld_f?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a> (Blue Star Donuts). <img border="0" src="images-nw/symbol-max.svg" class="static-nav-icon">
+		The closest competition to Voodoo (and reportedly better donuts) is <a href="https://order.toasttab.com/online/blue-star-sw-jefferson-1701-sw-jefferson-st" target="_blank" rel="noopener noreferrer">Blue Star Donuts and Coffee</a>. Their flagship store is downtown just off the MAX line near Providence Park. <a href="https://www.google.com/maps/place/Blue+Star+Donuts/@45.5201484,-122.7132089,13.25z/data=!4m6!3m5!1s0x54950a03190165b7:0x59e22bc4ca0bce31!8m2!3d45.5180645!4d-122.6915137!16s%2Fg%2F1hhgyld_f?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a> (Blue Star Donuts). <img border="0" src="images-nw/symbol-max.svg" class="static-nav-icon">
 	</div>
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="https://d1ralsognjng37.cloudfront.net/d5191a1c-53ad-476d-9552-9fb0a4f89c66.jpeg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a>
@@ -789,7 +790,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 
 <div id="SiteBox-Combined"><div id="SubSiteTitleBox-Full"><p class="SiteBoxTitle-Full-txt">Willamette Falls and Museum of the Oregon Territory</p></div>
 	<div id="SubSiteBox-Left"; class="top-align-box"; >
-		Area <span class="f2">A</span> - 13 miles southeast of Beaverton<br><br>
+		Area <span class="f2">A</span> - Oregon City. 13 miles southeast of Beaverton<br><br>
 
 		<a href="https://www.oregon.com/index.php/attractions/willamette-falls" target="_blank" rel="noopener noreferrer">Willamette Falls</a> scenic viewpoint (oregon.com site)<br><br>
 
@@ -1262,13 +1263,6 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 </div>
 
 
-
-
-
-
-
-
-
 <div id="SiteBox-Combined"><div id="SubSiteTitleBox-Full"><p class="SiteBoxTitle-Full-txt">Astoria Column</p></div>
 	<div id="SubSiteBox-Left"; class="top-align-box"; >
 		Area <span class="f2">C</span> - In Astoria <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"><br><br>
@@ -1390,9 +1384,9 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	<div id="SubSiteBox-Left"; class="top-align-box"; >
 		Right on the Columbia River in Astoria almost under the Astoria-Megler Bridge connecting Oregon to Washington. Nice <a href="https://static.spotapps.co/website_images/ab_websites/107700_website/about_us_pg_slide3.jpg" target="_blank" rel="noopener noreferrer">dining</a> nearby. Or try a more <a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/14/6d/82/74/img20180831115035-largejpg.jpg?w=1200&h=1200&s=1" target="_blank" rel="noopener noreferrer">casual</a> restaurant for local beer and food.<br><br>
 		
-		<a href="https://www.confettitravelcafe.com/wp-content/uploads/2026/07/IMG_126952-Medium.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
-	
-		<a href="https://cannerypierhotel.com/" target="_blank" rel="noopener noreferrer">cannerypierhotel.com</a>
+		<a href="https://cannerypierhotel.com/" target="_blank" rel="noopener noreferrer">cannerypierhotel.com</a><br><br>
+		
+		<a href="https://www.confettitravelcafe.com/wp-content/uploads/2026/07/IMG_126952-Medium.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a>
 	</div>
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		We have stayed here a couple of times during Winter coastal storms. Surprising how easy it is to fall asleep to the heavy rain and wind. An interesting experience watching a distant tanker or container ship in the dark with its navigation lights on rumbling up the river <a href="https://beautifuloregon.com/wp-content/uploads/2023/05/astoria-megler-bridge-columbia-river-oregon-coast-landscape-photography-427-239-445-1200x800.jpg" target="_blank" rel="noopener noreferrer">under the bridge</a>.<br><br>
@@ -1800,11 +1794,17 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 
 		<a href="https://www.nps.gov/articles/us-naval-air-station-dirigible-hangar-b.htm" target="_blank" rel="noopener noreferrer">nps.gov/articles/us-naval-air-station-dirigible-hangar-b</a><br><br>
 
-		During WWII, Tillamook Naval Air Station headquartered various blimps to conduct anti-submarine patrols along the Oregon Coast. There used to be two big blimp hangars here (A & B). They were acknowledged to be among the largest wooden structures in the world. After the war, the Air Station closed.<br><br>
+		<a href="https://wandering-through-time-and-place.com/wp-content/uploads/2014/12/blimps-outside-hangar-tillamook-oregon.jpg" target="_blank" rel="noopener noreferrer">During WWII</a>, Tillamook Naval Air Station headquartered various blimps to conduct anti-submarine patrols along the Oregon Coast. There used to be two big blimp hangars here (A & B). They were acknowledged to be among the largest wooden structures in the world. After the war, the Air Station closed.<br><br>
 
-		Fall of 1992, <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy6bGqwSxnHBLsfoBZmOpqmZa-gWY98Cl-WmlZJu5GG1yovvyZGeQ8O44&s=10" target="_blank" rel="noopener noreferrer">Blimp Hangar A burned down</a>. At the time we were renting a house about 3 miles away. Mary had just got off her late hospital shift at 11pm and arrived home to tell me about it as she could see the fire directly down the highway from the house. I immediately drove down Hwy 101 and parked to observe the raging fire. It was so hot that sitting in my pickup about a mile away, I could feel the intense heat through the closed window.<br><br>
+		<span style="background-color: #FFFF00"><a href="JavaScript:doExpand(HangerABox)">The Fire</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /><br>
+		<div id="HangerABox" style="display: none; background-color: rgb(248, 248, 186)""; >
+			<span style="text-align: left">Fall of 1992, 
+				Blimp Hanger A <a href="https://img.lbpost.com/wp-content/uploads/sites/2/2023/11/07063328/Screenshot-2023-11-07-at-6.32.20-AM-1200x629.png" target="_blank" rel="noopener noreferrer">burned down</a>. At the time we were renting a house about 3 miles away. Mary had just got off her late hospital shift at 11pm and arrived home to tell me about it as she could see the fire directly down the highway from the house. I immediately drove down Hwy 101 and parked to observe the raging fire. It was so hot that sitting in my pickup about a mile away, I could feel the intense heat through the closed window.<br><br>
 
-		Soon afterward, the Blimp Hangar B opened the Tillamook Air Museum. An interesting visit to learn some local history. The hanger is huge and always a very cool temperature inside. Various aircraft on display.<br><br>
+			Soon afterward, the Blimp Hangar B opened the Tillamook Air Museum.</span>
+		</div><br>
+		
+		An interesting visit to learn some local history. The Blimp Hanger Museum is huge and always a very cool temperature inside. Various aircraft on display.<br><br>
 
 		Along with the museum, various local industrial businesses operate in and around the hangar on the former base.<br><br>
 
@@ -2234,7 +2234,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 
 		<a href="https://www.google.com/maps/place/Mt+St+Helens/@45.9436602,-123.016516,9.46z/data=!4m6!3m5!1s0x54969956568a2691:0x69ddb4f4b6cf94c7!8m2!3d46.1914006!4d-122.1955508!16zL20vMDk0eHo?entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
 
-		<b>Short story</b>: Mount St. Helens blew in May 1980. For summer break following my Academy plebe year (a month later), I flew into Seattle and took a bus down to Portland. During the ride south on the Interstate, I remember looking out the tinted bus windows not thinking anything unusual. When we stopped at a mid-point for a rest break, I stepped off the bus to find everything was covered in a light layer of volcanic gray ash from a month earlier. The stop was about 35 miles west of the volcano site. Seemed surreal (and unexpected).<br><br>
+		<b>My experience</b>: Mount St. Helens blew in May 1980. For summer break following my Academy plebe year (a month later), I flew into Seattle and took a bus down to Portland. During the ride south on the Interstate, I remember looking out the tinted bus windows not thinking anything unusual. When we stopped at a mid-point for a rest break, I stepped off the bus to find everything was covered in a light layer of volcanic gray ash from a month earlier. The stop was about 35 miles west of the volcano site. Seemed surreal (and unexpected).<br><br>
 
 		I still have a bottle of that ash saved somewhere in the house (that my mother mailed to me at the Academy). Very fine gritty material. <span style="background-color: #FFFF00"><a href="JavaScript:doExpand(AshBox)"><br>
 		Found it!</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /><br>
@@ -2249,8 +2249,8 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 			<td valign="top" width="43%">
 			<a href="images-nw/image-ash.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br></td>
 		</table>			
-		</div><br><br>
-		<span style="background-color: #FFFF00"><a href="JavaScript:doExpand(LasherBox)">Another mini-story</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /><br><br>
+		</div><br>
+		<span style="background-color: #FFFF00"><a href="JavaScript:doExpand(LasherBox)">Incredible but true story from the day of the eruption</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /><br>
 		<div id="LasherBox" style="display: none; background-color: rgb(248, 248, 186)"; >
 			Richard Lasher was an amatuer photographer who worked at Boeing in Seattle. Sometime before the actual eruption (probably days prior) he took this <a href="https://upload.wikimedia.org/wikipedia/commons/9/91/MSH80_bulge_on_north_side_04-27-80.jpg" target="_blank" rel="noopener noreferrer">photo</a>. On the morning of the eruption (May 18, 1980), after waking up late, he was on his way up the mountain for more photos. He was planning on driving as far as possible then taking his Yamaha motorcycle even closer to the mountain. Then the mountain erupted at 8:32am. From a story written later, "Lasher skid to a halt as the gigantic ash cloud barreled towards him, jumping out of his Pinto to take the <a href="https://substackcdn.com/image/fetch/$s_!sY1R!,w_1456,c_limit,f_webp,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd1abc90a-83e5-4c56-b369-9a128d564912_1586x2022.jpeg" target="_blank" rel="noopener noreferrer">now-infamous photo</a>. Normally, it's a Cardinal sin for a photographer's vehicle (or camera bag) to appear in the frame. But not this time. It was too late for Lasher to turn around his car, so he jumped on his Yamaha and fled the plume of ash. By the time he unhooked his dirt bike his Pinto was on fire."<br><br>
 	
@@ -2417,7 +2417,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 			<li>Wind surfing and kite boarding on the Columbia. Worth it to stop and view the fun with binoculars.</li>
 			<li>Downtown includes shops, cafes, pubs, coffee houses.</li>
 			<li>Fruit stands and outlets selling the local produce (in season). Good food to munch on as you continue the loop trip southward to Mount Hood.</li>
-			<li>Mary has taken the Mount Hood Historic Railroad one-hour trip. She liked it to see parts of the Hood River Valley that you can't see from a car.</li>
+			<li>Mary has taken the one-hour Mount Hood <a href="https://upload.wikimedia.org/wikipedia/commons/6/62/MtHoodRailroad_Spring.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" target="_blank" rel="noopener noreferrer">Historic Railroad</a> trip. She liked it to see parts of the Hood River Valley that you can't see from a car.</li>
 			<li>The Hood River area offers numerous wineries and <a href="https://www.google.com/search?q=vineyards+in+hood+river&sca_esv=528c5c4bd4df70c5&udm=local&biw=1365&bih=876&sxsrf=AKL5yDh1b65HwRc1LP2cTSSSzd0cdiHQIw%3A1796690267528&ei=W1EXa-bfH6290PEPrJHq2AE&ved=2ahUKEwim-arpyMKYAxWtHjQIHayIGhsQ4dUDegQIBhAP&uact=5&oq=vineyards+in+hood+river&gs_lp=EhZnd3Mtd2l6LW1vZGVsZXNzLWxvY2FsIhd2aW5leWFyZHMgaW4gaG9vZCByaXZlcjIEEAAYHjIEEAAYHjIGEAAYBRgeSK4YUIIGWO4VcAF4AJABAJgBP6AB4QOqAQE5uAEDyAEA-AEBmAIKoAL9A8ICChAAGIAEGIoFGEPCAgUQABiABMICBhAAGAcYHsICBhAAGAgYHsICBRAAGO8FwgIIEAAYCBgHGB7CAggQABgFGAcYHsICCBAAGIkFGKIEwgIIEAAYgAQYogTCAgsQABiABBiKBRiGA5gDAIgGAZIHAjEwoAePK7IHATm4B_gDwgcFMC44LjLIBxOACAE&sclient=gws-wiz-modeless-local" target="_blank" rel="noopener noreferrer">vineyards</a> to visit.</li>
 		</ul>
 	</div>
@@ -2753,7 +2753,7 @@ Traveling south of Eugene (about 100 miles south of Portland) will likely result
 
 		<a href="https://www.google.com/maps/place/Crater+Lake+National+Park/@44.1186908,-123.8770564,7.21z/data=!4m6!3m5!1s0x54c6170840e5e339:0x902bf2e1452fe3a3!8m2!3d42.9294762!4d-122.1279394!16zL20vMDE3eXk0?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
 
-		Crater Lake is doable in one day, but you will likely get exhausted by the end of the long day (with the freeway and highway driving).
+		The trek to/return from Crater Lake is doable in one day, but you will likely get exhausted by the end of the long day (with the freeway and highway driving). One day limits time to see other attractions that day.
 	</div>
 </div>
 
@@ -2782,7 +2782,9 @@ Traveling south of Eugene (about 100 miles south of Portland) will likely result
 
 		<a href="https://www.nps.gov/redw/index.htm" target="_blank" rel="noopener noreferrer">nps.gov/redw</a><br><br>
 
-		I would recommend going to one of the Visitor Centers to review options of things to see. That is how we, by chance, found out about the next Site Box (Fern Canyon).<br><br>
+		There is a range of possible park activities including photgraphy, beach access, elk viewing and old growth hikes/trails.<br><br>
+		
+		I would recommend going to one of the Redwood National Park Visitor Centers to review options of things to see. That is how we, by chance, found out about the next Site Box (Fern Canyon).<br><br>
 
 		Free admission<br><br>
 
