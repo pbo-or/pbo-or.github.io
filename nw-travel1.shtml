@@ -83,23 +83,23 @@ img				{max-width: 100%; max-height: 100%; object-fit: contain; /* 4. Constrain 
 
 html				{scroll-behavior: smooth; }
 
-.back-to-top				{position: fixed; bottom: 20px; right: 20px; z-index: 99; background-color: #00a700; padding: 12px 16px; border-radius: 6px; font-family: Tahoma; font-size: 14px; }
+.back-to-top		{position: fixed; bottom: 20px; right: 20px; z-index: 99; background-color: #00a700; padding: 12px 16px; border-radius: 6px; font-family: Tahoma; font-size: 14px; }
 
-.back-to-top:hover			{background-color: #00e100; }
+.back-to-top:hover	{background-color: #00e100; }
 
-#SiteBoxTitle-Full			{border-radius: 10px; text-align: left; border: 0px solid #0066FF; padding: 8px; width: 924px; }
+#SiteBoxTitle-Full	{border-radius: 10px; text-align: left; border: 0px solid #0066FF; padding: 8px; width: 924px; }
 
-#SiteBox-Combined			{border-radius: 10px; text-align: left; border: 1px solid #0066FF; padding: 0px; width: 938px; }
+#SiteBox-Combined	{border-radius: 10px; text-align: left; border: 1px solid #0066FF; padding: 0px; width: 938px; }
 
 #SubSiteTitleBox-Full		{border-radius: 10px; margin-left: auto; margin-right: auto; text-align: center; border: 0px solid #0066FF; padding: 8px; width: 924px; }
 
 #SubSiteBox-Left, #SubSiteBox-Right	{border-radius: 10px; margin-left: auto; margin-right: auto; text-align: left; border: 0px solid #0066FF; padding: 8px; width: 450px; display: inline-block; }
 
-#SubSiteBox-Full			{border-radius: 10px; margin-left: auto; margin-right: auto; text-align: left; border: 0px solid #0066FF; padding: 8px; width: 924px; }
+#SubSiteBox-Full	{border-radius: 10px; margin-left: auto; margin-right: auto; text-align: left; border: 0px solid #0066FF; padding: 8px; width: 924px; }
 
-.SiteBoxTitle-Full			{background-color: #1ad531; }
+.SiteBoxTitle-Full	{background-color: #1ad531; }
 
-.site-header-txt			{text-align: center; font-size: 11pt; font-weight: bold; }
+.site-header-txt	{text-align: center; font-size: 11pt; font-weight: bold; }
 
 .SiteBox-Combined-txt		{font-size: 11pt; }
 
@@ -127,7 +127,7 @@ mask-image: linear-gradient(to bottom, black 80%, transparent 100%); }
 /* Set higher than your longest expected text */
 -webkit-mask-image: none; mask-image: none; }
 
-.read-more-btn				{margin-top: 10px; padding: 9px 14px; background-color: #0000ff; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 13px; }
+.read-more-btn		{margin-top: 10px; padding: 9px 14px; background-color: #0000ff; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 13px; }
 
 .read-more-btn:hover		{background-color: #3552f7; }
 
@@ -166,7 +166,7 @@ mask-image: linear-gradient(to bottom, black 80%, transparent 100%); }
 
 
 <table width="100%">
-				<td valign="top" width="23%"></td>
+			<td valign="top" width="23%"></td>
 			<td valign="top" width="25%">
 			<p style="text-align: center"><b>Quick Navigation Links</b>:<br><br>
 
@@ -316,11 +316,13 @@ mask-image: linear-gradient(to bottom, black 80%, transparent 100%); }
 
 <p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(MAXBox)">What is the MAX?</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
 <div id="MAXBox" style="display: none">
-<table width="100%"><td valign="top" width="50%">
+<table width="100%">
+		<td valign="top" width="50%">
 		<p style="text-align: center">MAX is the light rail transportation system that serves the Portland Metro Area including Beaverton.<br>
 		<a href="https://upload.wikimedia.org/wikipedia/commons/4/4f/Portland_MAX_train_of_Type_2_+_Type_1_cars_at_5th_&_Mill_(2015).jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p></td>
 	<td valign="top" width="50%">
 	<p style="text-align: center">The Portland Streetcars serve the downtown only.<br><br>
+
 	<a href="https://okcfox.com/resources/media2/16x9/full/1015/center/80/9f43ffce-1630-4057-aa54-4ea9417d2de6-large16x9_PortlandStreetcarGNUImageMGN.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p></td>
 </table></div>
 
@@ -339,7 +341,7 @@ These are the best of web pages with lists and maps of the various state parks t
 	<a href="https://en.wikipedia.org/wiki/List_of_Oregon_state_parks" target="_blank" rel="noopener noreferrer">Wikipedia-List of Oregon state parks</a><br>
 	<a href="https://www.alltrails.com/us/oregon/state-parks" target="_blank" rel="noopener noreferrer">Best state parks in Oregon</a><br><br>
 
-	<a href="https://www.islands.com/2179159/oregon-state-parks-day-trip-from-downtown-portland/" target="_blank" rel="noopener noreferrer">8 Gorgeous Oregon State Parks Just A Day Trip Away From Downtown Portland</a> (many of these are listed on this travel page)<br><br></td>
+	<a href="https://www.islands.com/2179159/oregon-state-parks-day-trip-from-downtown-portland/" target="_blank" rel="noopener noreferrer">8 Gorgeous Oregon State Parks Just A Day Trip Away From Downtown Portland</a> (many of these are listed on this travel page)</td>
 </table>
 
 <table width="100%"><p style="text-align: center";><b>Washington State Parks</b></p>
@@ -448,6 +450,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 <div id="SiteBox-Combined"><div id="SubSiteTitleBox-Full"><p class="SiteBoxTitle-Full-txt">Pittock Mansion</p></div>
 	<div id="SubSiteBox-Left"; class="top-align-box"; >
 		Area <span class="f2">A</span> - Portland West Hills <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"><br><br>
+
 		<a href="https://pittockmansion.org" target="_blank" rel="noopener noreferrer">pittockmansion.org</a><br><br>
 
 		Home of one of the first owners/publishers of The Oregonian newspaper. Views of the city (<a href="https://www.awaygowe.com/wp-content/uploads/2016/06/usa-portland-balch-gulch-featured.webp" target="_blank" rel="noopener noreferrer">day</a> and <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0chEjiDHBHYeqUjjUifoJD2GaclrYDD9L_H-3zj8J4S-Eac-pm55mvQk&s=10" target="_blank" rel="noopener noreferrer">night</a>). Minutes away from the International Rose Test Garden.<br><br>
@@ -552,6 +555,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 		</ul>
 
 		<a href="https://www.google.com/maps/@45.5212028,-122.6742346,15z?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
+
 		<a href="https://cdn14.picryl.com/photo/2010/06/03/sailors-man-the-rails-aboard-the-guided-missile-destroyer-uss-sampson-ddg-102-0c9fa9-1024.jpg" target="_blank" rel="noopener noreferrer"" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a>
 	</div>
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
@@ -1060,6 +1064,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 		<a href="https://www.ricenorthwestmuseum.org/" target="_blank" rel="noopener noreferrer">ricenorthwestmuseum.org</a><br><br>
 
 		Worth a visit. Had never previously thought a local rock museum would be that exciting, but I was fairly impressed with the collection.<br><br>
+
 		The museum used to have a neat collection of <a href="https://katu.com/resources/media/fffd48d5-7023-4c5c-b116-8ed77cbdaaff-jumbo1x1_DisplayCase3.jpg" target="_blank" rel="noopener noreferrer">gold items/rocks</a>. Unfortunately it got stolen twice. Recovered the first time. But not seen since the 2nd theft.<br><br>
 
 		The museum is in a basic high end <a href="https://images.squarespace-cdn.com/content/v1/69348fc611cc9234cbe6c2ef/5cf7b93d-3b19-4fe6-8fd9-706c973bef53/2024+Promotional+Photo+Property+House+From+Above+Close+Up+1+-+Shawn+Linehan.jpg" target="_blank" rel="noopener noreferrer">craftsman house</a> but with a lot of attention to detail and built-ins. It was built by the original owner, a logger by trade (but a geologist by passion), where he raised his family. Some years ago, I specifically asked if a knowledgeable staff person could be give me tour of the house main floor (mainly administrative offices). Very interesting.<br><br>
@@ -1255,7 +1260,8 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	<div id="SubSiteBox-Full">
 		<div id="USSMissouriBox" style="display: none; background-color: rgb(248, 248, 186);">
 			<span style="text-align: left">In 1998, the USS Missouri (BB-63) was taking its final voyage (pulled by tugs) to Hawaii for permanent display. After departing Bremerton, WA it made a stop in Astoria docking at the pier that cruise ships now use. I remember so desperately wanting to see the ship. The boys and I drove up to Astoria to see a line a half mile long to get on the ship. With boys aged 3 and 7, I knew there was no way I could wait in line for hours. I ended up only getting photos from a distance including from high ground above the ship.</span><br>
-			<table width="100%"><td valign="top" width="50%">
+			<table width="100%">
+					<td valign="top" width="50%">
 					<a href="images-nw/photo-1998-USS-missouri-in-astoria2.JPG" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
 				<td valign="top" width="50%">
 				<a href="images-nw/photo-1998-USS-missouri-in-astoria1.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></td>
@@ -1367,6 +1373,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 <div id="SiteBox-Combined"><div id="SubSiteTitleBox-Full"><p class="SiteBoxTitle-Full-txt">Coffee Girl</p></div>
 	<div id="SubSiteBox-Left"; class="top-align-box"; >
 		Area <span class="f2">C</span> - Coffee shop (in Astoria) <img border="0" src="images-nw/symbol-stopwatch.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-coffee.svg" class="static-nav-icon"><br><br>
+
 		<a href="http://www.thecoffeegirl.com/" target="_blank" rel="noopener noreferrer">thecoffeegirl.com</a><br><br>
 
 		Nice place to stop for a break and coffee after driving. Located on piers on a <a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/7c/95/d5/view-from-hampton-inn.jpg?w=1200&h=-1&s=1" target="_blank" rel="noopener noreferrer"> former fish cannery dock</a> on the Columbia River.<br><br>
@@ -1461,6 +1468,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 		Area <span class="f2">C</span> - Cape Disappointment, WA - 13 miles northwest of Astoria <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-books.svg" class="static-nav-icon"><br><br>
 
 		<a href="https://www.lewisandclark.travel/listing/cape-disappointment-state-park-lewis-and-clark-interpretive-center" target="_blank" rel="noopener noreferrer">lewisandclark.travel/listing/cape-disappointment-state-park-lewis-and-clark-interpretive-center/</a><br><br>
+
 		<a href="https://parks.wa.gov/find-parks/state-parks/cape-disappointment-state-park/lewis-clark-interpretive-center" target="_blank" rel="noopener noreferrer">parks.wa.gov</a><br><br>
 
 		Decent museum dedicated to the Lewis and Clark Voyage of Discovery (8,000 mile round trip to/from St. Louis).<br><br>
@@ -1926,6 +1934,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 <div id="SiteBox-Combined"><div id="SubSiteTitleBox-Full"><p class="SiteBoxTitle-Full-txt">Robert's Bookshop</p></div>
 	<div id="SubSiteBox-Left"; class="top-align-box"; >
 		Area <span class="f2">C</span> - Just south of Lincoln City <img border="0" src="images-nw/symbol-stopwatch.svg" class="static-nav-icon"><br><br>
+
 		<a href="https://www.tripadvisor.com/Attraction_Review-g51947-d2587384-Reviews-Robert_s_Bookshop-Lincoln_City_Oregon.html" target="_blank" rel="noopener noreferrer">Roberts Bookshop</a><br><br>
 
 		Hidden jewel used book store on the highway down to Newport. Always worth a stop to check out. During random past stops while traveling down the coast, I have found some great books for my collection.<br><br>
@@ -2254,6 +2263,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 			<a href="images-nw/image-ash.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br></td>
 		</table>			
 		</div><br>
+
 		<span style="background-color: #FFFF00"><a href="JavaScript:doExpand(LasherBox)">Incredible, but true story from the day of the eruption</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /><br>
 		<div id="LasherBox" style="display: none; background-color: rgb(248, 248, 186)"; >
 			Richard Lasher was an amatuer photographer who worked at Boeing in Seattle. Sometime before the actual eruption (probably days prior) he took this <a href="https://upload.wikimedia.org/wikipedia/commons/9/91/MSH80_bulge_on_north_side_04-27-80.jpg" target="_blank" rel="noopener noreferrer">photo</a>. On the morning of the eruption (May 18, 1980), after waking up late, he was on his way up the mountain for more photos. He was planning on driving as far as possible then taking his Yamaha motorcycle even closer to the mountain. Then the mountain erupted at 8:32am. From a story written later, "Lasher skid to a halt as the gigantic ash cloud barreled towards him, jumping out of his Pinto to take the <a href="https://media.licdn.com/dms/image/v2/D5622AQGauUs-zbGh0A/feedshare-shrink_800/B56ZbjwGJNGoAg-/0/1747577759312?e=2147483647&v=beta&t=yArWGLOISTP8utIu_PTGmJfCwlNQTcGyRk05T-ROKC4" target="_blank" rel="noopener noreferrer">now-infamous photo</a>. Normally, it's a Cardinal sin for a photographer's vehicle (or camera bag) to appear in the frame. But not this time. It was too late for Lasher to turn around his car, so he jumped on his Yamaha and fled the plume of ash. By the time he unhooked his dirt bike his Pinto was on fire."<br><br>
@@ -2345,9 +2355,9 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	<div id="SubSiteBox-Left"; class="top-align-box"; >
 		Area <span class="f2">E</span> - 35+ miles east of Beaverton<br><br>
 
-		Located on the Oregon side of the Columbia River and above the Interstate highway. A lot of history.<br><br>
+		Located on the Oregon side of the Columbia River and above the Interstate highway (<a href="https://www.mattandkaren.com/wp-content/uploads/2025/11/columbia-river-gorge-waterfall-corridor-map-2022-111125-1024x777.jpg" target="_blank" rel="noopener noreferrer">map</a>). A lot of <a href="https://www.oregonencyclopedia.org/media/uploads/Columbia_R._Hwy_Mitchel_Pt._Tunnel_bb000005.jpg" target="_blank" rel="noopener noreferrer">history</a>.<br><br>
 
-		The drive is about 15 miles long with a variety of curves.<br><br>
+		The drive is about 15 miles long with a variety of curves. Some parts of the old highway are <a href="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/66/42/79/caption.jpg?w=1100&h=1100&s=1" target="_blank" rel="noopener noreferrer">closed off</a> for safety reasons with bypass roads going around the closure points.<br><br>
 
 		Due to heavy summer traffic on this curvy, sometimes narrow road, advance reservations ($2 <span class="timed-use-txt">timed use permits</span>) are required.<br><br>
 
@@ -2385,6 +2395,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 		<a href="https://www.travelportland.com/region/bonneville-dam" target="_blank" rel="noopener noreferrer">travelportland.com/region/bonneville-dam</a><br><br>
 		
 		Perfect distance to take a stretch break on the first leg to a Mount Hood loop trip.<br><br>
+		
 		The fish hatchery is interesting with the vast quantities of fish in the spawning pools. Also, there are huge, very old sturgeon fish in the nearby ponds.<br><br>
 
 		The nearby <a href="https://www.worldatlas.com/upload/8a/0b/2f/shutterstock-1284210673.jpg" target="_blank" rel="noopener noreferrer">Bonneville Dam</a> is a hydroelectric dam on the Columbia River. It is the first dam on the Columbia River upstream from the Pacific Ocean. The dam was built in 1933-1937 and is still in operation today. The dam has a <a href="https://res.cloudinary.com/dragonspell/images/w_480,h_600,c_fill,dpr_auto,fl_progressive:steep,f_auto/w_480,h_600/v1661454598/www.travelportland.com/mktg-fr-20190115-fish-ladder-bonneville-dam-cascade-locks-01/mktg-fr-20190115-fish-ladder-bonneville-dam-cascade-locks-01.jpg" target="_blank" rel="noopener noreferrer">fish ladder</a> to allow salmon and other fish to migrate upstream past the dam. There is a visitor center with exhibits about the dam, fish, and local history.<br><br>
@@ -2883,6 +2894,7 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 <div id="SiteBox-Combined"><div id="SubSiteTitleBox-Full"><p class="SiteBoxTitle-Full-txt">Port Townsend</p></div>
 	<div id="SubSiteBox-Left"; class="top-align-box"; >
 		Area <span class="f2">G</span> - 180 miles north of Beaverton <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"><br><br>
+
 		Puget Sound city, nice location, numerous Victorian houses, ferries to other locations. Most of the city is on a promontory ledge above the Puget Sound with nice views.<br><br>
 
 		<a href="https://i.pinimg.com/originals/68/d8/a0/68d8a0a8d6ea8598c9106c239833c0b2.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
@@ -2904,6 +2916,7 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 <div id="SiteBox-Combined"><div id="SubSiteTitleBox-Full"><p class="SiteBoxTitle-Full-txt">Fort Worden Historical State Park</p></div>
 	<div id="SubSiteBox-Left"; class="top-align-box"; >
 		Area <span class="f2">G</span> - 180 miles north of Beaverton <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-books.svg" class="static-nav-icon"><br><br>
+
 		The former coastal artillery post on the north side of Port Townsend was located to protect the entry of the Puget Sound from enemy subs during WWII. It includes a parade ground and Officers Row housing, concrete bunkers.<br><br>
 
 		<a href="https://parks.wa.gov/find-parks/state-parks/fort-worden-historical-state-park" target="_blank" rel="noopener noreferrer">parks.wa.gov</a><br><br>
@@ -2950,7 +2963,7 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 
 <div id="SiteBox-Combined"><div id="SubSiteTitleBox-Full"><p class="SiteBoxTitle-Full-txt">Puget Sound Navy Museum</p></div>
 	<div id="SubSiteBox-Left"; class="top-align-box"; >
-		Area <span class="f2">G</span> - 140 miles north of Beaverton (in Bremerton) <img border="0" src="images-nw/symbol-books.svg" class="static-nav-icon"><br><br>
+		Area <span class="f2">G</span> - 140 miles north of Beaverton (in Bremerton, WA) <img border="0" src="images-nw/symbol-books.svg" class="static-nav-icon"><br><br>
 
 		<a href="https://pugetsoundnavymuseum.org/" target="_blank" rel="noopener noreferrer">pugetsoundnavymuseum.org</a><br><br>
 
@@ -3051,6 +3064,7 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 
 		Tickets (cost varies)<br>
 		~20/car+driver plus ~$6-$11 per passenger<br><br>
+
 		Unfortunately these are costs <u>per</u> trip... not a daily pass!<br><br>
 	
 		The ferry from Port Angeles to Victoria, BC is different experience. Most of the Sound ferries are smaller commuting ships. The one to Victoria is a <a href="https://visitorinvictoria.ca/wp-content/uploads/2015/01/BC-Ferries.jpg" target="_blank" rel="noopener noreferrer">large ocean going vessel</a>. You can feel the effects of tidal influences and weather. It is a 20 mile trip across the Straight of Juan de Fuca.
@@ -3188,6 +3202,7 @@ Traveling north of Mt St Helens will likely result in a multi-day trip especiall
 <div id="SiteBox-Combined"><div id="SubSiteTitleBox-Full"><p class="SiteBoxTitle-Full-txt">Ruby Beach</p></div>
 	<div id="SubSiteBox-Left"; class="top-align-box"; >
 		Area <span class="f2">G</span> - 170 miles northwest of Beaverton	<img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-tix.svg" class="static-nav-icon"><br><br>
+
 		<a href="https://www.allolympicpark.com/beaches/ruby_beach.php" target="_blank" rel="noopener noreferrer">allolympicpark.com/beaches/ruby_beach</a><br><br>
 
 		Part of the Olympic National Park, this is one of the nicer beaches on the Washington Coast.<br><br>
@@ -3431,7 +3446,7 @@ I mentioned this <a href="https://citybop.com/oregon/columbia-river-maritime-mus
 	Watch out for the <a href="images-fern-canyon-travel/photo-fern-canyon-2002.jpg" target="_blank" rel="noopener noreferrer">wildlife</a> walking to the trailhead from the parking lot. Incredible. <br><br>
 	
 	<table width="100%">
-	<td valign="top" width="50%">
+			<td valign="top" width="50%">
 			Well worth the 2-3 hour stop over visit while heading north from CA to OR.<br><br>
 
 			From the Hwy 101 turnoff to the last parking lot is about 7 miles. This access road has some very thick tree cover so relying on a Smartphone GPS for most of the road trip might not be reliable. The drive itself is worth a leisurely pace. Count on need for a car wash after the visit (dust).<br><br>
