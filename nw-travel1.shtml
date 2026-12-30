@@ -35,7 +35,7 @@ img				{max-width: 100%; max-height: 100%; object-fit: contain; /* 4. Constrain 
 
 #MAXBox			{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 600px; height: auto; }
 
-#StateParksBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 650px; height: auto; }
+#StateParksBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 600px; height: auto; }
 
 #TidesBox			{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 700px; height: auto; }
 
@@ -127,7 +127,7 @@ mask-image: linear-gradient(to bottom, black 80%, transparent 100%); }
 /* Set higher than your longest expected text */
 -webkit-mask-image: none; mask-image: none; }
 
-.read-more-btn		{margin-top: 10px; padding: 9px 14px; background-color: #0000ff; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 13px; }
+.read-more-btn				{margin-top: 10px; padding: 9px 14px; background-color: #0000ff; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 13px; }
 
 .read-more-btn:hover		{background-color: #3552f7; }
 
@@ -292,25 +292,26 @@ mask-image: linear-gradient(to bottom, black 80%, transparent 100%); }
 <div id="TravelChoicesBox" style="display: none">
 	<b>For options of traveling around the area, there are various choices:</b><br>
 
-		<ul>
-			While here we look forward to hosting you with daily car trips to see desired sites. Options chosen by others have included one or two coastal/beach loops, Mt Hood loop, local vineyards, other day trips. Just seeing sights in the Portland area can chew up a day. Day lengths can vary depending on how much you want to fit into a day.<br><br>
-
-			Of course, you could take your own vehicle to view sites on your own, if preferred.<br>
-		</ul>
+	<ul>
+		While here we look forward to hosting you with daily car trips to see desired sites. Options chosen by others have included one or two coastal/beach loops, Mt Hood loop, local vineyards, other day trips. Just seeing sights in the Portland area can chew up a day. Day lengths can vary depending on how much you want to fit into a day.<br><br>
+		Of course, you could take your own vehicle to view sites on your own, if preferred.<br>
+	</ul>
 
 	<b>Travel to/from the area:</b>
 
-		<ul>
-			Classic road trip across the country<br><br>
+	<ul>
+		Classic car road trip across the country<br><br>
 
-			Fly into/out of Portland International Airport/PDX (see below Site Box). Depending on traffic, the airport is only 25-45 minutes from our home (a relatively easy car trip to pick you up).<br><br>
+		Fly into/out of Portland International Airport/PDX (see below Site Box). Depending on traffic, the airport is only 25-45 minutes from our home (a relatively easy car trip to pick you up).<br><br>
 
-			Take AMTRAK rail from Chicago to Portland on the <a href="https://www.amtrak.com/empire-builder-train" target="_blank" rel="noopener noreferrer">Empire Builder</a>. The Portland Union Station is the train stop in Portland (<a href="https://www.google.com/maps/place/Portland+Union/@45.5234776,-122.7086865,13.21z/data=!3m1!5s0x1207f8761e0277df:0x5af721273c3b2b3c!4m6!3m5!1s0x5495a7555e2584d5:0xea4ce5e34dbfbcba!8m2!3d45.5289753!4d-122.6770226!16zL20vMDNfZl83?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a>). 10-15 minutes from our home. <a href="https://www.oregonlive.com/resizer/v2/ATW6AVNUXBGAJEB2ZDTDVDNDAI.JPG?auth=fa711fcc7fe839fffbf088114a7fb76cff167bd2fc56a7802cdbdba8625bb140&width=1280&smart=true" target="_blank" rel="noopener noreferrer">Union Station</a><br><br>
+		Take AMTRAK rail from Chicago to Portland on the <a href="https://www.amtrak.com/empire-builder-train" target="_blank" rel="noopener noreferrer">Empire Builder</a>. The Portland Union Station is the train stop in Portland (<a href="https://www.google.com/maps/place/Portland+Union/@45.5234776,-122.7086865,13.21z/data=!3m1!5s0x1207f8761e0277df:0x5af721273c3b2b3c!4m6!3m5!1s0x5495a7555e2584d5:0xea4ce5e34dbfbcba!8m2!3d45.5289753!4d-122.6770226!16zL20vMDNfZl83?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a>). 10-15 minutes from our home. <a href="https://www.oregonlive.com/resizer/v2/ATW6AVNUXBGAJEB2ZDTDVDNDAI.JPG?auth=fa711fcc7fe839fffbf088114a7fb76cff167bd2fc56a7802cdbdba8625bb140&width=1280&smart=true" target="_blank" rel="noopener noreferrer">Union Station</a><br><br>
 
-			A site rich train alternative is by <a href="https://canadarailvacations.com/rail-via-rail?_gl=1*1cs4fqn*_up*MQ..*_gs*MQ..&gclid=EAIaIQobChMIt7fyzL-tmAMVjyCtBh3DrQiaEAAYASAFEgKH3PD_BwE" target="_blank" rel="noopener noreferrer">Canadian Rail</a> from Toronto to Vancouver. Then train connection down to Portland.<br><br>
+		A site rich train alternative is by <a href="https://canadarailvacations.com/rail-via-rail?_gl=1*1cs4fqn*_up*MQ..*_gs*MQ..&gclid=EAIaIQobChMIt7fyzL-tmAMVjyCtBh3DrQiaEAAYASAFEgKH3PD_BwE" target="_blank" rel="noopener noreferrer">Canadian Rail</a> from Toronto to Vancouver. Then train connection down to Portland.<br><br>
 
-			You can do a combination of flying into PDX then after your visit, rent a car to continue your trip back toward your home.
-		</ul>
+		You can do a combination of flying into PDX then after your visit, rent a car to continue your trip back toward your home.<br><br>
+
+		<i>During preparation for another road trip, I penciled out that renting a decent car or flying (with no hotels) for a several thousand mile trip almost matched the cost in reduced wear and tear to my personal car. Flying became even more attractive when I considered that I had no desire to drive the seemingly endless miles through the Great Plains or Eastern Oregon during the Summer (done that several times previously).</i>
+	</ul>
 </div>
 
 
@@ -329,14 +330,14 @@ mask-image: linear-gradient(to bottom, black 80%, transparent 100%); }
 
 <p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(StateParksBox)">Oregon and Washington State Parks</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
 <div id="StateParksBox" style="display: none">
-<p style="text-align: left">Links to state parks in both Oregon and Washington. Many are mentioned below in the Site Boxes. Here I tried to create a custom map with sites, but it got too complex.<br><br> 
+<p style="text-align: left">Links to state parks in both Oregon and Washington. Many are mentioned below in the Site Boxes.<br><br> 
 
-These are the best of web pages with lists and maps of the various state parks that I could find. Nothing trying to overwhelm you with information. Just providing resources to start a discussion.</p>
+These are the best of web pages with lists and maps of the various state parks that I could find. Not trying to overwhelm you with information. Just providing resources to start a discussion.</p>
 
 <table width="100%"><p style="text-align: center";><b>Oregon State Parks</b></p>
-			<td valign="top" width="9%" text-align="center"></td>
-		<td valign="top" width="25%" text-align="center"><img src="https://www.fws.gov/sites/default/files/2023-02/Oregon%20State%20parks%20logo1.png" style="width: 120px; height: auto;" ></td>
-	<td valign="top" width="66%"><br>
+			<td valign="top" width="11%" text-align="center"></td>
+		<td valign="middle" width="23%" text-align="center"><img src="https://www.fws.gov/sites/default/files/2023-02/Oregon%20State%20parks%20logo1.png" style="width: 120px; height: auto;" ></td>
+	<td valign="middle" width="66%">
 	<a href="https://stateparks.oregon.gov/index.cfm?do=v.publications" target="_blank" rel="noopener noreferrer">Oregon State Parks Guide</a><br>
 	<a href="https://en.wikipedia.org/wiki/List_of_Oregon_state_parks" target="_blank" rel="noopener noreferrer">Wikipedia-List of Oregon state parks</a><br>
 	<a href="https://www.alltrails.com/us/oregon/state-parks" target="_blank" rel="noopener noreferrer">Best state parks in Oregon</a><br><br>
@@ -345,9 +346,9 @@ These are the best of web pages with lists and maps of the various state parks t
 </table>
 
 <table width="100%"><p style="text-align: center";><b>Washington State Parks</b></p>
-			<td valign="top" width="9%" text-align="center"></td>
+			<td valign="middle" width="9%" text-align="center"></td>
 		<td valign="top" width="25%"><span style="text-align: center";><img src="https://s3.us-east-1.amazonaws.com/files.galaxydigital.com/4572/agency/166100.jpg?20241026225057" style="width: 150px; height: auto;" ></span></td>
-	<td valign="top" width="66%"><br><br><br>
+	<td valign="middle" width="66%">
 	<a href="https://stateparks.com/washington_parks_and_recreation_destinations.html" target="_blank" rel="noopener noreferrer">Washington State Parks</a><br>
 	<a href="https://en.wikipedia.org/wiki/List_of_Washington_state_parks" target="_blank" rel="noopener noreferrer">Wikipedia-List of Washington state parks</a><br>
 	<a href="https://waparks.org/interactive-state-park-map/" target="_blank" rel="noopener noreferrer">State Parks of Washington</a><br>
@@ -808,12 +809,18 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 		Senior $8<br>
 		Veteran (with ID) $5.<br><br>
 		
-		<a href="https://www.google.com/maps/place/Willamette+Falls+Scenic+Viewpoint/@45.4295322,-122.7365962,12z/data=!4m6!3m5!1s0x5495713a720e1b93:0x1a1ed82ef369ccc!8m2!3d45.3520634!4d-122.6141992!16s%2Fg%2F11f043tlwk?entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a>
+		<a href="https://www.google.com/maps/place/Willamette+Falls+Scenic+Viewpoint/@45.4295322,-122.7365962,12z/data=!4m6!3m5!1s0x5495713a720e1b93:0x1a1ed82ef369ccc!8m2!3d45.3520634!4d-122.6141992!16s%2Fg%2F11f043tlwk?entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
+
+		Also available is the <a href="https://www.nps.gov/places/000/end-of-the-oregon-trail-interpretive-center.htm" target="_blank" rel="noopener noreferrer">End of the Oregon Trail Interpretative and Visitor Information Center</a> marking the official western terminus of the Oregon National Historic Trail. <a href="https://live.staticflickr.com/8505/8407279322_c5596e84ec_b.jpg" target="_blank" rel="noopener noreferrer">Photo</a>.
 	</div>
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="https://www.oregonlive.com/resizer/v2/GAAJSTALQVAFJLDGN2YNDDZPSE.JPG?auth=301fd7e9f5b31b1e8ba82d83c6aff015e34d421c98a7b578d7496785e5d6bc84&width=1280&smart=true" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a>
 	</div>
 </div>
+
+
+<br><p style="text-align: center"><p class="SiteBoxTitle-Full-txt"><span style="color: green; font-weight: bold;">Southeast of Portland/Beaverton</span></p><br>
+
 
 
 <div id="SiteBox-Combined"><div id="SubSiteTitleBox-Full"><p class="SiteBoxTitle-Full-txt">Mount Angel</p></div>
@@ -822,7 +829,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 
 		<a href="https://www.oregon.com/attractions/mt-angel-oktoberfest" target="_blank" rel="noopener noreferrer">oregon.com/attractions/mt-angel-oktoberfest</a><br><br>
 		
-		This is a small town that features a decent Oktoberfest in the Fall. Variety of <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDnCY0PkZbX_-TMIKc7ing0uDQRm5VAb5rSo3Ecc-423ZjijdPN3NAeIuF&s=10" target="_blank" rel="noopener noreferrer">beer halls</a>, good music, decent food. Smaller that the big Munich Oktoberfest, but definitely reminded me of my LT days in Bavaria.<br><br>
+		This is a small town that features a decent Oktoberfest in the Fall. Variety of <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDnCY0PkZbX_-TMIKc7ing0uDQRm5VAb5rSo3Ecc-423ZjijdPN3NAeIuF&s=10" target="_blank" rel="noopener noreferrer">beer halls</a>, good music, decent food. Smaller than the big Munich Oktoberfest, but definitely reminded me of my LT days in Bavaria.<br><br>
 
 		Oktoberfest Admission is free<br>
 		Parking $5<br><br>
@@ -855,7 +862,7 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 			<li>I found it almost surreal to wander the library and seeing an occasional <a href="https://www.collegiosantanselmo.com/wp-content/uploads/2022/10/Mount-Angel-Abbey-Library-1.jpg" target="_blank" rel="noopener noreferrer">Benedictine monk</a> clad in block robe sitting studying materials at a desk.</li>
 			<li>The library content has a unique focus, but I did find a couple of sections of interest to me.</li>
 			<li>The Abbey itself is an impressive church structure (<b>right</b>).</li>
-			<li>In the basement of the Abbey was a small <a href="https://www.atlasobscura.com/places/mount-angel-abbey-museum" target="_blank" rel="noopener noreferrer">museum</a> with all sorts of artifacts and stuffed animals. Worth the 20 minutes to wander through.</li>
+			<li>In the basement of the Abbey was a small <a href="https://www.atlasobscura.com/places/mount-angel-abbey-museum" target="_blank" rel="noopener noreferrer">museum</a> with all sorts of artifacts and <a href="https://img.atlasobscura.com/igrxsXcX_502lFDmxcBAi1mmwH19QPbyz7UXM5z_nyA/rt:fit/h:400/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy80M2Jk/ZTRmNDE4NWNjYjI4/ZDVhYmNhNjc4ZDZl/ZjljZjI1YTc4OTc5/LmpwZw.jpg" target="_blank" rel="noopener noreferrer">stuffed animals</a>. Worth the 20 minutes to wander through.</li>
 			<li>At the north end of the campus is an interesting Abbey <a href="https://www.mountangelabbey.org/wp-content/uploads/IMG_5204-web-crop-1550359683-1600x800.jpg" target="_blank" rel="noopener noreferrer">store</a> selling various niche items (for a monastery). Akin to the gift store at the Portland Rose Garden (focused on all things roses).</li>
 			<li>In the same building is a nice <a href="https://bestofthenorthwest.com/wp-content/uploads/2019/02/Screen-Shot-2019-02-19-at-1.18.04-PM.png" target="_blank" rel="noopener noreferrer">coffee shop</a> with various tables to sit at. The coffee smelled impressive. <img border="0" src="images-nw/symbol-coffee.svg" class="static-nav-icon"></li>
 			<li>Did not see it, but there is a <a href="https://images.squarespace-cdn.com/content/v1/5f5a624a96e5374cbcece43b/9cc45b1d-e00d-49a6-bdc1-2f2b6c25311a/488952045_1459897595219299_3955537311407055452_n.jpg" target="_blank" rel="noopener noreferrer">brewery</a> somewhere near the site that sells beer to the public. I understand it is in the town itself (not on Abbey land). Worth another visit in the future to check this out.</li>
@@ -2240,9 +2247,11 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<p style="text-align: center">View from <b>Johnston Ridge Observatory</b><br><a href="https://bloximages.chicago2.vip.townnews.com/tdn.com/content/tncms/assets/v3/editorial/5/c0/5c0fcc38-c480-11ee-86a9-f72a193f3c11/623e4daadd9da.image.jpg?resize=1200%2C800" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p>
 
-		A nice day trip from Beaverton. Winter 2026-27 there have been various road closures due to weather and landslides so verifying a desired route is open is a wise thing to do.<br><br>
+		A nice day trip from Beaverton.<br><br>
 
-		The highway drive to the Johnston Ridge Observatory is an achievement in civil engineering and recovery after the volcano blew in 1980.<br><br>
+		The highway drive to the Johnston Ridge Observatory is considered an achievement in civil engineering and recovery after the volcano blew in 1980.<br><br>
+
+		Winter 2026-27 there have been various road closures due to weather and landslides so verifying a desired route is open is a wise thing to do.<br><br>
 
 		<a href="https://www.google.com/maps/place/Mt+St+Helens/@45.9436602,-123.016516,9.46z/data=!4m6!3m5!1s0x54969956568a2691:0x69ddb4f4b6cf94c7!8m2!3d46.1914006!4d-122.1955508!16zL20vMDk0eHo?entry=ttu&g_ep=EgoyMDI2MTIxNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
 
@@ -2265,17 +2274,19 @@ This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel
 
 		<span style="background-color: #FFFF00"><a href="JavaScript:doExpand(LasherBox)">Incredible, but true story from the day of the eruption</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /><br><br>
 		<div id="LasherBox" style="display: none; background-color: rgb(248, 248, 186)"; >
-			Richard Lasher was an amatuer photographer who worked at Boeing in Seattle. Sometime before the actual eruption (probably days prior) he took this <a href="https://upload.wikimedia.org/wikipedia/commons/9/91/MSH80_bulge_on_north_side_04-27-80.jpg" target="_blank" rel="noopener noreferrer">photo</a>. On the morning of the eruption (May 18, 1980), after waking up late, he was on his way up the mountain for more photos. He was planning on driving as far as possible then taking his Yamaha motorcycle even closer to the mountain. Then the mountain erupted at 8:32am. From a story written later, "Lasher skid to a halt as the gigantic ash cloud barreled towards him, jumping out of his Pinto to take the <a href="https://media.licdn.com/dms/image/v2/D5622AQGauUs-zbGh0A/feedshare-shrink_800/B56ZbjwGJNGoAg-/0/1747577759312?e=2147483647&v=beta&t=yArWGLOISTP8utIu_PTGmJfCwlNQTcGyRk05T-ROKC4" target="_blank" rel="noopener noreferrer">now-infamous photo</a>. Normally, it's a Cardinal sin for a photographer's vehicle (or camera bag) to appear in the frame. But not this time. It was too late for Lasher to turn around his car, so he jumped on his Yamaha and fled the plume of ash. By the time he unhooked his dirt bike his Pinto was on fire."<br><br>
+			Richard Lasher was an amatuer photographer who worked at Boeing in Seattle. Sometime before the actual eruption (probably days prior) he took this <a href="https://upload.wikimedia.org/wikipedia/commons/9/91/MSH80_bulge_on_north_side_04-27-80.jpg" target="_blank" rel="noopener noreferrer">photo</a>. On the morning of the eruption (May 18, 1980), after waking up late, he was on his way up the mountain for more photos. He was planning on driving as far as possible then taking his Yamaha motorcycle even closer to the mountain. Then the mountain erupted at 8:32am. From a story written later, "Lasher skid to a halt as the gigantic ash cloud barreled towards him, jumping out of his Pinto to take the <a href="https://media.licdn.com/dms/image/v2/D5622AQGauUs-zbGh0A/feedshare-shrink_800/B56ZbjwGJNGoAg-/0/1747577759312?e=2147483647&v=beta&t=yArWGLOISTP8utIu_PTGmJfCwlNQTcGyRk05T-ROKC4" target="_blank" rel="noopener noreferrer">now-infamous photo</a>. <i>If you open this photo on a phone or tablet, make sure to scroll to the bottom of the photo for the full impact.</i> Normally, it's a Cardinal sin for a photographer's vehicle (or camera bag) to appear in the frame. But not this time. It was too late for Lasher to turn around his car, so he jumped on his Yamaha and fled the plume of ash. By the time he unhooked his dirt bike his Pinto was on fire."<br><br>
 	
-			If you look closely you can see the skid marks of his car where he came to a sudden stop.<br><br>
+			If you look closely at the photo you can see the skid marks of his car where he came to a sudden stop.<br><br>
 	
 			He survived to tell his story unlike some other watchers that morning. I recall there are various stories of survivors (and non-survivors) from the eruption morning at the Johnston Ridge Observatory.<br><br>
 
-			He was very lucky. The initial pyroclastic flows (hot rock, ask and gas currents) decended down the mountain at near 80 mph. Because he got a late started that morning, he was far enough away to get a lead on the racing debris flow. Trees were toppled over like <a href="https://www.mshslc.org/wp-content/uploads/2013/05/4_franklin1.jpg" target="_blank" rel="noopener noreferrer">toothpicks</a>. The resulting <a href="https://hips.hearstapps.com/hmg-prod/images/ash-covers-what-is-left-of-a-forest-following-the-eruption-news-photo-1589826211.jpg?resize=980:*" target="_blank" rel="noopener noreferrer">terrain</a> looked like something on the moon.<br><br>
+			He was very lucky. The initial pyroclastic flows (hot rock, ask and gas currents) decended down the mountain at near 80 mph. Because he got a late started that morning, he was far enough away to get a lead on the racing debris flow. Close to the summit trees were toppled over like <a href="https://www.mshslc.org/wp-content/uploads/2013/05/4_franklin1.jpg" target="_blank" rel="noopener noreferrer">toothpicks</a>. The resulting <a href="https://hips.hearstapps.com/hmg-prod/images/ash-covers-what-is-left-of-a-forest-following-the-eruption-news-photo-1589826211.jpg?resize=980:*" target="_blank" rel="noopener noreferrer">terrain</a> looked like something on the moon.<br><br>
 
 			<a href="https://thatoregonlife.com/2026/05/the-wild-story-of-the-man-in-the-little-red-pinto-who-somehow-survived-mount-st-helens-eruption/" target="_blank" rel="noopener noreferrer">Link</a> to an article about Lasher.<br><br>
 
-			Some perspecitve of what was barreling down the mountain behind Richard Lasher as he tried to escape...  a man standing on hardened and dried-out <a href="https://johnpwalshblog.com/wp-content/uploads/2016/05/mudflow-deposit-covers-washington-state-highway-504-near-the-town-of-toutle-northwest-of-mount-st-helens-to-a-depth-of-2m-6-ft-usgsr-l-schuster.jpg" target="_blank" rel="noopener noreferrer">debris flow</a> 25 miles west of the mountain.
+			Some perspecitve of what was barreling down the mountain behind Richard Lasher as he tried to escape...  a man standing on hardened and dried-out <a href="https://johnpwalshblog.com/wp-content/uploads/2016/05/mudflow-deposit-covers-washington-state-highway-504-near-the-town-of-toutle-northwest-of-mount-st-helens-to-a-depth-of-2m-6-ft-usgsr-l-schuster.jpg" target="_blank" rel="noopener noreferrer">debris flow</a> 25 miles west of the mountain.<br><br>
+
+			I was a comfortable 3000 miles away in college when the mountain erupted. From the worried stories of my family during and after the event just 50 miles from the site, I could tell that something really big had just happened.
 		</div>
 	</div>
 </div>
@@ -2858,7 +2869,9 @@ Traveling south of Eugene (about 100 miles south of Portland) will likely result
 <div id="SiteBoxTitle-Full" class="SiteBoxTitle-Full">
 <p><span class="SiteBoxTitle-Full-txt">SEATTLE/NORTHERN WASHINGTON STATE AREA</span> - Area <span class="f1">G</span> - 150+ miles N of Beaverton<br><br>
 
-Traveling north of Mt St Helens will likely result in a multi-day trip especially if you want to do more than just drive by the available stopping points.</p></div>
+Traveling north of Mt St Helens will likely result in a multi-day trip especially if you want to do more than just drive by the available stopping points.<br><br>
+
+There are 3 National Parks in Washington State: Mount Rainer (Site Box below), Olympic (Site Box below) and North Cascades (up near the border with Canada (not included on this Travel page).</p></div>
 
 
 <div id="SiteBox-Combined"><div id="SubSiteTitleBox-Full"><p class="SiteBoxTitle-Full-txt">Puget Sound</p></div>
@@ -3426,7 +3439,7 @@ I mentioned this <a href="https://citybop.com/oregon/columbia-river-maritime-mus
 	<div id="SubSiteBox-Right"; class="top-align-box"; >
 		<a href="https://madeinoregon.com/cdn/shop/files/washington_square_location_600x600@2x.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
 
-		There are a few other stores that sell Oregon, Washington and Portland products.
+		There are a few other stores that specialize in Oregon, Washington and Portland products.
 	</div>
 </div><br>
 
