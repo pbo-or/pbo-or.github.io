@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style type="text/css">
+
+body				{margin-left: auto; margin-right: auto; font-family: Tahoma; font-size: 10pt; text-align: left; margin: 0; padding: 0px 25px 25px 25px; box-sizing: border-box; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'%3E%3Cdefs%3E%3Cpattern id='p' width='20' height='20' patternUnits='userSpaceOnUse'%3E%3Cpath d='M 20 0 L 0 0 0 20' fill='none' stroke='%239d9dff' stroke-width='2'/%3E%3C/pattern%3E%3C/defs%3E%3Crect width='20' height='20' fill='%23ffffff'/%3E%3Crect width='20' height='20' fill='url(%23p)' opacity='0.3'/%3E%3C/svg%3E"); background-repeat: repeat; background-attachment: fixed; }
+
+a				{font-family: Tahoma; font-size: 10pt; }
+
+a:link			{font-family: Tahoma; font-size: 10pt; color: #0000FF; text-decoration: none; font-weight: bold; }
+
+a:visited			{font-family: Tahoma; font-size: 10pt; text-decoration: none; color: #0000FF; font-weight: bold; }
+				
+#Content	 		{margin-left: auto; margin-right: auto; text-align: justify; border: 0px solid #0066FF; padding: 0px; width: 924px; }
+
+#area-table		{border-radius: 10px; margin-left: auto; margin-right: auto; text-align: left; border: 0px solid #0066FF; padding: 13px; width: 924px; }
+
+#site-table		{border-radius: 10px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 924px; }
+
+td				{margin-left: auto; margin-right: auto; font-size: 10pt; border: 0px solid #0066FF; text-align: left; margin: 0; padding: 4; }
+
+img				{max-width: 100%; max-height: 100%; object-fit: contain; /* 4. Constrain image so it never exceeds the screen */ }
+
+#ABOUTBox			{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 768px; height: auto; }
+
+#NAVBox			{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 768px; height: auto; }
+
+#WeatherBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 8px; width: 768px; height: auto; }
+
+#ResourcesBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 8px; width: 600px; height: auto; }
+
+#TravelChoicesBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 8px; width: 600px; height: auto; }
+
+#MAXBox			{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 600px; height: auto; }
+
+#StateParksBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 600px; height: auto; }
+
+#TidesBox			{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 700px; height: auto; }
+
+#NPSPassBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 465px; height: auto; }
+
+#WillametteBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 400px; height: auto; }
+
+#RoseFestivalBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437px; height: auto; }
+
+#SpruceGooseBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 9px 9px 9px 9px; width: 437px; height: auto; }
+
+#USSMissouriBox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 900px; height: auto; }
+
+#BayoceanBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 885px; height: auto; }
+
+#HangerABox	{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437px; height: auto; }
+
+#AshBox			{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437px; height: auto; }
+
+#CeliloBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437px; height: auto; }
+
+#FernCanyonBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 10px; width: 918px; height: auto; }
+
+#SpiritLakeBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437px; height: auto; }
+
+#SpiritLake2Box		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 0px solid #0066FF; padding: 4px; width: 427px; height: auto; }
+
+#LasherBox		{border-radius: 8px; margin-left: auto; margin-right: auto; text-align: left; border: 1px solid #0066FF; padding: 4px; width: 437x; height: auto; }
+
+.area-table		{background-color: #1ad531; }
+
+.area-header-txt	{font-size: 11pt; font-weight: bold; }
+
+.timed-use-txt		{background-color: #f88383; color: black; font-weight: bold; }
+
+.static-icon		{width: 12px; height: 12px; }
+
+.static-nav-icon 	{width: 19px; height: 19px; }
+
+.responsive-img	{max-width: 100%; height: auto; display: block; }
+
+.top-align-box		{display: inline-block; vertical-align: top; /* Aligns the top of this box with the tallest element on the line */ }
+
+.f1 				{font-size: 14pt; font-weight: bold; color: red; }
+
+.f2				{font-size: 11pt; font-weight: bold; color: red; }
+
+html				{scroll-behavior: smooth; }
+
+.back-to-top		{position: fixed; bottom: 20px; right: 20px; z-index: 99; background-color: #00a700; padding: 12px 16px; border-radius: 6px; font-family: Tahoma; font-size: 14px; }
+
+.back-to-top:hover	{background-color: #00e100; }
+
+#SiteBoxTitle-Full	{border-radius: 10px; text-align: left; border: 0px solid #0066FF; padding: 8px; width: 940px; }
+
+#SiteBox-Combined	{border-radius: 10px; text-align: left; border: 1px solid #0066FF; padding: 0px; width: 940px; }
+
+#SubSiteTitleBox-Full	{border-radius: 10px; margin-left: auto; margin-right: auto; text-align: center; border: 0px solid #0066FF; padding: 8px; width: 940px; }
+
+#SubSiteBox-Left, #SubSiteBox-Right	{border-radius: 10px; margin-left: auto; margin-right: auto; text-align: left; border: 0px solid #0066FF; padding: 8px; width: 450px; display: inline-block; }
+
+#SubSiteBox-Full	{border-radius: 10px; margin-left: auto; margin-right: auto; text-align: left; border: 0px solid #0066FF; padding: 8px; width: 940px; }
+
+.SiteBoxTitle-Full	{background-color: #1ad531; }
+
+.site-header-txt	{text-align: center; font-size: 11pt; font-weight: bold; }
+
+.SiteBox-Combined-txt		{font-size: 11pt; }
+
+.SiteBoxTitle-Full-txt		{font-size: 11pt; font-weight: bold; text-align: center; }
+
+.SubSiteTitleBox-Full-txt	{font-size: 11pt; font-weight: bold; }
+
+.SubSiteBox-Left-txt		{font-size: 11pt; }
+
+.SubSiteBox-Right-txt		{font-size: 11pt; }
+
+/*  Continue Reading button with faded text... */
+.article-container			{max-width: 920px; font-family: Tahoma; }
+
+/* Collapsed state: limits height and fades out the bottom */
+.text-content				{max-height: 342px; overflow: hidden; position: relative; transition: max-height 0.4s ease;
+
+/* Fades the text itself to transparent at the bottom (works on any background!) */
+-webkit-mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+mask-image: linear-gradient(to bottom, black 80%, transparent 100%); }
+
+/* Expanded state: removes height limit and removes the fade */
+.text-content.expanded		{max-height: 1000px;
+
+/* Set higher than your longest expected text */
+-webkit-mask-image: none; mask-image: none; }
+
+.read-more-btn				{margin-top: 10px; padding: 9px 14px; background-color: #0000ff; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 13px; }
+
+.read-more-btn:hover		{background-color: #3552f7; }
+
+
+
+/*  Continue Reading button with faded text... */
+.article-container		{max-width: 500px; font-family: sans-serif; line-height: 1.6; }
+
+/* Collapsed state: limits height and fades out the bottom */
+.text-content			{max-height: 120px; overflow: hidden; position: relative; transition: max-height 0.4s ease;
+    
+/* Fades the text itself to transparent at the bottom (works on any background!) */
+-webkit-mask-image: linear-gradient(to bottom, black 50%, transparent 100%);
+mask-image: linear-gradient(to bottom, black 50%, transparent 100%); }
+
+/* Expanded state: removes height limit and removes the fade */
+.text-content.expanded	{max-height: 1000px; 
+
+/* Set higher than your longest expected text */
+-webkit-mask-image: none; mask-image: none; }
+
+
+
+
+
+
+
+
+:root				{--header-height: 106px; }
+
+/*BUTTONS AND SEPARATE SCROLLING PAGE */
+.layout				{display: block; width: 924px; border: 0px solid #0066FF; height: auto; text-align: center; }
+  
+.header-frozen			{border: 0px solid red; position: fixed; top: 0px; bottom: var(--header-height); width: 940px; height: var(--header-height); z-index: 200; text-align: center; background-color: #d3d2d2; border-radius: 10px; }
+
+.scroll-content		{position: absolute; border: 1px solid green; padding-top: var(--header-height); padding-right: 8px; padding-bottom: 8px; padding-left: 8px; height: auto; scroll-behavior: smooth; z-index: 100; 
+/* Standard and WebKit syntax for broad browser support */
+-webkit-mask-image: linear-gradient(to bottom, transparent 0px, transparent var(--header-height), black var(--header-height), black 100%  );
+mask-image: linear-gradient(to bottom, transparent 0px, transparent var(--header-height), black var(--header-height), black 100% ); }
+
+.nav-btn				{display: inline-block; padding: 4px 16px; background-color: #1586ff; color: white; text-decoration: none; border: 0px solid red; border-radius: 8px; }
+
+section				{height: 300px; /* Just for demonstration so there is room to scroll */ width: 923px;
+min-height: 25vh; /* Optional: makes each div at least X/100 of full-screen height */
+height: auto;      /* Crucial: lets content expand instead of scrolling internally */ }
+
+#section-1	{scroll-margin-top: calc(var(--header-height) + 25px); }
+
+#section-2, #section-3, #section-4, #section-5, #section-6, #section-7	{scroll-margin-top: calc(var(--header-height) + 18px); }
+
+</style>
+
+<!-- link rel="stylesheet" type="text/css" href="s[1]tyle-main.css" -->
+
+<!-- to create a shadow border to image: inside <img > add the following: style="border: 0px solid black; box-shadow: 8px 8px 12px #999" Modify variables -->
+
+<!-- To create External Styles insert the following (between <>) in the HTML section where XXXX = name of the CSS page: link rel="stylesheet" type="text/css" href="XXXX.css" -->
+
+<!-- cSpell:ignoreRegExp Urls -->
+
+<link rel="shortcut icon" href="images-general/oregon.ico"/>
+<!-- <meta name="Microsoft Border" content="tl, default"> -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script type="text/javascript">
+	function doExpand(DivName) {
+	if (DivName.style.display="none") { DivName.style.display=""; }
+	else { DivName.style.display="none"; }}
+</script>
+
+</head>
+<body>
+
+<div id="Content">
+
+<div class="layout">
+	<div class="header-frozen">
+		<p class="site-header-txt" style="text-align: center"><a href="https://pbo-or.github.io/nw-travel1.shtml"><span class="area-header-txt">Northwest Travel Sites <span style="background-color: #FFFF00"><b>TEST</b></span></a></p> 
+
+		<p style="text-align: center">Last update: December 24, 2026</p>
+		<div class="nav-div">
+			<a href="#Portland" class="nav-btn">Portland-<span class="f2">A</span></a>
+			<a href="#section-2" class="nav-btn">Beaverton-<span class="f2">B</span></a>
+			<a href="#section-3" class="nav-btn">Coast/Beach-<span class="f2">C</span></a>
+			<a href="#section-4" class="nav-btn">Vancouver-<span class="f2">D</span></a>
+			<a href="#section-5" class="nav-btn">Columbia Rvr-<span class="f2">E</span></a>
+			<a href="#section-6" class="nav-btn">S.OR / N.CA-<span class="f2">F</span></a>
+			<a href="#section-7" class="nav-btn">North WA-<span class="f2">G</span></a>
+		</div>
+	</div>
+
+	<div class="scroll-content">
+		<p style="text-align: center"><img border="0" src="images-nw/map-nw-general.jpg" width="608" height="auto" style="border: 0px solid black; box-shadow: 8px 8px 12px #999"></p><br>
+
+<p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(ABOUTBox)">About This Web Page</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
+<div id="ABOUTBox" style="display: none">
+	I put together this web page to give travel ideas for a Pacific Northwest visit. It is for personal use only (friends and family). If shared, please make sure the receiver understands this. If you spot errors or page problems, don't hesitate to send me an email so I can make any needed updates. PBO<br><br>
+
+	Below are more 100 unique <b>Site Boxes</b> corresponding with the above map areas. Another <a href="images-nw/map-or-boxes.JPG" target="_blank" rel="noopener noreferrer">map</a> with specific sites.<br><br>
+
+	During a week long visit to Oregon, there is obviously no way to see all of these sites. So by refining your preferences and interests, we can tailor a more focused causal week of visiting desired sites in the Portland area or the Northwest in general.<br><br>
+
+	There is much more to see than listed below. These are just many of the classic sites that I grew up with and am familiar with.<br><br>
+
+	If you have heard about other sites or find others mentioned in the links, just ask for details.<br><br>
+
+	I list admission or parking costs. Not to make you shy away from any specific location. Just so you aware. Some sites are no charge, but not many.<br><br>
+
+	Something about <span class="timed-use-txt">timed use permits</span>. They are increasingly being used to control traffic and peak time visitor numbers. They take some advance planning and advance acquisition to use on a desired day.  Sites using them include Fern Canyon, Lava Cave at Newberry National Volcanic Monument, Columbia River Gorge Hwy, Pittock Mansion and the Space Needle.
+</div>
+
+<p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(NAVBox)">Navigation Tips</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
+<div id="NAVBox" style="display: none">
+	Site icons used on this page:<br>
+	
+	<blockquote>
+		<img border="0" src="images-nw/symbol-binos.svg" class="static-nav-icon"><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">Bring binoculars</span><br><br>
+
+		<img border="0" src="images-nw/symbol-foot.svg" class="static-nav-icon"><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">Bring hiking boots or comfortable hiking shoes</span><br><br>
+
+		<img border="0" src="images-nw/symbol-max.svg" class="static-nav-icon"><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">Accessible by MAX Light Rail and/or Portland Streetcar</span><br><br>
+
+		<img border="0" src="images-nw/symbol-stopwatch.svg" class="static-nav-icon"><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">Not a destination, but worth a quick stop if traveling near</span><br><br>
+
+		<img border="0" src="images-nw/symbol-coffee.svg" class="static-nav-icon"><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">Have encountered or heard about some good coffee at this site</span><br><br>
+
+		<img border="0" src="images-nw/symbol-books.svg" class="static-nav-icon"><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">I can't help it. These sites bring out the military/navy history buff in me.</span><br>
+		
+		<blockqoute><blockquote>
+			<span style="color: green; font-weight: bold;"><span style="padding-left: 9px;">For non-military enthusiasts, there is relief: often the same sites that are loaded with </span><br>
+			<span style="padding-left: 9px;">military history often have great scenic views (especially those along water fronts).</span></span>
+		</blockquote></blockquote>
+
+	<blockquote>
+		<img border="0" src="images-nw/symbol-tix.svg" class="static-nav-icon"><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">Various parks charge a parking or entrance fee. But we now have 2 park passes:</span>
+		<ul><ul style="list-style-type: disc">
+			<li>America The Beautiful Pass for <span style="background-color: #FFFF00"><a href="JavaScript:doExpand(NPSPassBox)">National Parks Service</a></span><img src="images-general/down-arrow.svg" class="static-icon" /> (NPS) and Federal Recreational Lands. Got it as part of a senior citizen lifetime pass. Provides free parking for the owner of the pass and free entry for up to three others in the car. Already recouped half of the Pass cost during a recent road trip that included Crater Lake.<br>
+			<div id="NPSPassBox" style="display: none"; >
+				<span style="text-align: left"><img src="https://prod-ibis-green.s3.us-west-2.amazonaws.com/drupal9-production/public/styles/product_card/public/images/2024-12/Senior%20Lifetime_Front.png.webp?itok=4C8thWi5" style="width: 300px; height: auto;" >&nbsp;&nbsp;&nbsp;<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/US-NationalParkService-Logo.svg/1920px-US-NationalParkService-Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" style="width: 150px; height: auto;" ></span>
+			</div></li>
+			<li>Recently acquired a 10 year free parking pass for <b>Oregon State Parks</b> as part of a program offered to vets with disabilities.</li>
+		</ul></ul>
+	</blockquote>
+
+	<blockqoute><blockquote><blockquote><blockquote>
+		Both passes apply to the entry vehicle and its occupants.<br><br>
+
+		Not being Washington State residents, we don't qualify for any free benefits for those parks. Washington State does have a one day $10 Discover pass that can be purchased for entry and parking at all <b>Washington State Parks</b>.<br>
+	</blockqoute></blockquote></blockquote></blockquote>
+		
+	<blockquote>
+		&nbsp;<img src="images-general/down-arrow.svg" class="static-icon" /><span style="padding-left: 10px;">=</span><span style="padding-left: 10px;">The <span style="background-color: #FFFF00; color: blue"><b>link</b></span> before this arrow is a dropdown box. Click on the link to expand the box.</span><br>
+	</blockquote>
+
+	Refresh browser to collapse dropdown box(es). If the dropdown box has a lot of text, collapsing the box may cause the page to shift and you may need to scroll to recover your original location.<br><br>
+	
+	I would recommend to click your browser Refresh <img src="images-nw/symbol-refresh1.svg" class="static-icon" /> button <span style="color: green; font-weight: bold;"><i>TWICE</i></span> to avoid the next reported web page challenge...<br><br>
+	
+	Most images on this page are uploaded directly from the Internet. If you have a less than 100% full speed Internet connection, you might see a placemark reading, "<b>XXXXXX Placemark</b>" instead of a photo. This can occur if you are trying to view the page on your phone. If you click Refresh <img src="images-nw/symbol-refresh1.svg" class="static-icon" /> <span style="color: green; font-weight: bold;"><i>twice</i></span> , the missing photo should complete loading and appear. If the photo does not appear on this page, just click the <span style="color: blue; font-weight: bold;">XXXXXX Placemark</span> link and you can view the full sized photo.<br><br>
+	
+	Click on a photo to go to a larger online version of the same photo. To close the photo and return to this page in Edge and Firefox on a laptop or PC, enter <span style="background-color: #000000; padding: 1px 6px 2px 4px; border-radius: 6px; color: #ffffff;">Cntl</span>+<span style="background-color: #000000; padding: 1px 5px 2px 5px; border-radius: 6px; color: #ffffff;">W</span> or close the browser tab for the photo <b>OR</b> (on a Smartphone or tablet) click the browser navigation Back Arrow.<br><br>
+
+	I found a few online articles that compliment content on this web page. Sometimes the content either expires or is locked at the source. So, for simple viewing and access to the content, I converted them to simple PDF documents.<br><br> 
+	
+	This web page uses HTML & CSS coding. I have not yet figured out to make it user-friendly to all Smartphones and some tablet browsers. So it is best viewed with a laptop or PC screen with a mainstream browser. Using your default browser on your phone or tablet might show some unexpected results (such as having to reduce the size of very large opened photos to properly view them).
+</div><br>
+
+<p style="text-align: center">Supplemental information:</p>
+
+<p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(WeatherBox)">Local Weather</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
+<div id="WeatherBox" style="display: none">
+	Oregon weather can be hit-and-miss. Generally summer is decent but, that comes with crowds and lines. Visiting Oregon during off-prime weather season does have benefits: fewer crowds and lines. Just increased risk of rain and clouds. I think the Oregon sweet spots for decent weather versus crowds is either late May or early September (but no promises).<br>
+	<p style="text-align: center"><img border="0" src="images-nw/image-weather.jpg" width="802" height="auto"></p>
+	More weather information at:<br>
+	<a href="https://weatherspark.com/y/721/Aerage-Weather-in-Beaverton-Oregon-United-States-Year-Round" target="_blank" rel="noopener noreferrer">weatherspark.com/y/721/Average-Weather-in-Beaverton-Oregon-United-States-Year-Round</a>
+</div>
+
+
+<p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(ResourcesBox)">Area Resources</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
+<div id="ResourcesBox" style="display: none">
+	Travel Oregon Visitor Guide: <a href="https://issuu.com/traveloregon2019/docs/2023tovg" target="_blank" rel="noopener noreferrer">issuu.com/traveloregon2019/docs/2023tovg</a><br>
+	Includes many of the locations mentioned below and lots more.<br><br>
+
+	Oregon Scenic Byways: <a href="https://issuu.com/traveloregon2019/docs/scenicbywaysguide_english" target="_blank" rel="noopener noreferrer">issuu.com/traveloregon2019</a><br>
+	Travel corridors and routes to see sites.<br><br>
+
+	A site that reaffirms many of my entries below: <a href="https://smalltownwashington.com/best-day-trips-from-portland-oregon/" target="_blank" rel="noopener noreferrer">smalltownwashington.com/best-day-trips-from-portland-oregon</a><br><br>
+
+	<i>After</i> I worked up the below list of Portland sites, I found this web page. Reaffirms many of my site choices: 
+	<a href="https://citybop.com/things-to-do-in-portland-oregon" target="_blank" rel="noopener noreferrer">citybop.com/things-to-do-in-portland-oregon</a>. On this page scroll down to see <b>Oregon Trips</b> in the left sidebar. These selections coincide with many of the sites on this Travel web page.<br><br>
+
+	I thought this map with some exaggerated relief really helped define the topography in the Northwest: 
+	<a href="images-nw/map-relief.JPG" class="responsive-img" target="_blank" rel="noopener noreferrer">NW Relief Map</a><br>
+</div>
+
+
+<p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(TravelChoicesBox)">Travel Choices... more than one option</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
+<div id="TravelChoicesBox" style="display: none">
+	<b>For options of traveling around the area, there are various choices:</b><br>
+
+	<ul>
+		While here we look forward to hosting you with daily car trips to see desired sites. Options chosen by others have included one or two coastal/beach loops, Mt Hood loop, local vineyards, other day trips. Just seeing sights in the Portland area can chew up a day. Day lengths can vary depending on how much you want to fit into a day.<br><br>
+		Of course, you could take your own vehicle to view sites on your own, if preferred.<br>
+	</ul>
+
+	<b>Travel to/from the area:</b>
+
+	<ul>
+		Classic car road trip across the country<br><br>
+
+		Fly into/out of Portland International Airport/PDX (see below Site Box). Depending on traffic, the airport is only 25-45 minutes from our home (a relatively easy car trip to pick you up).<br><br>
+
+		Take AMTRAK rail from Chicago to Portland on the <a href="https://www.amtrak.com/empire-builder-train" target="_blank" rel="noopener noreferrer">Empire Builder</a>. The Portland Union Station is the train stop in Portland (<a href="https://www.google.com/maps/place/Portland+Union/@45.5234776,-122.7086865,13.21z/data=!3m1!5s0x1207f8761e0277df:0x5af721273c3b2b3c!4m6!3m5!1s0x5495a7555e2584d5:0xea4ce5e34dbfbcba!8m2!3d45.5289753!4d-122.6770226!16zL20vMDNfZl83?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps</a>). 10-15 minutes from our home. <a href="https://www.oregonlive.com/resizer/v2/ATW6AVNUXBGAJEB2ZDTDVDNDAI.JPG?auth=fa711fcc7fe839fffbf088114a7fb76cff167bd2fc56a7802cdbdba8625bb140&width=1280&smart=true" target="_blank" rel="noopener noreferrer">Union Station</a><br><br>
+
+		A site rich train alternative is by <a href="https://canadarailvacations.com/rail-via-rail?_gl=1*1cs4fqn*_up*MQ..*_gs*MQ..&gclid=EAIaIQobChMIt7fyzL-tmAMVjyCtBh3DrQiaEAAYASAFEgKH3PD_BwE" target="_blank" rel="noopener noreferrer">Canadian Rail</a> from Toronto to Vancouver. Then train connection down to Portland.<br><br>
+
+		You can do a combination of flying into PDX then after your visit, rent a car to continue your trip back toward your home.<br><br>
+
+		<i>During preparation for another road trip, I penciled out that renting a decent car or flying (with no hotels) for a several thousand mile trip almost matched the cost in reduced wear and tear to my personal car. Flying became even more attractive when I considered that I had no desire to drive the seemingly endless miles through the Great Plains or Eastern Oregon during the Summer (done that several times previously).</i>
+	</ul>
+</div>
+
+
+<p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(MAXBox)">What is the MAX?</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
+<div id="MAXBox" style="display: none">
+<table width="100%">
+		<td valign="top" width="50%">
+		<p style="text-align: center">MAX is the light rail transportation system that serves the Portland Metro Area including Beaverton.<br>
+		<a href="https://upload.wikimedia.org/wikipedia/commons/4/4f/Portland_MAX_train_of_Type_2_+_Type_1_cars_at_5th_&_Mill_(2015).jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p></td>
+	<td valign="top" width="50%">
+	<p style="text-align: center">The Portland Streetcars serve the downtown only.<br><br>
+
+	<a href="https://okcfox.com/resources/media2/16x9/full/1015/center/80/9f43ffce-1630-4057-aa54-4ea9417d2de6-large16x9_PortlandStreetcarGNUImageMGN.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a></p></td>
+</table></div>
+
+
+<p style="text-align: center"><span style="background-color: #FFFF00"><a href="JavaScript:doExpand(StateParksBox)">Oregon and Washington State Parks</a></span> <img src="images-general/down-arrow.svg" class="static-icon" /></p>
+<div id="StateParksBox" style="display: none">
+<p style="text-align: left">Links to state parks in both Oregon and Washington. Many are mentioned below in the Site Boxes.<br><br> 
+
+These are the best of web pages with lists and maps of the various state parks that I could find. Not trying to overwhelm you with information. Just providing resources to start a discussion.</p>
+
+<table width="100%"><p style="text-align: center";><b>Oregon State Parks</b></p>
+			<td valign="top" width="11%" text-align="center"></td>
+		<td valign="middle" width="23%" text-align="center"><img src="https://www.fws.gov/sites/default/files/2023-02/Oregon%20State%20parks%20logo1.png" style="width: 120px; height: auto;" ></td>
+	<td valign="middle" width="66%">
+	<a href="https://stateparks.oregon.gov/index.cfm?do=v.publications" target="_blank" rel="noopener noreferrer">Oregon State Parks Guide</a><br>
+	<a href="https://en.wikipedia.org/wiki/List_of_Oregon_state_parks" target="_blank" rel="noopener noreferrer">Wikipedia-List of Oregon state parks</a><br>
+	<a href="https://www.alltrails.com/us/oregon/state-parks" target="_blank" rel="noopener noreferrer">Best state parks in Oregon</a><br><br>
+
+	<a href="https://www.islands.com/2179159/oregon-state-parks-day-trip-from-downtown-portland/" target="_blank" rel="noopener noreferrer">8 Gorgeous Oregon State Parks Just A Day Trip Away From Downtown Portland</a> (many of these are listed on this travel page)</td>
+</table>
+
+<table width="100%"><p style="text-align: center";><b>Washington State Parks</b></p>
+			<td valign="middle" width="9%" text-align="center"></td>
+		<td valign="top" width="25%"><span style="text-align: center";><img src="https://s3.us-east-1.amazonaws.com/files.galaxydigital.com/4572/agency/166100.jpg?20241026225057" style="width: 150px; height: auto;" ></span></td>
+	<td valign="middle" width="66%">
+	<a href="https://stateparks.com/washington_parks_and_recreation_destinations.html" target="_blank" rel="noopener noreferrer">Washington State Parks</a><br>
+	<a href="https://en.wikipedia.org/wiki/List_of_Washington_state_parks" target="_blank" rel="noopener noreferrer">Wikipedia-List of Washington state parks</a><br>
+	<a href="https://waparks.org/interactive-state-park-map/" target="_blank" rel="noopener noreferrer">State Parks of Washington</a><br>
+	</td>
+</table>
+
+<!--<br>
+<p style="text-align: center"><a href="images-nw/pdf-NW-fall-festivals.pdf" target="_blank" rel="noopener noreferrer">NW Fall Festivals</a></span> (PDF published Fall 2026)</p>-->
+</div>
+
+&nbsp;<hr size="8" noshade color="#0000FF" width="85%"><br>
+
+<h2 id="Portland"> </h2>
+<div id="SiteBoxTitle-Full" class="SiteBoxTitle-Full">
+<p><span class="SiteBoxTitle-Full-txt">PORTLAND</span> - Area <span class="f1">A</span> - 5 miles east of Beaverton<br><br>
+
+Many of the Portland and Beaverton sites shown on a single map: <a href="images-nw/map-pdx.JPG" target="_blank" rel="noopener noreferrer">Portland/Beaverton Reference Map</a><br><br>
+
+This <a href="http://www.carolmendelmaps.com/mapor/or5.html" target="_blank" rel="noopener noreferrer">graphic map</a> shows many of the downtown Portland sites listed below. Just missing the Tilikum Bridge and Portland Armory.</p></div>
+
+<div id="SiteBox-Combined"><div id="SubSiteTitleBox-Full"><p class="SiteBoxTitle-Full-txt">Powell's City of Books</p></div>
+	<div id="SubSiteBox-Left"; class="top-align-box"; >
+		Area <span class="f2">A</span> - Downtown Portland <img border="0" src="images-nw/symbol-max.svg" class="static-nav-icon"> <img border="0" src="images-nw/symbol-coffee.svg" class="static-nav-icon"><br><br>
+
+		<a href="https://www.powells.com/locations/powells-city-of-books" target="_blank" rel="noopener noreferrer">
+		powells.com/locations/powells-city-of-books</a><br><br>
+
+		A must visit for any first timer to the city. You can't spend just 20 minutes here. You will probably want to return for another visit to see everything you want.<br><br>
+
+		This is the largest independent used and new book store in the country covering a city block. And one of the largest bookstores in the world. This is where I go periodically to escape.<br><br>
+
+		<a href="https://truthpraiseandhelp.files.wordpress.com/2009/11/powells-map.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="Test Text Placemark"; class="responsive-img"; ></a><br>
+
+		Takes a paper map to navigate through the store (<b>above</b>)... and this is just the index map!
+	</div>
+	<div id="SubSiteBox-Right"; class="top-align-box"; >
+		Another recent more detailed Powell's <a href="https://i0.wp.com/embracesomeplace.com/wp-content/uploads/2020/01/Screen-Shot-2020-01-10-at-10.13.20-PM.png?resize=1100,1102&ssl=1" target="_blank" rel="noopener noreferrer">map</a>.<br><br>
+
+		<a href="https://res.cloudinary.com/dragonspell/images/w_2560,h_1707/v1571420416/www.travelportland.com/Powells-1298/Powells-1298.jpg" class="single-url-img" target="_blank" rel="noopener noreferrer"><img border="0"; alt="XXXXXX Placemark"; class="responsive-img"; ></a><br>
+
+		The Pearl Room includes a <a href="https://a.travel-assets.com/findyours-php/viewfinder/images/res70/347000/347732-Powells-City-Of-Books.jpg" target="_blank" rel="noopener noreferrer">special access room</a> with antiquarian and rare (high value) books. Interesting to walk through looking at the selection.<br><br>
+
+		<a href="https://www.google.com/maps/place/Powell's+City+of+Books/@45.5232866,-122.749267,11.75z/data=!4m6!3m5!1s0x54950a03b7b42a07:0x60d8820872cc912f!8m2!3d45.5230928!4d-122.6812478!16s/g/1xpwjh1f?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Google Maps</a><br><br>
+
+		Within a short walking distance from Powell's City of Books are a variety of restaurants ranging from <a href="https://www.hanasushiandizakaya.com/" target="_blank" rel="noopener noreferrer">sushi track</a> to <a href="https://sizzlepie.com/" target="_blank" rel="noopener noreferrer">pizza</a> to fast food (<a href="https://shakeshack.com/#/menu" target="_blank" rel="noopener noreferrer">Shake Shack</a>) to <a href="https://deschutesbrewery.com/pages/portland-public-house" target="_blank" rel="noopener noreferrer">Deschutes Brewery Portland Public House</a> to other places. For a coffee with a cookie or pastry, there is an in-house coffee shop in the bookstore. A morning or afternoon of roaming books can drive up an appetite.
+	</div>
+</div>
+
+
+
+
+		<section id="section-2"><h2>Beaverton</h2><p>Content here...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p></section>
+		<section id="section-3"><h2>Coast/Beach</h2><p>Content here...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p></section>
+		<section id="section-4"><h2>Vancouver</h2><p>Content here...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p></section>
+		<section id="section-5"><h2>Columbia Rvr</h2><p>Content here...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p></section>
+		<section id="section-6"><h2>S.OR / N.CA</h2><p>Content here...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p></section>
+		<section id="section-7"><h2>North WA</h2><p>Content here...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p></section>
+	<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+	</div>
+</div>
+
+</div>
+
+<script>
+	document.querySelectorAll('.single-url-img').forEach(link => {link.querySelector('img').src = link.href; });
+
+	const btn = document.getElementById('readMoreBtn');
+	const text = document.getElementById('fadeText');
+
+	function revealText() {
+	// 1. Show the hidden text
+	document.getElementById("more-text").style.display = "inline";
+	// 2. Hide the button
+	document.getElementById("read-more-btn").style.display = "none"; }
+
+	btn.addEventListener('click', () =>
+	{text.classList.add('expanded');     // Reveals the rest of the text
+	btn.style.display = 'none';         // Makes the button disappear 
+	});
+</script>
+
+</body></html>

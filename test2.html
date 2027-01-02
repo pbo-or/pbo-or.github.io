@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style type="text/css">
+<!--
+
+body					{margin-left: auto; margin-right: auto; font-family: Tahoma; font-size: 10pt; text-align: left; margin: 0; padding: 0px 25px 25px 25px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'%3E%3Cdefs%3E%3Cpattern id='p' width='20' height='20' patternUnits='userSpaceOnUse'%3E%3Cpath d='M 20 0 L 0 0 0 20' fill='none' stroke='%239d9dff' stroke-width='2'/%3E%3C/pattern%3E%3C/defs%3E%3Crect width='20' height='20' fill='%23ffffff'/%3E%3Crect width='20' height='20' fill='url(%23p)' opacity='0.3'/%3E%3C/svg%3E"); background-repeat: repeat;
+
+overflow-x: hidden; /* Prevents accidental horizontal scrollbars */
+overflow-y: auto; /* Single vertical scrollbar on the main page */ }
+
+a					{font-family: Tahoma; font-size: 10pt; }
+
+a:link				{font-family: Tahoma; font-size: 10pt; color: #0000FF; text-decoration: none; font-weight: bold; }
+
+a:visited				{font-family: Tahoma; font-size: 10pt; text-decoration: none; color: #0000FF; font-weight: bold; }
+				
+#Content	 			{margin-left: auto; margin-right: auto; text-align: justify; border: 0px solid #0066FF; padding: 0px; width: 940px; }
+
+.f1					{font-size: 14pt; font-weight: bold; color: red; }
+
+.f2					{font-size: 11pt; font-weight: bold; color: red; }
+
+.box {
+  display: flex;
+  flex-direction: column;
+  height: 300px; /* The parent box needs a fixed or max height */
+  width: 250px;
+  border: 1px solid #ccc;
+}
+
+.header {
+  padding: 12px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #ccc;
+  flex-shrink: 0; /* Prevents the header from squishing */
+}
+
+.content {
+  flex: 1; /* Fills all remaining space under the header */
+  overflow-y: auto; /* Adds a vertical scrollbar only when needed */
+  padding: 12px;
+  min-height: 0; /* Crucial fix for Firefox/nested flex containers */
+}
+
+
+:root				{--header-height: 0px; }
+
+/*BUTTONS AND SEPARATE SCROLLING PAGE */
+.layout				{display: block; gap: 20px; width: 940px; }
+  
+.header-frozen			{border: 0px solid #0066FF; position: fixed; top: 0px; left: 0; width: 100%; height: var(--header-height); z-index: 1000; background: transparent; text-align: center; }
+
+.scroll-content		{border: 1px solid red; padding-top: var(--header-height); height: auto; overflow: hidden; scroll-behavior: smooth; border: 0px solid #ccc; padding-top: 100px; flex: 1; z-index: 10; 
+/* Standard and WebKit syntax for broad browser support */
+-webkit-mask-image: linear-gradient(to bottom, transparent 0px, transparent var(--header-height), black var(--header-height), black 100%  );
+mask-image: linear-gradient(to bottom, transparent 0px, transparent var(--header-height), black var(--header-height), black 100% ); }
+
+/* Style links to look like buttons */
+.nav-btn				{display: inline-block; padding: 6px 16px; background-color: #007bff; color: white; text-decoration: none; 	border-radius: 5px; }
+
+
+-->
+</style>
+</head>
+<body>
+
+<div id="Content">
+
+
+
+<div class="box">
+  <div class="header">
+    Header Title
+  </div>
+  <div class="content">
+    <!-- Add lots of content here to test scrolling -->
+    <p>Line 1</p>
+    <p>Line 2</p>
+    <p>Line 3</p>
+	<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis libero soluta debitis autem dolor quod porro. Magni nisi doloribus a minus. Amet dolorum recusandae eius accusamus debitis, atque laudantium libero dicta tempora veritatis velit distinctio blanditiis quos perferendis unde neque voluptate. Consequuntur, aliquid amet. Autem, ipsa illo. Explicabo, alias velit!</p>
+	<p>Quod, dolorem dolor. Explicabo obcaecati non, provident nam eum eligendi iste distinctio odit ullam voluptatum alias consequatur quidem. Et beatae vitae vero facilis unde! Quisquam minima, culpa architecto suscipit numquam rerum nostrum deserunt saepe et libero, perferendis est officia, sed sunt magni impedit illum beatae accusamus cumque. Itaque, nemo quas?</p>
+	<p>Eligendi enim veniam impedit dolorem, accusamus praesentium architecto omnis ullam est illum a exercitationem aliquam, reprehenderit autem? Voluptatibus, perferendis dolore error, ullam tempore a nisi, doloremque consectetur quaerat quisquam neque cumque sit eligendi id fugit? Ipsam, similique consectetur et amet fugiat earum velit. Dignissimos nulla, quae temporibus neque similique nobis!</p>...
+  </div>
+</div>
+
+
+</div></body></html>

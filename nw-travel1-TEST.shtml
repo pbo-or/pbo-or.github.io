@@ -1,7 +1,7 @@
 <html>
 
 <head>
-<title>Northwest Travel Sites</title> 
+<title>Northwest Travel Sites TEST</title> 
  
 <style type="text/css">
 <!--
@@ -160,7 +160,7 @@ mask-image: linear-gradient(to bottom, black 80%, transparent 100%); }
 
 <div id="Content">
 <br>
-<p class="site-header-txt"><a href="https://pbo-or.github.io/nw-travel1.shtml"><span class="area-header-txt">Northwest Travel Sites</span></a></p> 
+<p class="site-header-txt"><a href="https://pbo-or.github.io/nw-travel1.shtml"><span class="area-header-txt">Northwest Travel Sites <span style="background-color: #FFFF00"><b>TEST</b></span></a></p> 
 
 <p style="text-align: center">Last update: December 24, 2026</p>
 
@@ -168,7 +168,7 @@ mask-image: linear-gradient(to bottom, black 80%, transparent 100%); }
 
 
 <table width="100%">
-			<td valign="top" width="23%"></td>
+				<td valign="top" width="23%"></td>
 			<td valign="top" width="25%">
 			<p style="text-align: center"><b>Quick Navigation Links</b>:<br><br>
 
